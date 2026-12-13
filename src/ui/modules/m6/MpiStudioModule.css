@@ -1,0 +1,410 @@
+/* Modul 6 — Studio MPI Layar Sentuh PID / IFP 16:9
+ * Mematuhi 100% DESIGN.md 5.6 & Piagam Anti-AI-Slop (tanpa gradasi neon, glow, blur, atau drop-shadow tebal).
+ */
+
+.m6-layout {
+  display: grid;
+  grid-template-columns: minmax(340px, 37%) minmax(0, 63%);
+  gap: var(--space-3);
+  align-items: start;
+}
+
+@media (max-width: 1120px) {
+  .m6-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Panel Kiri — Konfigurasi, Konteks Modul 5, Prompt & Editor HTML5 */
+.m6-left {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+}
+
+.m6-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.m6-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.m6-subtitle {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.m6-field-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.m6-select {
+  width: 100%;
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+}
+
+.m6-select:focus {
+  outline: 2px solid var(--accent-violet-visual);
+  outline-offset: 1px;
+}
+
+/* Ringkasan Konteks Otomatis dari Modul 5 */
+.m6-context-box {
+  padding: var(--space-3);
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-subpanel);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.m6-context-tp {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-primary);
+  line-height: 1.45;
+}
+
+.m6-context-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* Checklist Konfigurasi PID/IFP */
+.m6-config-box {
+  padding: var(--space-3);
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-subpanel);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.m6-config-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.m6-check-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.m6-check-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-surface);
+  font-size: 12.5px;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.m6-check-item input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--accent-violet-cta);
+  cursor: pointer;
+}
+
+.m6-check-item__left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Bar Aksi Utama Panel Kiri */
+.m6-action-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Tab & Area Prompt / Editor HTML5 */
+.m6-tab-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m6-code-area {
+  width: 100%;
+  min-height: 290px;
+  max-height: 440px;
+  padding: 12px;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-subpanel);
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  resize: vertical;
+  white-space: pre-wrap;
+  overflow: auto;
+}
+
+.m6-code-area:focus {
+  outline: 2px solid var(--accent-violet-visual);
+  outline-offset: 1px;
+}
+
+.m6-code-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Panel Kanan — Stage Pratinjau 16:9 */
+.m6-right {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+}
+
+.m6-stage-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.m6-stage-toolbar__group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m6-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 11px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-input);
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.m6-toggle-btn:hover {
+  background-color: var(--bg-surface-muted);
+}
+
+.m6-toggle-btn--active {
+  background-color: var(--accent-violet-surface);
+  border-color: var(--accent-violet-cta);
+  color: var(--accent-violet-pill-text);
+  font-weight: 600;
+}
+
+.m6-toggle-btn--terracotta {
+  background-color: var(--semantic-apricot-tint);
+  border-color: var(--accent-terracotta);
+  color: var(--semantic-apricot-text);
+  font-weight: 600;
+}
+
+/* Sub-toolbar Mode Anotasi Stylus */
+.m6-stylus-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 8px 12px;
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-accent-soft);
+  border-radius: var(--radius-subpanel);
+}
+
+.m6-stylus-swatches {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m6-swatch-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  border: 2px solid var(--border-input);
+  padding: 0;
+  cursor: pointer;
+}
+
+.m6-swatch-btn--active {
+  border-color: var(--text-primary);
+  outline: 2px solid var(--accent-violet-visual);
+  outline-offset: 1px;
+}
+
+/* Bingkai Stage 16:9 Terkunci */
+.m6-stage-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: var(--bg-surface-elevated);
+  border: 2px solid var(--text-primary);
+  border-radius: var(--radius-subpanel);
+  overflow: hidden;
+}
+
+.m6-stage-frame--touch {
+  cursor: none;
+}
+
+.m6-stage-viewport {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background-color: var(--bg-surface-elevated);
+}
+
+.m6-stage-iframe {
+  border: none;
+  display: block;
+  transform-origin: top left;
+  background-color: var(--bg-surface-elevated);
+}
+
+/* Kanvas Anotasi Stylus Transparan */
+.m6-stylus-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.m6-stylus-canvas--active {
+  pointer-events: auto;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+/* Indikator Ujung Jari 64x64px (hanya muncul saat Simulasi Sentuh aktif & bukan mode stylus) */
+.m6-finger-reticle {
+  position: absolute;
+  z-index: 15;
+  border-radius: 999px;
+  border: 2px solid var(--accent-violet-cta);
+  background-color: rgba(168, 136, 245, 0.16);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.m6-finger-reticle__label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--accent-violet-pill-text);
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-accent-soft);
+  border-radius: 4px;
+  padding: 1px 4px;
+  white-space: nowrap;
+}
+
+/* Empty State Stage */
+.m6-stage-empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 28px;
+  text-align: center;
+  background-color: var(--bg-surface);
+}
+
+.m6-stage-empty__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.m6-stage-empty__desc {
+  margin: 0;
+  max-width: 480px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* Strip Status Bawah Stage */
+.m6-stage-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--border-hairline);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.m6-stage-status__group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,342 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran V - Capaian Pembelajaran pada TKLB SDLB SMPLB SMALB",
+    "kode_mapel": "XXV",
+    "mata_pelajaran": "Pendidikan Khusus Keterampilan Elektronika Alat Rumah Tangga",
+    "fase": "Fase D",
+    "target_jenjang": "Umumnya untuk Usia Mental ± 9 Tahun/Kelas VII, VIII, dan IX SMPLB",
+    "halaman_mapel": [
+      1548,
+      1553
+    ],
+    "halaman_fase": [
+      1551,
+      1551
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase D",
+      "Fase E",
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:39.648412+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Mata pelajaran Pendidikan Khusus Keterampilan Elektronika Alat Rumah Tangga jenjang merupakan mata pelajaran yang ada di jenjang SMPLB dan SMALB. Pembelajaran dalam Keterampilan Elektronika Alat Rumah Tangga mencakup elemen keselamatan dan kesehatan kerja, fungsi dan menggunakan peralatan kerja praktik, penggunaan komponen elektrik dan elektronika, serta perbaikan peralatan elektronika alat rumah tangga, pelaporan proses dan hasil perawatan dan perbaikan elektronika alat rumah tangga. Dengan mempelajari elemen-elemen tersebut diharapkan murid yang memiliki hambatan intelektual dan/atau disertai kebutuhan khusus lainnya (tunanetra, tunarungu, tunadaksa, dan autis) mampu merawat dan memperbaiki peralatan elektronika alat rumah tangga dalam kehidupan sehari-hari; memiliki kecakapan hidup; keahlian dalam bekerja; dan kesejahteraan.\n\nProses pembelajaran diharapkan menerapkan pendekatan Pembelajaran Mendalam, yang memastikan bahwa proses pembelajaran murid berlangsung dengan bermakna, berkesadaran, dan menggembirakan. Proses pembelajaran Mata pelajaran Pendidikan Khusus Keterampilan Elektronika Alat Rumah Tangga juga diharapkan dapat mengembangkan kedelapan dimensi profil lulusan yang meliputi (1) keimanan dan ketakwaan kepada Tuhan Yang Maha Esa, (2) kewargaan, (3) penalaran kritis, (4) kreativitas, (5) kolaborasi, (6) kemandirian, (7) kesehatan, dan (8) komunikasi.\n\nDimensi-dimensi ini dirancang untuk menciptakan lulusan yang tidak hanya memiliki kompetensi akademik, tetapi juga berkarakter dan mampu beradaptasi dengan perubahan zaman. Murid juga diberi ruang untuk berinovasi dan berkreativitas, seperti dalam memodifikasi proses maupun hasil aktivitas praktik perawatan maupun perbaikan elektronika yang fungsional dan estetik. Murid diharapkan tidak hanya menguasai keterampilan teknis, tetapi juga menjadi individu yang berkarakter, mandiri dalam melaksanakan aktivitas sehari-hari, mengembangkan kepercayaan diri dengan mempelajari keterampilan Elektronika Alat Rumah Tangga, adaptif, serta siap menghadapi tantangan di dunia kerja.",
+      "paragraf": [
+        "Mata pelajaran Pendidikan Khusus Keterampilan Elektronika Alat Rumah Tangga jenjang merupakan mata pelajaran yang ada di jenjang SMPLB dan SMALB. Pembelajaran dalam Keterampilan Elektronika Alat Rumah Tangga mencakup elemen keselamatan dan kesehatan kerja, fungsi dan menggunakan peralatan kerja praktik, penggunaan komponen elektrik dan elektronika, serta perbaikan peralatan elektronika alat rumah tangga, pelaporan proses dan hasil perawatan dan perbaikan elektronika alat rumah tangga. Dengan mempelajari elemen-elemen tersebut diharapkan murid yang memiliki hambatan intelektual dan/atau disertai kebutuhan khusus lainnya (tunanetra, tunarungu, tunadaksa, dan autis) mampu merawat dan memperbaiki peralatan elektronika alat rumah tangga dalam kehidupan sehari-hari; memiliki kecakapan hidup; keahlian dalam bekerja; dan kesejahteraan.",
+        "Proses pembelajaran diharapkan menerapkan pendekatan Pembelajaran Mendalam, yang memastikan bahwa proses pembelajaran murid berlangsung dengan bermakna, berkesadaran, dan menggembirakan. Proses pembelajaran Mata pelajaran Pendidikan Khusus Keterampilan Elektronika Alat Rumah Tangga juga diharapkan dapat mengembangkan kedelapan dimensi profil lulusan yang meliputi (1) keimanan dan ketakwaan kepada Tuhan Yang Maha Esa, (2) kewargaan, (3) penalaran kritis, (4) kreativitas, (5) kolaborasi, (6) kemandirian, (7) kesehatan, dan (8) komunikasi.",
+        "Dimensi-dimensi ini dirancang untuk menciptakan lulusan yang tidak hanya memiliki kompetensi akademik, tetapi juga berkarakter dan mampu beradaptasi dengan perubahan zaman. Murid juga diberi ruang untuk berinovasi dan berkreativitas, seperti dalam memodifikasi proses maupun hasil aktivitas praktik perawatan maupun perbaikan elektronika yang fungsional dan estetik. Murid diharapkan tidak hanya menguasai keterampilan teknis, tetapi juga menjadi individu yang berkarakter, mandiri dalam melaksanakan aktivitas sehari-hari, mengembangkan kepercayaan diri dengan mempelajari keterampilan Elektronika Alat Rumah Tangga, adaptif, serta siap menghadapi tantangan di dunia kerja."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Pendidikan Khusus Keterampilan Elektronika Alat Rumah Tangga bertujuan untuk membekali murid agar dapat:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "Menerapkan prosedur Keselamatan dan Kesehatan Kerja (K3);",
+          "fokus_kecakapan": "K3"
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "Mengenali, menyiapkan, dan menggunakan peralatan tangan/peralatan kerja yang baku;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "Mempersiapkan dan menginterpretasikan gambar teknik/manual;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "Mengidentifikasi fungsi normal dan menggunakan komponen dasar elektrik dan elektronika;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "Menyiapkan dan menerapkan prosedur perawatan dan perbaikan sederhana alat elektronik rumah tangga; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "Memberikan bekal kemampuan (sikap, pengetahuan, dan keterampilan) yang dapat bermanfaat bagi murid dalam kehidupan sehari-hari sebagai anggota masyarakat yang kreatif dan produktif.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata Pelajaran Pendidikan Khusus Keterampilan Elektronika Alat Rumah Tangga terdiri atas lima elemen, yaitu elemen keselamatan dan kesehatan kerja atau K3; peralatan kerja praktik; komponen elektrik dan elektronika rumah tangga; perawatan/perbaikan peralatan elektronika rumah tangga, dan pelaporan hasil perbaikan. Seluruh elemen saling berkaitan satu sama lain menyesuaikan materi yang diajarkan pada Fase dan atau kelas. Elemen mata pelajaran Pendidikan Khusus Keterampilan Elektronika Alat Rumah Tangga adalah sebagai berikut. Elemen Keselamatan dan Kesehatan Kerja Peralatan Kerja Praktik Komponen Elektrik dan Elektronika Rumah Tangga Perawatan/perbaikan Peralatan Elektrik dan Elektronika Rumah Tangga Pelaporan Hasil Perbaikan Deskripsi Kompetensi umum yang harus dikuasai untuk menjamin dan melindungi keselamatan dan kesehatan tenaga kerja melalui upaya pencegahan kecelakaan kerja. Murid harus mengetahui tentang keselamatan kerja sesuai dengan standar yang berlaku, salah satunya adalah penggunaan Alat Pelindung Diri (APD) sesuai dengan standar keselamatan dan kesehatan kerja. Kemampuan untuk mengenali dan menggunakan berbagai peralatan yang digunakan untuk merawat atau memperbaiki perangkat elektrik dan elektronika serta untuk merakit rangkaian elektronika sehingga menjadi perangkat elektronik rumah tangga yang fungsional. Kemampuan untuk memahami berbagai jenis komponen elektrik dan elektronika. Rangkaian dan kombinasi komponen inilah yang membuat alat elektronika berfungsi. Kemampuan untuk melakukan perbaikan pada komponen atau peralatan elektrik dan elektronika rumah tangga yang rusak atau tidak berfungsi agar peralatan tersebut dapat digunakan kembali. Kemampuan untuk menyajikan pelaporan proses pelaksanaan dan hasil perawatan atau perbaikan",
+      "elemen": [
+        {
+          "elemen": "Umum",
+          "deskripsi": "peralatan elektrik dan elektronika rumah tangga."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase D",
+      "target_jenjang": "Umumnya untuk Usia Mental ± 9 Tahun/Kelas VII, VIII, dan IX SMPLB",
+      "pengantar": "Pada akhir Fase D, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1.1",
+          "elemen": "Keselamatan dan Kesehatan Kerja (K3)",
+          "halaman": [
+            1551
+          ],
+          "deskripsi_utuh": "Mengenali simbol-simbol K3 dari warna dan APD (alat pelindung diri seperti baju overall dan hazmat); mengenal berbagai jenis APK; dan menerapkan kebersihan dan kerapian tempat kerja.",
+          "butir_kompetensi": [
+            "Mengenali simbol-simbol K3 dari warna dan APD (alat pelindung diri seperti baju overall dan hazmat).",
+            "mengenal berbagai jenis APK.",
+            "menerapkan kebersihan dan kerapian tempat kerja."
+          ]
+        },
+        {
+          "kode": "1.2",
+          "elemen": "Peralatan Kerja Praktik",
+          "halaman": [
+            1551
+          ],
+          "deskripsi_utuh": "Mengidentifikasi, mempersiapkan, menggunakan; dan melakukan aktivitas pemeliharaan peralatan/perlengkapan kerja berupa alat tangan, alat ukur, dan alat uji kelistrikan dan elektronik.",
+          "butir_kompetensi": [
+            "Mengidentifikasi, mempersiapkan, menggunakan.",
+            "melakukan aktivitas pemeliharaan peralatan/perlengkapan kerja berupa alat tangan, alat ukur, dan alat uji kelistrikan dan elektronik."
+          ]
+        },
+        {
+          "kode": "1.3",
+          "elemen": "Komponen Elektrik dan Elektronika Rumah Tangga",
+          "halaman": [
+            1551
+          ],
+          "deskripsi_utuh": "Mengidentifikasi perbedaan jenis, bentuk, dan fungsi normal komponen dasar alat elektrik.",
+          "butir_kompetensi": [
+            "Mengidentifikasi perbedaan jenis, bentuk, dan fungsi normal komponen dasar alat elektrik."
+          ]
+        },
+        {
+          "kode": "1.4",
+          "elemen": "Perawatan/Perbaikan Sederhana Peralatan",
+          "halaman": [
+            1551
+          ],
+          "deskripsi_utuh": "Elektrik dan Elektronika Rumah Tangga Menganalisis gambar teknik (manual) dalam proses perawatan dan perbaikan alat elektronika rumah tangga.",
+          "butir_kompetensi": [
+            "Elektrik dan Elektronika Rumah Tangga Menganalisis gambar teknik (manual) dalam proses perawatan dan perbaikan alat elektronika rumah tangga."
+          ]
+        },
+        {
+          "kode": "1.5",
+          "elemen": "Pelaporan Hasil Perbaikan",
+          "halaman": [
+            1551
+          ],
+          "deskripsi_utuh": "Melaksanakan pelaporan sederhana tentang kelengkapan komponen dan fungsi alat elektronika rumah tangga.",
+          "butir_kompetensi": [
+            "Melaksanakan pelaporan sederhana tentang kelengkapan komponen dan fungsi alat elektronika rumah tangga."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [
+        "Proses pembelajaran diharapkan menerapkan pendekatan Pembelajaran Mendalam, yang memastikan bahwa proses pembelajaran murid berlangsung dengan bermakna, berkesadaran, dan menggembirakan."
+      ],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' ditemukan pada teks mapel ini.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Proses pembelajaran Mata pelajaran Pendidikan Khusus Keterampilan Elektronika Alat Rumah Tangga juga diharapkan dapat mengembangkan kedelapan dimensi profil lulusan yang meliputi (1) keimanan dan ketakwaan kepada Tuhan Yang Maha Esa, (2) kewargaan, (3) penalaran kritis, (4) kreativitas, (5) kolaborasi, (6) kemandirian, (7) kesehatan, dan (8) komunikasi."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 6,
+          "deskripsi": "Memberikan bekal kemampuan (sikap, pengetahuan, dan keterampilan) yang dapat bermanfaat bagi murid dalam kehidupan sehari-hari sebagai anggota masyarakat yang kreatif dan produktif.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": [
+            "Memberikan bekal kemampuan (sikap, pengetahuan, dan keterampilan) yang dapat bermanfaat bagi murid dalam kehidupan sehari-hari sebagai anggota masyarakat yang kreatif dan produktif."
+          ]
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Pendidikan Khusus Keterampilan Elektronika Alat Rumah Tangga dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "Memberikan bekal kemampuan (sikap, pengetahuan, dan keterampilan) yang dapat bermanfaat bagi murid dalam kehidupan sehari-hari sebagai anggota masyarakat yang kreatif dan produktif."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Pendidikan Khusus Keterampilan Elektronika Alat Rumah Tangga.",
+          "fokus_elemen": []
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1.1",
+          "elemen": "Keselamatan dan Kesehatan Kerja (K3)",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Mengenali simbol-simbol K3 dari warna dan APD (alat pelindung diri seperti baju overall dan hazmat).",
+              "mengenal berbagai jenis APK."
+            ],
+            "mengaplikasi": [
+              "menerapkan kebersihan dan kerapian tempat kerja."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "1.2",
+          "elemen": "Peralatan Kerja Praktik",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Mengidentifikasi, mempersiapkan, menggunakan."
+            ],
+            "mengaplikasi": [
+              "Mengidentifikasi, mempersiapkan, menggunakan.",
+              "melakukan aktivitas pemeliharaan peralatan/perlengkapan kerja berupa alat tangan, alat ukur, dan alat uji kelistrikan dan elektronik."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "1.3",
+          "elemen": "Komponen Elektrik dan Elektronika Rumah Tangga",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Mengidentifikasi perbedaan jenis, bentuk, dan fungsi normal komponen dasar alat elektrik."
+            ],
+            "mengaplikasi": [],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "1.4",
+          "elemen": "Perawatan/Perbaikan Sederhana Peralatan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [],
+            "merefleksi": [
+              "Elektrik dan Elektronika Rumah Tangga Menganalisis gambar teknik (manual) dalam proses perawatan dan perbaikan alat elektronika rumah tangga."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "1.5",
+          "elemen": "Pelaporan Hasil Perbaikan",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Melaksanakan pelaporan sederhana tentang kelengkapan komponen dan fungsi alat elektronika rumah tangga."
+            ],
+            "mengaplikasi": [],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran V hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1.1",
+          "elemen": "Keselamatan dan Kesehatan Kerja (K3)",
+          "kata_kerja_operasional": [
+            "mengenali",
+            "mengenal",
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Mengenali simbol-simbol K3 dari warna dan APD (alat pelindung diri seperti baju overall dan hazmat).",
+            "mengenal berbagai jenis APK.",
+            "menerapkan kebersihan dan kerapian tempat kerja."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "1.2",
+          "elemen": "Peralatan Kerja Praktik",
+          "kata_kerja_operasional": [
+            "mengidentifikasi",
+            "menggunakan",
+            "melakukan"
+          ],
+          "indikator_ketercapaian": [
+            "Mengidentifikasi, mempersiapkan, menggunakan.",
+            "melakukan aktivitas pemeliharaan peralatan/perlengkapan kerja berupa alat tangan, alat ukur, dan alat uji kelistrikan dan elektronik."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "1.3",
+          "elemen": "Komponen Elektrik dan Elektronika Rumah Tangga",
+          "kata_kerja_operasional": [
+            "mengidentifikasi"
+          ],
+          "indikator_ketercapaian": [
+            "Mengidentifikasi perbedaan jenis, bentuk, dan fungsi normal komponen dasar alat elektrik."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "1.4",
+          "elemen": "Perawatan/Perbaikan Sederhana Peralatan",
+          "kata_kerja_operasional": [
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Elektrik dan Elektronika Rumah Tangga Menganalisis gambar teknik (manual) dalam proses perawatan dan perbaikan alat elektronika rumah tangga."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "1.5",
+          "elemen": "Pelaporan Hasil Perbaikan",
+          "kata_kerja_operasional": [],
+          "indikator_ketercapaian": [
+            "Melaksanakan pelaporan sederhana tentang kelengkapan komponen dan fungsi alat elektronika rumah tangga."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

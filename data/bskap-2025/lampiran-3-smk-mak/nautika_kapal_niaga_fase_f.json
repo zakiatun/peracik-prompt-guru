@@ -1,0 +1,667 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.95",
+    "mata_pelajaran": "Nautika Kapal Niaga",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      1016,
+      1024
+    ],
+    "halaman_fase": [
+      1022,
+      1024
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.912582+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Mata pelajaran Nautika Kapal Niaga berfungsi meningkatkan sumber daya manusia yang berkualitas dan kompetitif di bidang pelayaran untuk membekali murid dalam pemenuhan standar dunia industri, dunia usaha, dan dunia kerja nasional maupun internasional sesuai ketentuan International Convention on Standards of Training, Certification and Watchkeeping (STCW) 1978 Amandemen 2010 dan IMO Model Course 7.03 serta Keputusan Badan Pengembangan Sumber Daya Manusia Perhubungan Nomor 60 Tahun 2025 tentang Kurikulum Pendidikan dan Pelatihan Pembentukan dan Peningkatan Kompetensi di Bidang Pelayaran.\n\nMata pelajaran ini diharapkan akan memampukan murid untuk melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan. Murid diharapkan mampu menguasai pengetahuan operasional dasar dan faktual bidang kerja yang spesifik sehingga dapat memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul, dan bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain.\n\nPembelajaran pada mata pelajaran Nautika Kapal Niaga dilakukan dengan berbagai pendekatan, strategi, metode, dan model yang sesuai dengan karakteristik kompetensi yang harus dipelajari murid untuk meningkatkan soft skills dan hard skills. Model-model yang digunakan, antara lain model pembelajaran berbasis proyek (project-based learning), pembelajaran berbasis masalah (problem-based learning), pembelajaran berbasis penemuan (discovery-based learning), pembelajaran berbasis penemuan (inquiry-based learning), serta berbagai model atau metode seperti simulasi, demonstrasi, atau metode pembelajaran lainnya yang relevan.\n\nMata pelajaran Nautika Kapal Niaga berkontribusi dalam membekali murid menjadi kompeten pada bidang nautika kapal niaga yang dilakukan secara berkesadaran, bermakna dan menggembirakan, yang dikembangkan dalam konteks pembelajaran mendalam mencakup aspek-aspek yang penting untuk membentuk generasi yang unggul dan berkarakter, yang meliputi keimanan dan ketakwaan, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi.",
+      "paragraf": [
+        "Mata pelajaran Nautika Kapal Niaga berfungsi meningkatkan sumber daya manusia yang berkualitas dan kompetitif di bidang pelayaran untuk membekali murid dalam pemenuhan standar dunia industri, dunia usaha, dan dunia kerja nasional maupun internasional sesuai ketentuan International Convention on Standards of Training, Certification and Watchkeeping (STCW) 1978 Amandemen 2010 dan IMO Model Course 7.03 serta Keputusan Badan Pengembangan Sumber Daya Manusia Perhubungan Nomor 60 Tahun 2025 tentang Kurikulum Pendidikan dan Pelatihan Pembentukan dan Peningkatan Kompetensi di Bidang Pelayaran.",
+        "Mata pelajaran ini diharapkan akan memampukan murid untuk melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan. Murid diharapkan mampu menguasai pengetahuan operasional dasar dan faktual bidang kerja yang spesifik sehingga dapat memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul, dan bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain.",
+        "Pembelajaran pada mata pelajaran Nautika Kapal Niaga dilakukan dengan berbagai pendekatan, strategi, metode, dan model yang sesuai dengan karakteristik kompetensi yang harus dipelajari murid untuk meningkatkan soft skills dan hard skills. Model-model yang digunakan, antara lain model pembelajaran berbasis proyek (project-based learning), pembelajaran berbasis masalah (problem-based learning), pembelajaran berbasis penemuan (discovery-based learning), pembelajaran berbasis penemuan (inquiry-based learning), serta berbagai model atau metode seperti simulasi, demonstrasi, atau metode pembelajaran lainnya yang relevan.",
+        "Mata pelajaran Nautika Kapal Niaga berkontribusi dalam membekali murid menjadi kompeten pada bidang nautika kapal niaga yang dilakukan secara berkesadaran, bermakna dan menggembirakan, yang dikembangkan dalam konteks pembelajaran mendalam mencakup aspek-aspek yang penting untuk membentuk generasi yang unggul dan berkarakter, yang meliputi keimanan dan ketakwaan, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Nautika Kapal Niaga bertujuan membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menerapkan ilmu pelayaran datar (terrestrial navigation) pada kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan pengoperasian sistem navigasi elektronik (electronic navigation system) pada kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan pengoperasian sistem kemudi dan kompas (compasses and steering system) pada kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan meteorologi (meteorology) dalam pelayaran kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan peraturan pencegahan tubrukan di laut (P2TL) dan dinas jaga kapal niaga (collisions regulation and watchkeeping for officer);",
+          "fokus_kecakapan": "collisions regulation and watchkeeping for officer"
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menerapkan olah gerak dan pengendalian kapal niaga (ship manoeuvring and handling);",
+          "fokus_kecakapan": "ship manoeuvring and handling"
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "menerapkan komunikasi dan isyarat visual pelayaran (visual sign and communication) pada kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 8,
+          "deskripsi": "menerapkan penanganan dan pengaturan muatan (cargo handling and stowage include cargo space inspection and reporting) pada kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 9,
+          "deskripsi": "menerapkan kecakapan bahari (seaman ship) pada kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 10,
+          "deskripsi": "menerapkan pelayaran astronomi (celestial navigation) pada kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 11,
+          "deskripsi": "menganalisis permesinan kapal niaga (ship machinery);",
+          "fokus_kecakapan": "ship machinery"
+        },
+        {
+          "nomor": 12,
+          "deskripsi": "menerapkan kepemimpinan, etos kerja, dan keterampilan kerja sama tim (leadership and teamworking skill) pada kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 13,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 14,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Nautika Kapal Niaga merupakan mata pelajaran yang berisi kompetensi yang harus dikuasai oleh murid yang meliputi pengetahuan, keterampilan, dan sikap pada bidang Pelayaran Niaga sesuai yang dipersyaratkan oleh standar kerja. Murid dapat melanjutkan untuk mengikuti ujian keahlian pelaut guna mendapatkan sertifikat kompetensi keahlian (Certificate of Competency) Ahli Nautika IV (ANT. IV) dan Sertifikat Keterampilan (Certificate of Proficiency) sesuai dengan peraturan International Maritime Organization (IMO) STCW 1978 Amandemen 2010 sehingga siap memasuki dunia kerja sebagai pelaut yang handal, profesional dan produktif, mengembangkan dirinya untuk melanjutkan pendidikan ke jenjang yang lebih tinggi dan mampu menciptakan lapangan kerja. Elemen dan deskripsi elemen mata pelajaran Nautika Kapal Niaga adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Ilmu pelayaran datar (terrestrial navigation)",
+          "deskripsi": "Meliputi penerapan cara menentukan posisi kapal dengan benda-benda di darat meliputi proyeksi bumi, peta, sistem pelampung IALA, buku publikasi navigasi, dan buku harian kapal."
+        },
+        {
+          "elemen": "Sistem navigasi elektronik (electronic navigation system)",
+          "deskripsi": "Meliputi pengoperasian navigasi elektronik untuk menentukan posisi kapal dengan menggunakan GPS, ECDIS, Navtex, AIS, RADAR, Echo-sounders, dan ARPA."
+        },
+        {
+          "elemen": "Sistem kemudi dan kompas (compasses and steering",
+          "deskripsi": "system) Meliputi pengoperasian sistem kemudi dan kompas di kapal berupa penentuan arah medan magnet bumi dan penyimpangan arah kapal, penggunaan kompas magnet, kesalahan pedoman magnet, perawatan kompas magnet, koreksi Elemen Meteorologi (meteorology)"
+        },
+        {
+          "elemen": "Peraturan Pencegahan Tubrukan di Laut (P2TL) dan dinas",
+          "deskripsi": "Jaga (collisions regulation and watchkeeping for officer)"
+        },
+        {
+          "elemen": "Olah gerak dan pengendalian kapal (ship maneuvering and",
+          "deskripsi": "handling)"
+        },
+        {
+          "elemen": "Komunikasi dan isyarat visual pelayaran (visual sign and",
+          "deskripsi": "communication) Deskripsi kompas dan azimuth, penggunaan kompas gasing (gyro compass), perhitungan compass error di kapal dan sistem kemudi manual dan otomatis. Meliputi penerapan instrumen meteorologi sebagai sumber data kapal dalam pelayaran berupa susunan atmosfer bumi, jenis-jenis awan, proses pembentukan front, tekanan udara/angin, kelembaban udara, arus, perkiraan cuaca di laut, dan penggunaan skala beaufort. Meliputi penerapan peraturan internasional tentang pencegahan tubrukan di laut (International Regulations for Preventing Collisions at Sea) 1972 dan prosedur dinas jaga di pelabuhan, di laut, berlabuh jangkar, dan petunjuk pengoperasian kapal. Meliputi penerapan tata cara olah gerak kapal dan pengendalian kapal, baik dalam keadaan berlayar di laut, di alur pelayaran sempit, di perairan dangkal, saat berlabuh jangkar, bersandar di dermaga, tender, olah gerak menolong korban di laut untuk mencapai tujuan dengan safety dan secure. Meliputi penerapan prosedur komunikasi antar kapal, antara kapal dengan pelabuhan, antara kapal dengan stasiun radio pantai, komunikasi marabahaya dan isyarat Elemen Penanganan dan Pengaturan Muatan (cargo handling and stowage include cargo space inspection and reporting)"
+        },
+        {
+          "elemen": "Kecakapan bahari (seaman ship)",
+          "deskripsi": ""
+        },
+        {
+          "elemen": "Pelayaran astronomi (celestial navigation)",
+          "deskripsi": ""
+        },
+        {
+          "elemen": "Permesinan kapal (ship machinery)",
+          "deskripsi": "Deskripsi visual pelayaran sesuai dengan ANNEX IV Colreg 1972 berupa isyarat bendera, isyarat cahaya, dan isyarat bunyi. Meliputi penerapan prinsip-prinsip penanganan, pengaturan, perencanaan, perawatan muatan berupa pemadatan muatan,full and down, dan administrasi dokumen-dokumen muatan. Meliputi penggunaan peralatan kerja, penunjang perawatan, pemeliharaan alat-alat yang ada di atas kapal, khususnya peralatan kerja untuk deck berupa perlengkapan blok dan takal (jangkar, windlass, mooring, arrangement, bolder), penataan kemudi, alat- alat penolong, alat-alat semboyan, alat pencegah pencemaran di laut, dan SOPEP (Shipboard Oil Pollution Emergency Plan) serta penggunaan berbagai jenis tali yang digunakan di atas kapal untuk membuat lashing wire, merawat tali tambat, dan peralatan bongkar muat. Meliputi penerapan penentuan posisi kapal dengan menggunakan benda angkasa berupa sistem tata surya, sistem bola angkasa, almanak nautika, sextant, titik lintang polaris, lintang tengah hari, dan perhitungan posisi kapal. Meliputi pemahaman klasifikasi mesin kapal, pengoperasian mesin utama, mesin bantu, sistem perpipaan, dan mesin pompa di kapal niaga. Kepemimpinan, Etos Kerja dan Keterampilan Kerja Sama Tim (leadership and team working skill) Meliputi penerapan management crew di atas kapal dan pelaksanaan training, antara lain latihan orang jatuh ke laut, latihan orang meninggalkan kapal, dan latihan kebakaran sesuai dengan International Safety Management Code (ISM Code)."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Ilmu pelayaran datar (terrestrial navigation)",
+          "halaman": [
+            1022
+          ],
+          "deskripsi_utuh": "Menerapkan cara menentukan posisi kapal dengan benda-benda di darat yang meliputi proyeksi bumi, peta, sistem pelampung IALA, buku publikasi navigasi, dan buku harian kapal.",
+          "butir_kompetensi": [
+            "Menerapkan cara menentukan posisi kapal dengan benda-benda di darat yang meliputi proyeksi bumi, peta, sistem pelampung IALA, buku publikasi navigasi, dan buku harian kapal."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Sistem navigasi elektronik (electronic navigation system)",
+          "halaman": [
+            1022
+          ],
+          "deskripsi_utuh": "Menerapkan pengoperasian navigasi elektronik untuk menentukan posisi kapal dengan menggunakan GPS, ECDIS, Navtex, AIS, RADAR, Echo-sounders, dan ARPA.",
+          "butir_kompetensi": [
+            "Menerapkan pengoperasian navigasi elektronik untuk menentukan posisi kapal dengan menggunakan GPS, ECDIS, Navtex, AIS, RADAR, Echo-sounders, dan ARPA."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Sistem kemudi dan kompas (compasses and steering",
+          "halaman": [
+            1022
+          ],
+          "deskripsi_utuh": "system) Menerapkan pengoperasian sistem kemudi dan kompas di kapal berupa penentuan arah medan magnet bumi dan penyimpangan arah kapal, penggunaan kompas magnet, kesalahan pedoman magnet, perawatan kompas magnet, koreksi kompas dan azimuth, penggunaan kompas gasing (gyro compass), perhitungan compass error di kapal dan sistem kemudi manual dan otomatis.",
+          "butir_kompetensi": [
+            "system) Menerapkan pengoperasian sistem kemudi dan kompas di kapal berupa penentuan arah medan magnet bumi dan penyimpangan arah kapal, penggunaan kompas magnet, kesalahan pedoman magnet, perawatan kompas magnet, koreksi kompas dan azimuth, penggunaan kompas gasing (gyro compass), perhitungan compass error di kapal dan sistem kemudi manual dan otomatis."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Meteorologi (meteorology)",
+          "halaman": [
+            1022
+          ],
+          "deskripsi_utuh": "Menerapkan instrumen meteorologi sebagai sumber data kapal dalam pelayaran berupa susunan atmosfer bumi, jenis- jenis awan, proses pembentukan front, tekanan udara/angin, kelembaban udara, arus, perkiraan cuaca di laut, dan penggunaan skala beaufort.",
+          "butir_kompetensi": [
+            "Menerapkan instrumen meteorologi sebagai sumber data kapal dalam pelayaran berupa susunan atmosfer bumi, jenis- jenis awan, proses pembentukan front, tekanan udara/angin, kelembaban udara, arus, perkiraan cuaca di laut, dan penggunaan skala beaufort."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Peraturan Pencegahan Tubrukan di Laut (P2TL) dan dinas",
+          "halaman": [
+            1023
+          ],
+          "deskripsi_utuh": "jaga (collisions regulation and watchkeeping for officer) Menerapkan peraturan internasional tentang pencegahan tubrukan di laut (International Regulations for Preventing Collisions at Sea) 1972 dan prosedur dinas jaga di pelabuhan, di laut, berlabuh jangkar, dan petunjuk pengoperasian kapal.",
+          "butir_kompetensi": [
+            "jaga (collisions regulation and watchkeeping for officer) Menerapkan peraturan internasional tentang pencegahan tubrukan di laut (International Regulations for Preventing Collisions at Sea) 1972 dan prosedur dinas jaga di pelabuhan, di laut, berlabuh jangkar, dan petunjuk pengoperasian kapal."
+          ]
+        },
+        {
+          "kode": "6",
+          "elemen": "Olah gerak dan pengendalian kapal (ship maneuvering and",
+          "halaman": [
+            1023
+          ],
+          "deskripsi_utuh": "handling) Menerapkan tata cara olah gerak kapal dan pengendalian kapal, baik dalam keadaan berlayar di laut, di alur pelayaran sempit, di perairan dangkal, saat berlabuh jangkar, bersandar di dermaga, tender, olah gerak menolong korban di laut untuk mencapai tujuan dengan safety dan secure.",
+          "butir_kompetensi": [
+            "handling) Menerapkan tata cara olah gerak kapal dan pengendalian kapal, baik dalam keadaan berlayar di laut, di alur pelayaran sempit, di perairan dangkal, saat berlabuh jangkar, bersandar di dermaga, tender, olah gerak menolong korban di laut untuk mencapai tujuan dengan safety dan secure."
+          ]
+        },
+        {
+          "kode": "7",
+          "elemen": "Komunikasi dan isyarat visual pelayaran (visual sign and",
+          "halaman": [
+            1023
+          ],
+          "deskripsi_utuh": "communication) Menerapkan prosedur komunikasi antar kapal, antara kapal dengan pelabuhan, antara kapal dengan stasiun radio pantai, komunikasi marabahaya dan isyarat visual pelayaran sesuai dengan ANNEX IV Colreg 1972 berupa isyarat bendera, isyarat cahaya, dan isyarat bunyi.",
+          "butir_kompetensi": [
+            "communication) Menerapkan prosedur komunikasi antar kapal, antara kapal dengan pelabuhan, antara kapal dengan stasiun radio pantai, komunikasi marabahaya dan isyarat visual pelayaran sesuai dengan ANNEX IV Colreg 1972 berupa isyarat bendera, isyarat cahaya, dan isyarat bunyi."
+          ]
+        },
+        {
+          "kode": "8",
+          "elemen": "Penanganan dan pengaturan muatan (cargo handling and",
+          "halaman": [
+            1023
+          ],
+          "deskripsi_utuh": "stowage include cargo space inspection and reporting) Menerapkan prinsip-prinsip penanganan, pengaturan, perencanaan, perawatan muatan berupa pemadatan muatan, full and down, dan administrasi dokumen-dokumen muatan.",
+          "butir_kompetensi": [
+            "stowage include cargo space inspection and reporting) Menerapkan prinsip-prinsip penanganan, pengaturan, perencanaan, perawatan muatan berupa pemadatan muatan, full and down, dan administrasi dokumen-dokumen muatan."
+          ]
+        },
+        {
+          "kode": "9",
+          "elemen": "Kecakapan bahari (seaman ship)",
+          "halaman": [
+            1023,
+            1024
+          ],
+          "deskripsi_utuh": "Menerapkan penggunaan peralatan kerja, penunjang perawatan, pemeliharaan alat-alat yang ada di atas kapal, khususnya peralatan kerja untuk deck berupa perlengkapan blok dan takal (jangkar, windlass, mooring, arrangement, bolder), penataan kemudi, alat- alat penolong, alat-alat semboyan, alat pencegah pencemaran di laut, dan SOPEP (Shipboard Oil Pollution Emergency Plan) serta penggunaan berbagai jenis tali yang digunakan di atas kapal untuk membuat lashing wire, merawat tali tambat, dan peralatan bongkar muat.",
+          "butir_kompetensi": [
+            "Menerapkan penggunaan peralatan kerja, penunjang perawatan, pemeliharaan alat-alat yang ada di atas kapal, khususnya peralatan kerja untuk deck berupa perlengkapan blok dan takal (jangkar, windlass, mooring, arrangement, bolder), penataan kemudi, alat- alat penolong, alat-alat semboyan, alat pencegah pencemaran di laut, dan SOPEP (Shipboard Oil Pollution Emergency Plan) serta penggunaan berbagai jenis tali yang digunakan di atas kapal untuk membuat lashing wire, merawat tali tambat, dan peralatan bongkar muat."
+          ]
+        },
+        {
+          "kode": "10",
+          "elemen": "Pelayaran astronomi (celestial navigation)",
+          "halaman": [
+            1024
+          ],
+          "deskripsi_utuh": "Menerapkan penentuan posisi kapal dengan menggunakan benda angkasa berupa sistem tata surya, sistem bola angkasa, almanak nautika, sextant, titik lintang polaris, lintang tengah hari, dan perhitungan posisi kapal.",
+          "butir_kompetensi": [
+            "Menerapkan penentuan posisi kapal dengan menggunakan benda angkasa berupa sistem tata surya, sistem bola angkasa, almanak nautika, sextant, titik lintang polaris, lintang tengah hari, dan perhitungan posisi kapal."
+          ]
+        },
+        {
+          "kode": "11",
+          "elemen": "Permesinan kapal (ship machinery)",
+          "halaman": [
+            1024
+          ],
+          "deskripsi_utuh": "Menganalisis klasifikasi mesin kapal, pengoperasian mesin utama, mesin bantu, sistem perpipaan, dan mesin pompa di kapal niaga.",
+          "butir_kompetensi": [
+            "Menganalisis klasifikasi mesin kapal, pengoperasian mesin utama, mesin bantu, sistem perpipaan, dan mesin pompa di kapal niaga."
+          ]
+        },
+        {
+          "kode": "12",
+          "elemen": "Kepemimpinan, etos kerja dan keterampilan kerja sama tim",
+          "halaman": [
+            1024
+          ],
+          "deskripsi_utuh": "(leadership and team working skill) Menerapkan management crew di atas kapal dan pelaksanaan training, antara lain latihan orang jatuh ke laut, latihan orang meninggalkan kapal, dan latihan kebakaran sesuai dengan International Safety Management Code (ISM Code).",
+          "butir_kompetensi": [
+            "(leadership and team working skill) Menerapkan management crew di atas kapal dan pelaksanaan training, antara lain latihan orang jatuh ke laut, latihan orang meninggalkan kapal, dan latihan kebakaran sesuai dengan International Safety Management Code (ISM Code)."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [
+        "Mata pelajaran Nautika Kapal Niaga berkontribusi dalam membekali murid menjadi kompeten pada bidang nautika kapal niaga yang dilakukan secara berkesadaran, bermakna dan menggembirakan, yang dikembangkan dalam konteks pembelajaran mendalam mencakup aspek-aspek yang penting untuk membentuk generasi yang unggul dan berkarakter, yang meliputi keimanan dan ketakwaan, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi."
+      ],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' ditemukan pada teks mapel ini.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": []
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 14,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Nautika Kapal Niaga dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Nautika Kapal Niaga.",
+          "fokus_elemen": [
+            "Ilmu pelayaran datar (terrestrial navigation)",
+            "Sistem navigasi elektronik (electronic navigation system)",
+            "Sistem kemudi dan kompas (compasses and steering",
+            "Peraturan Pencegahan Tubrukan di Laut (P2TL) dan dinas",
+            "Olah gerak dan pengendalian kapal (ship maneuvering and",
+            "Komunikasi dan isyarat visual pelayaran (visual sign and",
+            "Kecakapan bahari (seaman ship)",
+            "Pelayaran astronomi (celestial navigation)",
+            "Permesinan kapal (ship machinery)"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Ilmu pelayaran datar (terrestrial navigation)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan cara menentukan posisi kapal dengan benda-benda di darat yang meliputi proyeksi bumi, peta, sistem pelampung IALA, buku publikasi navigasi, dan buku harian kapal."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Sistem navigasi elektronik (electronic navigation system)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pengoperasian navigasi elektronik untuk menentukan posisi kapal dengan menggunakan GPS, ECDIS, Navtex, AIS, RADAR, Echo-sounders, dan ARPA."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Sistem kemudi dan kompas (compasses and steering",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "system) Menerapkan pengoperasian sistem kemudi dan kompas di kapal berupa penentuan arah medan magnet bumi dan penyimpangan arah kapal, penggunaan kompas magnet, kesalahan pedoman magnet, perawatan kompas magnet, koreksi kompas dan azimuth, penggunaan kompas gasing (gyro compass), perhitungan compass error di kapal dan sistem kemudi manual dan otomatis."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Meteorologi (meteorology)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan instrumen meteorologi sebagai sumber data kapal dalam pelayaran berupa susunan atmosfer bumi, jenis- jenis awan, proses pembentukan front, tekanan udara/angin, kelembaban udara, arus, perkiraan cuaca di laut, dan penggunaan skala beaufort."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Peraturan Pencegahan Tubrukan di Laut (P2TL) dan dinas",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "jaga (collisions regulation and watchkeeping for officer) Menerapkan peraturan internasional tentang pencegahan tubrukan di laut (International Regulations for Preventing Collisions at Sea) 1972 dan prosedur dinas jaga di pelabuhan, di laut, berlabuh jangkar, dan petunjuk pengoperasian kapal."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Olah gerak dan pengendalian kapal (ship maneuvering and",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "handling) Menerapkan tata cara olah gerak kapal dan pengendalian kapal, baik dalam keadaan berlayar di laut, di alur pelayaran sempit, di perairan dangkal, saat berlabuh jangkar, bersandar di dermaga, tender, olah gerak menolong korban di laut untuk mencapai tujuan dengan safety dan secure."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "7",
+          "elemen": "Komunikasi dan isyarat visual pelayaran (visual sign and",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "communication) Menerapkan prosedur komunikasi antar kapal, antara kapal dengan pelabuhan, antara kapal dengan stasiun radio pantai, komunikasi marabahaya dan isyarat visual pelayaran sesuai dengan ANNEX IV Colreg 1972 berupa isyarat bendera, isyarat cahaya, dan isyarat bunyi."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "8",
+          "elemen": "Penanganan dan pengaturan muatan (cargo handling and",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "stowage include cargo space inspection and reporting) Menerapkan prinsip-prinsip penanganan, pengaturan, perencanaan, perawatan muatan berupa pemadatan muatan, full and down, dan administrasi dokumen-dokumen muatan."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "9",
+          "elemen": "Kecakapan bahari (seaman ship)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan penggunaan peralatan kerja, penunjang perawatan, pemeliharaan alat-alat yang ada di atas kapal, khususnya peralatan kerja untuk deck berupa perlengkapan blok dan takal (jangkar, windlass, mooring, arrangement, bolder), penataan kemudi, alat- alat penolong, alat-alat semboyan, alat pencegah pencemaran di laut, dan SOPEP (Shipboard Oil Pollution Emergency Plan) serta penggunaan berbagai jenis tali yang digunakan di atas kapal untuk membuat lashing wire, merawat tali tambat, dan peralatan bongkar muat."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "10",
+          "elemen": "Pelayaran astronomi (celestial navigation)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan penentuan posisi kapal dengan menggunakan benda angkasa berupa sistem tata surya, sistem bola angkasa, almanak nautika, sextant, titik lintang polaris, lintang tengah hari, dan perhitungan posisi kapal."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "11",
+          "elemen": "Permesinan kapal (ship machinery)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [],
+            "merefleksi": [
+              "Menganalisis klasifikasi mesin kapal, pengoperasian mesin utama, mesin bantu, sistem perpipaan, dan mesin pompa di kapal niaga."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "12",
+          "elemen": "Kepemimpinan, etos kerja dan keterampilan kerja sama tim",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "(leadership and team working skill) Menerapkan management crew di atas kapal dan pelaksanaan training, antara lain latihan orang jatuh ke laut, latihan orang meninggalkan kapal, dan latihan kebakaran sesuai dengan International Safety Management Code (ISM Code)."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Ilmu pelayaran datar (terrestrial navigation)",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menentukan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan cara menentukan posisi kapal dengan benda-benda di darat yang meliputi proyeksi bumi, peta, sistem pelampung IALA, buku publikasi navigasi, dan buku harian kapal."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Sistem navigasi elektronik (electronic navigation system)",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menentukan",
+            "menggunakan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pengoperasian navigasi elektronik untuk menentukan posisi kapal dengan menggunakan GPS, ECDIS, Navtex, AIS, RADAR, Echo-sounders, dan ARPA."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Sistem kemudi dan kompas (compasses and steering",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "system) Menerapkan pengoperasian sistem kemudi dan kompas di kapal berupa penentuan arah medan magnet bumi dan penyimpangan arah kapal, penggunaan kompas magnet, kesalahan pedoman magnet, perawatan kompas magnet, koreksi kompas dan azimuth, penggunaan kompas gasing (gyro compass), perhitungan compass error di kapal dan sistem kemudi manual dan otomatis."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Meteorologi (meteorology)",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan instrumen meteorologi sebagai sumber data kapal dalam pelayaran berupa susunan atmosfer bumi, jenis- jenis awan, proses pembentukan front, tekanan udara/angin, kelembaban udara, arus, perkiraan cuaca di laut, dan penggunaan skala beaufort."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Peraturan Pencegahan Tubrukan di Laut (P2TL) dan dinas",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "jaga (collisions regulation and watchkeeping for officer) Menerapkan peraturan internasional tentang pencegahan tubrukan di laut (International Regulations for Preventing Collisions at Sea) 1972 dan prosedur dinas jaga di pelabuhan, di laut, berlabuh jangkar, dan petunjuk pengoperasian kapal."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Olah gerak dan pengendalian kapal (ship maneuvering and",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "handling) Menerapkan tata cara olah gerak kapal dan pengendalian kapal, baik dalam keadaan berlayar di laut, di alur pelayaran sempit, di perairan dangkal, saat berlabuh jangkar, bersandar di dermaga, tender, olah gerak menolong korban di laut untuk mencapai tujuan dengan safety dan secure."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "7",
+          "elemen": "Komunikasi dan isyarat visual pelayaran (visual sign and",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "communication) Menerapkan prosedur komunikasi antar kapal, antara kapal dengan pelabuhan, antara kapal dengan stasiun radio pantai, komunikasi marabahaya dan isyarat visual pelayaran sesuai dengan ANNEX IV Colreg 1972 berupa isyarat bendera, isyarat cahaya, dan isyarat bunyi."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "8",
+          "elemen": "Penanganan dan pengaturan muatan (cargo handling and",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "stowage include cargo space inspection and reporting) Menerapkan prinsip-prinsip penanganan, pengaturan, perencanaan, perawatan muatan berupa pemadatan muatan, full and down, dan administrasi dokumen-dokumen muatan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "9",
+          "elemen": "Kecakapan bahari (seaman ship)",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "membuat"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan penggunaan peralatan kerja, penunjang perawatan, pemeliharaan alat-alat yang ada di atas kapal, khususnya peralatan kerja untuk deck berupa perlengkapan blok dan takal (jangkar, windlass, mooring, arrangement, bolder), penataan kemudi, alat- alat penolong, alat-alat semboyan, alat pencegah pencemaran di laut, dan SOPEP (Shipboard Oil Pollution Emergency Plan) serta penggunaan berbagai jenis tali yang digunakan di atas kapal untuk membuat lashing wire, merawat tali tambat, dan peralatan bongkar muat."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Unjuk Kerja / Proyek (pembuatan representasi, diagram, produk, atau praktik)",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "10",
+          "elemen": "Pelayaran astronomi (celestial navigation)",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menggunakan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan penentuan posisi kapal dengan menggunakan benda angkasa berupa sistem tata surya, sistem bola angkasa, almanak nautika, sextant, titik lintang polaris, lintang tengah hari, dan perhitungan posisi kapal."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "11",
+          "elemen": "Permesinan kapal (ship machinery)",
+          "kata_kerja_operasional": [
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Menganalisis klasifikasi mesin kapal, pengoperasian mesin utama, mesin bantu, sistem perpipaan, dan mesin pompa di kapal niaga."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "12",
+          "elemen": "Kepemimpinan, etos kerja dan keterampilan kerja sama tim",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "(leadership and team working skill) Menerapkan management crew di atas kapal dan pelaksanaan training, antara lain latihan orang jatuh ke laut, latihan orang meninggalkan kapal, dan latihan kebakaran sesuai dengan International Safety Management Code (ISM Code)."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

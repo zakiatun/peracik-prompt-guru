@@ -1,0 +1,531 @@
+/* Modul 1 — tata letak asimetris 42% : 58% di atas kanvas #F3F3F3, jarak 12px (DESIGN.md 5.1) */
+.m1-root {
+  display: grid;
+  grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
+  gap: 12px;
+  align-items: start;
+}
+
+@media (max-width: 1100px) {
+  .m1-root {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.m1-input-panel,
+.m1-output-panel {
+  padding: 0;
+  min-width: 0;
+}
+
+.m1-output-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 18px 18px;
+}
+
+/* ---------- Panel kiri: bagian dipisah hairline, bukan kartu bersarang ---------- */
+.m1-section {
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.m1-section--last {
+  border-bottom: none;
+}
+
+.m1-section__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.m1-section__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.m1-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.m1-lingkup-switch {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.m1-lingkup-switch .segmented__item {
+  flex: 1 1 auto;
+  text-align: center;
+}
+
+.m1-semester-grid--single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.m1-field--wide {
+  grid-column: 1 / -1;
+}
+
+.m1-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.m1-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.m1-input {
+  height: 34px;
+  width: 100%;
+  min-width: 0;
+  padding: 0 10px;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+}
+
+.m1-input:focus-visible,
+.m1-toggle:focus-visible,
+.m1-icon-btn:focus-visible {
+  outline: 2px solid var(--accent-violet-visual);
+  outline-offset: 1px;
+}
+
+.m1-input:disabled {
+  background-color: var(--bg-surface-muted);
+  color: var(--text-subtle);
+  cursor: not-allowed;
+}
+
+.m1-input--compact {
+  width: 64px;
+  text-align: right;
+}
+
+.m1-unit {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* ---------- Jadwal mingguan ---------- */
+.m1-schedule {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.m1-schedule__row {
+  display: grid;
+  grid-template-columns: 44px 80px 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.m1-schedule__row:last-child {
+  border-bottom: none;
+}
+
+.m1-schedule__row.is-disabled .m1-schedule__day {
+  color: var(--text-subtle);
+}
+
+.m1-schedule__day {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.m1-schedule__jp {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  justify-self: end;
+}
+
+.m1-schedule__note {
+  justify-self: end;
+  font-size: 12px;
+  color: var(--text-subtle);
+}
+
+.m1-toggle {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--border-input);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.m1-toggle--on {
+  background-color: var(--accent-violet-cta);
+}
+
+.m1-toggle:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.m1-toggle__knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background-color: #ffffff;
+  transition: transform 0.15s ease;
+}
+
+.m1-toggle--on .m1-toggle__knob {
+  transform: translateX(18px);
+}
+
+/* ---------- Rentang semester ---------- */
+.m1-semester-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.m1-fieldset {
+  margin: 0;
+  padding: 0;
+  border: none;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.m1-legend {
+  padding: 0 0 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* ---------- Agenda ---------- */
+.m1-hint {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.m1-hint--warn {
+  color: var(--semantic-apricot-text);
+}
+
+.m1-hint--error {
+  color: var(--semantic-rose-text);
+}
+
+.m1-empty,
+.m1-empty-cell {
+  margin: 0;
+  padding: 10px 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.m1-empty-cell {
+  padding: 18px 14px;
+  text-align: center;
+}
+
+.m1-agenda-wrap {
+  max-height: 264px;
+  overflow-y: auto;
+}
+
+.m1-agenda-table th,
+.m1-agenda-table td {
+  padding: 8px 10px;
+}
+
+.m1-nowrap {
+  white-space: nowrap;
+}
+
+.m1-cell-action {
+  width: 36px;
+  text-align: right;
+}
+
+.m1-icon-btn {
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: var(--radius-badge);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.m1-icon-btn:hover {
+  background-color: var(--semantic-rose-bg);
+  color: var(--semantic-rose-text);
+}
+
+.m1-agenda-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 12px;
+  align-items: end;
+}
+
+.m1-add-btn {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+.m1-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- Panel kanan: strip 3 metrik dalam satu panel horizontal ---------- */
+.m1-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-subpanel);
+}
+
+.m1-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px;
+  min-width: 0;
+}
+
+.m1-metric + .m1-metric {
+  border-left: 1px solid var(--border-hairline);
+}
+
+.m1-metric__title {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.m1-metric__values {
+  display: flex;
+  gap: 20px;
+}
+
+.m1-metric__value {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.m1-metric__value b {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+.m1-metric__value small {
+  font-size: 11.5px;
+  color: var(--text-subtle);
+}
+
+.m1-metric__foot {
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+@media (max-width: 760px) {
+  .m1-strip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .m1-metric + .m1-metric {
+    border-left: none;
+    border-top: 1px solid var(--border-hairline);
+  }
+}
+
+/* ---------- Segmented progress bar (per pekan) ---------- */
+.m1-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.m1-bars__legend {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.m1-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.m1-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.m1-bar-row {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 52px;
+  align-items: center;
+  gap: 10px;
+}
+
+.m1-bar-row__label {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.m1-bar-row__count {
+  font-size: 12.5px;
+  text-align: right;
+  color: var(--text-secondary);
+}
+
+.m1-bar {
+  display: grid;
+  gap: 3px;
+  height: 18px;
+}
+
+.m1-bar__tick {
+  display: block;
+  height: 100%;
+  min-width: 2px;
+  border-radius: 2px;
+  background-color: var(--border-hairline);
+}
+
+.m1-swatch--efektif,
+.m1-bar__tick--efektif {
+  background-color: var(--semantic-emerald-bar, #5BB98A);
+}
+
+.m1-swatch--tidak,
+.m1-bar__tick--tidak_efektif {
+  background-color: var(--semantic-apricot-bar, #FFB96F);
+}
+
+.m1-swatch--libur,
+.m1-bar__tick--libur {
+  background-color: var(--semantic-rose-text, #B93842);
+}
+
+.m1-warnings {
+  margin: 0;
+  padding: 10px 14px 10px 28px;
+  border-radius: var(--radius-subpanel);
+  background-color: var(--semantic-apricot-tint);
+  color: var(--semantic-apricot-text);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+/* ---------- Tabel rincian bulanan ---------- */
+.m1-table-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.m1-table th.m1-num,
+.m1-table td.m1-num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.m1-table {
+  min-width: 620px;
+}
+
+.m1-table .m1-rowhead {
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 13.5px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.m1-note {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  min-width: 140px;
+}
+
+.m1-table tfoot th,
+.m1-table tfoot td {
+  background-color: var(--bg-table-header);
+  border-top: 1px solid var(--border-hairline);
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+.m1-table tfoot th {
+  text-align: left;
+}
+
+.m1-total--sub th,
+.m1-total--sub td {
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.m1-total--net th,
+.m1-total--net td {
+  color: var(--semantic-emerald-text);
+  background-color: var(--semantic-emerald-tint);
+}

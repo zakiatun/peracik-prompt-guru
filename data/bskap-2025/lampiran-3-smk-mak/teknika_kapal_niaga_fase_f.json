@@ -1,0 +1,685 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.94",
+    "mata_pelajaran": "Teknika Kapal Niaga",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      1009,
+      1016
+    ],
+    "halaman_fase": [
+      1014,
+      1016
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.902524+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Mata pelajaran Teknika Kapal Niaga berfungsi meningkatkan sumber daya manusia yang berkualitas dan kompetitif di bidang pelayaran untuk membekali murid dalam pemenuhan standar dunia industri, dunia usaha, dan dunia kerja nasional maupun internasional sesuai International Convention on Standards of Training, Certification and Watchkeeping (STCW) 1978 Amandemen 2010 dan IMO Model Course 7.04 serta Keputusan Badan Pengembangan Sumber Daya Manusia Perhubungan Nomor 60 Tahun 2025 tentang Kurikulum Pendidikan dan Pelatihan Pembentukan dan Peningkatan Kompetensi di Bidang Pelayaran.\n\nMata pelajaran ini diharapkan akan memampukan murid untuk melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan. Murid diharapkan mampu menguasai pengetahuan operasional dasar dan faktual bidang kerja yang spesifik sehingga dapat memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul, dan bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain.\n\nPembelajaran pada mata pelajaran Teknika Kapal Niaga dilakukan dengan berbagai pendekatan, strategi, metode, dan model yang sesuai dengan karakteristik kompetensi yang harus dipelajari murid untuk meningkatkan soft skills dan hard skills. Model-model yang digunakan, antara lain model pembelajaran berbasis proyek (project-based learning), pembelajaran berbasis penyingkapan (discovery-based learning), pembelajaran berbasis masalah (problem-based learning), atau pembelajaran berbasis penemuan (inquiry-based learning), serta berbagai model dan metode pembelajaran lainnya yang relevan.\n\nMata pelajaran Teknika Kapal Niaga berkontribusi dalam membekali murid menjadi ahli pada bidang teknika kapal niaga yang dilakukan secara berkesadaran, bermakna dan menggembirakan, yang dikembangkan dalam konteks pembelajaran mendalam mencakup aspek-aspek yang penting untuk membentuk generasi yang unggul dan berkarakter, yang meliputi keimanan dan ketakwaan terhadap Tuhan YME, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi.",
+      "paragraf": [
+        "Mata pelajaran Teknika Kapal Niaga berfungsi meningkatkan sumber daya manusia yang berkualitas dan kompetitif di bidang pelayaran untuk membekali murid dalam pemenuhan standar dunia industri, dunia usaha, dan dunia kerja nasional maupun internasional sesuai International Convention on Standards of Training, Certification and Watchkeeping (STCW) 1978 Amandemen 2010 dan IMO Model Course 7.04 serta Keputusan Badan Pengembangan Sumber Daya Manusia Perhubungan Nomor 60 Tahun 2025 tentang Kurikulum Pendidikan dan Pelatihan Pembentukan dan Peningkatan Kompetensi di Bidang Pelayaran.",
+        "Mata pelajaran ini diharapkan akan memampukan murid untuk melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan. Murid diharapkan mampu menguasai pengetahuan operasional dasar dan faktual bidang kerja yang spesifik sehingga dapat memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul, dan bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain.",
+        "Pembelajaran pada mata pelajaran Teknika Kapal Niaga dilakukan dengan berbagai pendekatan, strategi, metode, dan model yang sesuai dengan karakteristik kompetensi yang harus dipelajari murid untuk meningkatkan soft skills dan hard skills. Model-model yang digunakan, antara lain model pembelajaran berbasis proyek (project-based learning), pembelajaran berbasis penyingkapan (discovery-based learning), pembelajaran berbasis masalah (problem-based learning), atau pembelajaran berbasis penemuan (inquiry-based learning), serta berbagai model dan metode pembelajaran lainnya yang relevan.",
+        "Mata pelajaran Teknika Kapal Niaga berkontribusi dalam membekali murid menjadi ahli pada bidang teknika kapal niaga yang dilakukan secara berkesadaran, bermakna dan menggembirakan, yang dikembangkan dalam konteks pembelajaran mendalam mencakup aspek-aspek yang penting untuk membentuk generasi yang unggul dan berkarakter, yang meliputi keimanan dan ketakwaan terhadap Tuhan YME, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Teknika Kapal Niaga bertujuan membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menerapkan dinas jaga mesin (engineering watch) kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan pengoperasian mesin penggerak utama (main propulsion engine) kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan pengoperasian permesinan bantu (auxiliary machinery) kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan pengoperasian sistem kelistrikan (marine electrical system) kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan rangkaian elektronika (electronics) kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menerapkan pengoperasian sistem kontrol (control system) mesin kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "menganalisis ilmu bahan (fabrication and repair materials) yang digunakan dalam kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 8,
+          "deskripsi": "menganalisis gambar desain permesinan kapal niaga (marine engineering drawing and design) kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 9,
+          "deskripsi": "menerapkan perawatan dan perbaikan permesinan kapal niaga (maintenance and repair) kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 10,
+          "deskripsi": "menerapkan pengoperasian peralatan kerja manual dan bertenaga (use of hand maintenance tools) kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 11,
+          "deskripsi": "menerapkan penentuan sistem perawatan permesinan (marine engineering maintenance system) kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 12,
+          "deskripsi": "menerapkan kepemimpinan, etos kerja, dan keterampilan kerja sama tim (leadership and teamworking skills) kapal niaga;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 13,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi); dan",
+          "fokus_kecakapan": "perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi"
+        },
+        {
+          "nomor": 14,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Teknika Kapal Niaga berfokus pada pengembangan kompetensi berpikir yang menekankan pada pembentukan sikap profesional, penguasaan keterampilan teknis terapan, kemampuan menganalisis dan mengevaluasi sistem, serta peralatan di ruang mesin kapal niaga. Murid dikenalkan tentang wawasan untuk memberikan pengalaman kontekstual agar mampu mengenali peran, tanggung jawab, dan lingkungan kerja sebagai teknisi atau perwira mesin di atas kapal. Pendekatan pembelajaran mengintegrasikan konsep teknik mesin lanjutan dengan praktik pemeliharaan dan pengoperasian sistem permesinan secara sistematis dan sesuai dengan regulasi internasional seperti STCW 1978 Amandemen 2010. Elemen dan deskripsi elemen mata pelajaran Teknika Kapal Niaga adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Dinas jaga mesin (engineering watch)",
+          "deskripsi": "Meliputi penerapan prosedur dalam jaga laut, jaga pelabuhan, jaga berlabuh jangkar, antara lain serah terima jam jaga, tugas rutin selama jaga, pengisian log book, tugas yang terkait dengan serah terima jaga sesuai dengan peraturan perundang-undangan yang berlaku dan STCW 1978 Amandemen 2010."
+        },
+        {
+          "elemen": "Mesin penggerak utama (main propulsion engine)",
+          "deskripsi": "Meliputi pengoperasian mesin penggerak utama kapal yang terdiri dari fungsi dan cara kerja mesin diesel dan turbin uap, antara lain sistem pendingin, pelumas, bahan bakar, perhitungan sederhana motor diesel keterkaitannya dengan pesawat bantu, jenis-jenis turbin uap, proses perubahan tenaga uap menjadi tenaga kecepatan, segitiga kecepatan, dan perhitungan daya guna turbin uap."
+        },
+        {
+          "elemen": "Permesinan bantu (auxiliary machinery)",
+          "deskripsi": "Meliputi pengoperasian permesinan bantu di kapal, antara lain generator diesel, pompa-pompa, kompresor udara, purifier dan clarifier, oily water separator (OWS), alat penghantar panas (heat exchanger), fresh water generator, incinerator, sewage plant, mesin jangkar dan penggulung tros, mesin kemudi, mesin pendingin, penataan pipa, dan perhitungan sederhana pompa-pompa. Elemen Sistem Kelistrikan Kapal (marine electrical system)"
+        },
+        {
+          "elemen": "Elektronika (electronics)",
+          "deskripsi": ""
+        },
+        {
+          "elemen": "Sistem kontrol (control system)",
+          "deskripsi": ""
+        },
+        {
+          "elemen": "Ilmu bahan (fabrication and repair materials)",
+          "deskripsi": ""
+        },
+        {
+          "elemen": "Menggambar desain permesinan (marine engineering",
+          "deskripsi": "drawing and design)"
+        },
+        {
+          "elemen": "Perawatan dan perbaikan permesinan kapal (maintenance",
+          "deskripsi": "and repair) Deskripsi Meliputi pengoperasian sistem kelistrikan kapal, antara lain perawatan sistem kelistrikan, rangkaian listrik, alat ukur, prinsip dasar kelistrikan generator alternating current (AC) dan direct current (DC). Meliputi penerapan sistem elektronik di kapal, antara lain dasar-dasar elektronika, penghantar arus listrik, jenis-jenis dioda, transistor, kapasitor, induktor, penerima sinyal (receiver), penguat dan relay. Meliputi pengoperasian sistem kontrol di kapal, antara lain alat pengukuran sistem kontrol, instrumen panel kontrol, dan sistem kontrol pada permesinan kapal. Meliputi pemahaman jenis dan sifat bahan material yang digunakan di kapal, antara lain dasar metalurgi, bahan nonmetallic, jenis-jenis baja, heat treatment, bahan pengasah, dan bahan pelumas. Meliputi pembuatan dan membaca desain gambar komponen permesinan kapal, antara lain tipe gambar, garis kerja dan ukuran, proyeksi aksonometri, proyeksi ortogonal, gambar potongan, dan gambar kerja. Meliputi pelaksanaan perawatan dan perbaikan permesinan kapal, antara lain troubleshooting, alat ukur, perbaikan darurat/sementara, jadwal perawatan dan perbaikan sesuai dengan planning maintenance system (PMS)."
+        },
+        {
+          "elemen": "Penggunaan peralatan kerja manual dan bertenaga (use of",
+          "deskripsi": "hand and power tools) Meliputi pengoperasian peralatan kerja manual dan otomatis serta peralatan bertenaga, antara lain perkakas tangan, alat ukur, jenis-jenis las, dan mesin perkakas."
+        },
+        {
+          "elemen": "Sistem perawatan permesinan kapal (marine engineering",
+          "deskripsi": "maintenance system) Meliputi penerapan penentuan jenis kegiatan pada sistem perawatan permesinan kapal, prosedur perencanaan, penjadwalan, pelaksanaan perawatan, administrasi perawatan, dan pemakaian suku cadang sesuai standar manajemen keselamatan internasional. Kepemimpinan, Etos Kerja dan Keterampilan Kerja Sama Tim (leadership and teamworking skills) Meliputi penerapan kepemimpinan, etos kerja, dan keterampilan kerja sama tim di kapal, antara lain latihan orang jatuh ke laut, latihan orang meninggalkan kapal, latihan kebakaran di kamar mesin sesuai dengan International Safety Management Code (ISM Code)."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Dinas jaga mesin (engineering watch)",
+          "halaman": [
+            1014
+          ],
+          "deskripsi_utuh": "Menerapkan prosedur jaga laut, jaga pelabuhan, dan jaga saat berlabuh jangkar, mulai dari serah terima jaga, pelaksanaan tugas rutin, pengisian log book, hingga penyelesaian jaga, serta menilai kesesuaiannya dengan peraturan perundang-undangan dan STCW 1978 Amandemen 2010.",
+          "butir_kompetensi": [
+            "Menerapkan prosedur jaga laut, jaga pelabuhan, dan jaga saat berlabuh jangkar, mulai dari serah terima jaga, pelaksanaan tugas rutin, pengisian log book, hingga penyelesaian jaga, serta menilai kesesuaiannya dengan peraturan perundang-undangan dan STCW 1978 Amandemen 2010."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Mesin penggerak utama (main propulsion engine)",
+          "halaman": [
+            1014,
+            1015
+          ],
+          "deskripsi_utuh": "Menganalisis pengoperasian mesin penggerak utama kapal, dengan menerapkan fungsi dan cara kerja mesin diesel serta turbin uap; serta menerapkan kinerja sistem pendukung seperti sistem pendingin, pelumasan, bahan bakar, serta melakukan perhitungan sederhana motor diesel dan daya guna turbin uap, termasuk dengan pesawat bantu, jenis-jenis turbin uap, proses konversi tenaga uap menjadi tenaga gerak, segitiga kecepatan, dan perhitungan daya guna turbin uap.",
+          "butir_kompetensi": [
+            "Menganalisis pengoperasian mesin penggerak utama kapal, dengan menerapkan fungsi dan cara kerja mesin diesel serta turbin uap.",
+            "menerapkan kinerja sistem pendukung seperti sistem pendingin, pelumasan, bahan bakar, serta melakukan perhitungan sederhana motor diesel dan daya guna turbin uap, termasuk dengan pesawat bantu, jenis-jenis turbin uap, proses konversi tenaga uap menjadi tenaga gerak, segitiga kecepatan, dan perhitungan daya guna turbin uap."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Permesinan bantu (auxiliary machinery)",
+          "halaman": [
+            1015
+          ],
+          "deskripsi_utuh": "Menerapkan pengoperasian dan menganalisis permesinan bantu di kapal, antara lain generator diesel, pompa-pompa, kompresor udara, purifier dan clarifier, oily water separator (OWS), alat penghantar panas (heat exchanger), fresh water generator, incinerator, sewage plant, mesin jangkar dan penggulung tros, mesin kemudi, mesin pendingin, penataan pipa, dan perhitungan sederhana pompa-pompa.",
+          "butir_kompetensi": [
+            "Menerapkan pengoperasian dan menganalisis permesinan bantu di kapal, antara lain generator diesel, pompa-pompa, kompresor udara, purifier dan clarifier, oily water separator (OWS), alat penghantar panas (heat exchanger), fresh water generator, incinerator, sewage plant, mesin jangkar dan penggulung tros, mesin kemudi, mesin pendingin, penataan pipa, dan perhitungan sederhana pompa-pompa."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Sistem kelistrikan kapal (marine electrical system)",
+          "halaman": [
+            1015
+          ],
+          "deskripsi_utuh": "Menerapkan pengoperasian sistem kelistrikan kapal, antara lain perawatan sistem kelistrikan, rangkaian listrik, alat ukur, prinsip dasar kelistrikan generator alternating current (AC) dan direct current (DC).",
+          "butir_kompetensi": [
+            "Menerapkan pengoperasian sistem kelistrikan kapal, antara lain perawatan sistem kelistrikan, rangkaian listrik, alat ukur, prinsip dasar kelistrikan generator alternating current (AC) dan direct current (DC)."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Elektronika (electronics)",
+          "halaman": [
+            1015
+          ],
+          "deskripsi_utuh": "Menerapkan sistem elektronik di kapal, antara lain dasar-dasar elektronika, penghantar arus listrik, jenis-jenis dioda, transistor, kapasitor, induktor, penerima sinyal (receiver), penguat, dan relay.",
+          "butir_kompetensi": [
+            "Menerapkan sistem elektronik di kapal, antara lain dasar-dasar elektronika, penghantar arus listrik, jenis-jenis dioda, transistor, kapasitor, induktor, penerima sinyal (receiver), penguat, dan relay."
+          ]
+        },
+        {
+          "kode": "6",
+          "elemen": "Sistem kontrol (control system)",
+          "halaman": [
+            1015
+          ],
+          "deskripsi_utuh": "Menerapkan pengoperasian sistem kontrol di kapal, antara lain alat pengukuran sistem kontrol, instrumen panel kontrol, dan sistem kontrol pada permesinan kapal.",
+          "butir_kompetensi": [
+            "Menerapkan pengoperasian sistem kontrol di kapal, antara lain alat pengukuran sistem kontrol, instrumen panel kontrol, dan sistem kontrol pada permesinan kapal."
+          ]
+        },
+        {
+          "kode": "7",
+          "elemen": "Ilmu bahan (fabrication and repair materials)",
+          "halaman": [
+            1015
+          ],
+          "deskripsi_utuh": "Menganalisis jenis dan sifat bahan material yang digunakan di kapal, antara lain dasar metalurgi, bahan nonmetallic, jenis-jenis baja, heat treatment, bahan pengasah, dan bahan pelumas.",
+          "butir_kompetensi": [
+            "Menganalisis jenis dan sifat bahan material yang digunakan di kapal, antara lain dasar metalurgi, bahan nonmetallic, jenis-jenis baja, heat treatment, bahan pengasah, dan bahan pelumas."
+          ]
+        },
+        {
+          "kode": "8",
+          "elemen": "Menggambar desain permesinan (marine engineering",
+          "halaman": [
+            1016
+          ],
+          "deskripsi_utuh": "drawing and design) Menerapkan pembuatan dan menganalisis desain gambar komponen permesinan kapal, antara lain tipe gambar, garis kerja dan ukuran, proyeksi aksonometri, proyeksi ortogonal, gambar potongan, dan gambar kerja.",
+          "butir_kompetensi": [
+            "drawing and design) Menerapkan pembuatan dan menganalisis desain gambar komponen permesinan kapal, antara lain tipe gambar, garis kerja dan ukuran, proyeksi aksonometri, proyeksi ortogonal, gambar potongan, dan gambar kerja."
+          ]
+        },
+        {
+          "kode": "9",
+          "elemen": "Perawatan dan perbaikan permesinan kapal (maintenance",
+          "halaman": [
+            1016
+          ],
+          "deskripsi_utuh": "and repair) Menganalisis pelaksanaan perawatan dan perbaikan permesinan kapal, antara lain troubleshooting, alat ukur, perbaikan darurat/sementara, jadwal perawatan, dan perbaikan sesuai dengan planning maintenance system (PMS).",
+          "butir_kompetensi": [
+            "and repair) Menganalisis pelaksanaan perawatan dan perbaikan permesinan kapal, antara lain troubleshooting, alat ukur, perbaikan darurat/sementara, jadwal perawatan, dan perbaikan sesuai dengan planning maintenance system (PMS)."
+          ]
+        },
+        {
+          "kode": "10",
+          "elemen": "Penggunaan peralatan kerja manual dan bertenaga (use of",
+          "halaman": [
+            1016
+          ],
+          "deskripsi_utuh": "hand and power tools) Menerapkan pengoperasian peralatan kerja manual dan otomatis serta peralatan bertenaga, antara lain perkakas tangan, alat ukur, jenis-jenis las, dan mesin perkakas.",
+          "butir_kompetensi": [
+            "hand and power tools) Menerapkan pengoperasian peralatan kerja manual dan otomatis serta peralatan bertenaga, antara lain perkakas tangan, alat ukur, jenis-jenis las, dan mesin perkakas."
+          ]
+        },
+        {
+          "kode": "11",
+          "elemen": "Sistem perawatan permesinan kapal (marine engineering",
+          "halaman": [
+            1016
+          ],
+          "deskripsi_utuh": "maintenance system) Menerapkan penentuan jenis kegiatan pada sistem perawatan permesinan kapal, prosedur perencanaan, penjadwalan, pelaksanaan perawatan, administrasi perawatan, dan pemakaian suku cadang sesuai standar manajemen keselamatan internasional.",
+          "butir_kompetensi": [
+            "maintenance system) Menerapkan penentuan jenis kegiatan pada sistem perawatan permesinan kapal, prosedur perencanaan, penjadwalan, pelaksanaan perawatan, administrasi perawatan, dan pemakaian suku cadang sesuai standar manajemen keselamatan internasional."
+          ]
+        },
+        {
+          "kode": "12",
+          "elemen": "Kepemimpinan, etos kerja, dan keterampilan kerja sama",
+          "halaman": [
+            1016
+          ],
+          "deskripsi_utuh": "tim (leadership and teamworking skills) Menerapkan kepemimpinan, etos kerja, dan keterampilan kerja sama tim di kapal, antara lain latihan orang jatuh ke laut, latihan orang meninggalkan kapal, latihan kebakaran di kamar mesin sesuai dengan International Safety Management Code (ISM Code).",
+          "butir_kompetensi": [
+            "tim (leadership and teamworking skills) Menerapkan kepemimpinan, etos kerja, dan keterampilan kerja sama tim di kapal, antara lain latihan orang jatuh ke laut, latihan orang meninggalkan kapal, latihan kebakaran di kamar mesin sesuai dengan International Safety Management Code (ISM Code)."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [
+        "Mata pelajaran Teknika Kapal Niaga berkontribusi dalam membekali murid menjadi ahli pada bidang teknika kapal niaga yang dilakukan secara berkesadaran, bermakna dan menggembirakan, yang dikembangkan dalam konteks pembelajaran mendalam mencakup aspek-aspek yang penting untuk membentuk generasi yang unggul dan berkarakter, yang meliputi keimanan dan ketakwaan terhadap Tuhan YME, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi."
+      ],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' ditemukan pada teks mapel ini.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": []
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 14,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Teknika Kapal Niaga dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Teknika Kapal Niaga.",
+          "fokus_elemen": [
+            "Dinas jaga mesin (engineering watch)",
+            "Mesin penggerak utama (main propulsion engine)",
+            "Permesinan bantu (auxiliary machinery)",
+            "Elektronika (electronics)",
+            "Sistem kontrol (control system)",
+            "Ilmu bahan (fabrication and repair materials)",
+            "Menggambar desain permesinan (marine engineering",
+            "Perawatan dan perbaikan permesinan kapal (maintenance",
+            "Penggunaan peralatan kerja manual dan bertenaga (use of",
+            "Sistem perawatan permesinan kapal (marine engineering"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Dinas jaga mesin (engineering watch)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan prosedur jaga laut, jaga pelabuhan, dan jaga saat berlabuh jangkar, mulai dari serah terima jaga, pelaksanaan tugas rutin, pengisian log book, hingga penyelesaian jaga, serta menilai kesesuaiannya dengan peraturan perundang-undangan dan STCW 1978 Amandemen 2010."
+            ],
+            "merefleksi": [
+              "Menerapkan prosedur jaga laut, jaga pelabuhan, dan jaga saat berlabuh jangkar, mulai dari serah terima jaga, pelaksanaan tugas rutin, pengisian log book, hingga penyelesaian jaga, serta menilai kesesuaiannya dengan peraturan perundang-undangan dan STCW 1978 Amandemen 2010."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Mesin penggerak utama (main propulsion engine)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menganalisis pengoperasian mesin penggerak utama kapal, dengan menerapkan fungsi dan cara kerja mesin diesel serta turbin uap.",
+              "menerapkan kinerja sistem pendukung seperti sistem pendingin, pelumasan, bahan bakar, serta melakukan perhitungan sederhana motor diesel dan daya guna turbin uap, termasuk dengan pesawat bantu, jenis-jenis turbin uap, proses konversi tenaga uap menjadi tenaga gerak, segitiga kecepatan, dan perhitungan daya guna turbin uap."
+            ],
+            "merefleksi": [
+              "Menganalisis pengoperasian mesin penggerak utama kapal, dengan menerapkan fungsi dan cara kerja mesin diesel serta turbin uap."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Permesinan bantu (auxiliary machinery)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pengoperasian dan menganalisis permesinan bantu di kapal, antara lain generator diesel, pompa-pompa, kompresor udara, purifier dan clarifier, oily water separator (OWS), alat penghantar panas (heat exchanger), fresh water generator, incinerator, sewage plant, mesin jangkar dan penggulung tros, mesin kemudi, mesin pendingin, penataan pipa, dan perhitungan sederhana pompa-pompa."
+            ],
+            "merefleksi": [
+              "Menerapkan pengoperasian dan menganalisis permesinan bantu di kapal, antara lain generator diesel, pompa-pompa, kompresor udara, purifier dan clarifier, oily water separator (OWS), alat penghantar panas (heat exchanger), fresh water generator, incinerator, sewage plant, mesin jangkar dan penggulung tros, mesin kemudi, mesin pendingin, penataan pipa, dan perhitungan sederhana pompa-pompa."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Sistem kelistrikan kapal (marine electrical system)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pengoperasian sistem kelistrikan kapal, antara lain perawatan sistem kelistrikan, rangkaian listrik, alat ukur, prinsip dasar kelistrikan generator alternating current (AC) dan direct current (DC)."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Elektronika (electronics)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan sistem elektronik di kapal, antara lain dasar-dasar elektronika, penghantar arus listrik, jenis-jenis dioda, transistor, kapasitor, induktor, penerima sinyal (receiver), penguat, dan relay."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Sistem kontrol (control system)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pengoperasian sistem kontrol di kapal, antara lain alat pengukuran sistem kontrol, instrumen panel kontrol, dan sistem kontrol pada permesinan kapal."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "7",
+          "elemen": "Ilmu bahan (fabrication and repair materials)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [],
+            "merefleksi": [
+              "Menganalisis jenis dan sifat bahan material yang digunakan di kapal, antara lain dasar metalurgi, bahan nonmetallic, jenis-jenis baja, heat treatment, bahan pengasah, dan bahan pelumas."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "8",
+          "elemen": "Menggambar desain permesinan (marine engineering",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "drawing and design) Menerapkan pembuatan dan menganalisis desain gambar komponen permesinan kapal, antara lain tipe gambar, garis kerja dan ukuran, proyeksi aksonometri, proyeksi ortogonal, gambar potongan, dan gambar kerja."
+            ],
+            "merefleksi": [
+              "drawing and design) Menerapkan pembuatan dan menganalisis desain gambar komponen permesinan kapal, antara lain tipe gambar, garis kerja dan ukuran, proyeksi aksonometri, proyeksi ortogonal, gambar potongan, dan gambar kerja."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "9",
+          "elemen": "Perawatan dan perbaikan permesinan kapal (maintenance",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [],
+            "merefleksi": [
+              "and repair) Menganalisis pelaksanaan perawatan dan perbaikan permesinan kapal, antara lain troubleshooting, alat ukur, perbaikan darurat/sementara, jadwal perawatan, dan perbaikan sesuai dengan planning maintenance system (PMS)."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "10",
+          "elemen": "Penggunaan peralatan kerja manual dan bertenaga (use of",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "hand and power tools) Menerapkan pengoperasian peralatan kerja manual dan otomatis serta peralatan bertenaga, antara lain perkakas tangan, alat ukur, jenis-jenis las, dan mesin perkakas."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "11",
+          "elemen": "Sistem perawatan permesinan kapal (marine engineering",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "maintenance system) Menerapkan penentuan jenis kegiatan pada sistem perawatan permesinan kapal, prosedur perencanaan, penjadwalan, pelaksanaan perawatan, administrasi perawatan, dan pemakaian suku cadang sesuai standar manajemen keselamatan internasional."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "12",
+          "elemen": "Kepemimpinan, etos kerja, dan keterampilan kerja sama",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "tim (leadership and teamworking skills) Menerapkan kepemimpinan, etos kerja, dan keterampilan kerja sama tim di kapal, antara lain latihan orang jatuh ke laut, latihan orang meninggalkan kapal, latihan kebakaran di kamar mesin sesuai dengan International Safety Management Code (ISM Code)."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Dinas jaga mesin (engineering watch)",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menilai"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan prosedur jaga laut, jaga pelabuhan, dan jaga saat berlabuh jangkar, mulai dari serah terima jaga, pelaksanaan tugas rutin, pengisian log book, hingga penyelesaian jaga, serta menilai kesesuaiannya dengan peraturan perundang-undangan dan STCW 1978 Amandemen 2010."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Mesin penggerak utama (main propulsion engine)",
+          "kata_kerja_operasional": [
+            "menganalisis",
+            "menerapkan",
+            "melakukan"
+          ],
+          "indikator_ketercapaian": [
+            "Menganalisis pengoperasian mesin penggerak utama kapal, dengan menerapkan fungsi dan cara kerja mesin diesel serta turbin uap.",
+            "menerapkan kinerja sistem pendukung seperti sistem pendingin, pelumasan, bahan bakar, serta melakukan perhitungan sederhana motor diesel dan daya guna turbin uap, termasuk dengan pesawat bantu, jenis-jenis turbin uap, proses konversi tenaga uap menjadi tenaga gerak, segitiga kecepatan, dan perhitungan daya guna turbin uap."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Permesinan bantu (auxiliary machinery)",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pengoperasian dan menganalisis permesinan bantu di kapal, antara lain generator diesel, pompa-pompa, kompresor udara, purifier dan clarifier, oily water separator (OWS), alat penghantar panas (heat exchanger), fresh water generator, incinerator, sewage plant, mesin jangkar dan penggulung tros, mesin kemudi, mesin pendingin, penataan pipa, dan perhitungan sederhana pompa-pompa."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Sistem kelistrikan kapal (marine electrical system)",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pengoperasian sistem kelistrikan kapal, antara lain perawatan sistem kelistrikan, rangkaian listrik, alat ukur, prinsip dasar kelistrikan generator alternating current (AC) dan direct current (DC)."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Elektronika (electronics)",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan sistem elektronik di kapal, antara lain dasar-dasar elektronika, penghantar arus listrik, jenis-jenis dioda, transistor, kapasitor, induktor, penerima sinyal (receiver), penguat, dan relay."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Sistem kontrol (control system)",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pengoperasian sistem kontrol di kapal, antara lain alat pengukuran sistem kontrol, instrumen panel kontrol, dan sistem kontrol pada permesinan kapal."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "7",
+          "elemen": "Ilmu bahan (fabrication and repair materials)",
+          "kata_kerja_operasional": [
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Menganalisis jenis dan sifat bahan material yang digunakan di kapal, antara lain dasar metalurgi, bahan nonmetallic, jenis-jenis baja, heat treatment, bahan pengasah, dan bahan pelumas."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "8",
+          "elemen": "Menggambar desain permesinan (marine engineering",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "drawing and design) Menerapkan pembuatan dan menganalisis desain gambar komponen permesinan kapal, antara lain tipe gambar, garis kerja dan ukuran, proyeksi aksonometri, proyeksi ortogonal, gambar potongan, dan gambar kerja."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "9",
+          "elemen": "Perawatan dan perbaikan permesinan kapal (maintenance",
+          "kata_kerja_operasional": [
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "and repair) Menganalisis pelaksanaan perawatan dan perbaikan permesinan kapal, antara lain troubleshooting, alat ukur, perbaikan darurat/sementara, jadwal perawatan, dan perbaikan sesuai dengan planning maintenance system (PMS)."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "10",
+          "elemen": "Penggunaan peralatan kerja manual dan bertenaga (use of",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "hand and power tools) Menerapkan pengoperasian peralatan kerja manual dan otomatis serta peralatan bertenaga, antara lain perkakas tangan, alat ukur, jenis-jenis las, dan mesin perkakas."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "11",
+          "elemen": "Sistem perawatan permesinan kapal (marine engineering",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "maintenance system) Menerapkan penentuan jenis kegiatan pada sistem perawatan permesinan kapal, prosedur perencanaan, penjadwalan, pelaksanaan perawatan, administrasi perawatan, dan pemakaian suku cadang sesuai standar manajemen keselamatan internasional."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "12",
+          "elemen": "Kepemimpinan, etos kerja, dan keterampilan kerja sama",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "tim (leadership and teamworking skills) Menerapkan kepemimpinan, etos kerja, dan keterampilan kerja sama tim di kapal, antara lain latihan orang jatuh ke laut, latihan orang meninggalkan kapal, latihan kebakaran di kamar mesin sesuai dengan International Safety Management Code (ISM Code)."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

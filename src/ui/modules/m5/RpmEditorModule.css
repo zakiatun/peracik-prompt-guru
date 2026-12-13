@@ -1,0 +1,728 @@
+/* Modul 5 — Editor RPM + Lampiran LKPD & Rubrik (DESIGN.md 5.5 & Piagam Anti-AI-Slop) */
+
+.m5-root {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.m5-empty {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.m5-empty__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.m5-empty__desc {
+  margin: 0;
+  color: var(--text-secondary);
+  max-width: 660px;
+}
+
+.m5-empty__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Document-First Split: 252px outline kiri sticky : 1fr kanvas dokumen (maks 840px) */
+.m5-split {
+  display: grid;
+  grid-template-columns: 252px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .m5-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Navigasi Dokumen Kiri (252px sticky) */
+.m5-outline {
+  position: sticky;
+  top: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.m5-outline__cta-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.m5-outline__btn-full {
+  width: 100%;
+}
+
+.m5-copy-feedback {
+  padding: 8px 10px;
+  background-color: var(--semantic-emerald-tint);
+  border: 1px solid var(--semantic-emerald-bg);
+  border-radius: var(--radius-control);
+  color: var(--semantic-emerald-text);
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.m5-outline__group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.m5-outline__label {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.m5-select,
+.m5-input,
+.m5-textarea {
+  width: 100%;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  transition: border-color 0.15s ease;
+}
+
+.m5-select,
+.m5-input {
+  height: 36px;
+  padding: 0 10px;
+}
+
+.m5-input--compact {
+  height: 32px;
+  padding: 0 8px;
+  font-size: 13px;
+}
+
+.m5-textarea {
+  padding: 8px 10px;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.m5-select:focus,
+.m5-input:focus,
+.m5-textarea:focus {
+  outline: none;
+  border-color: var(--accent-violet-visual);
+}
+
+.m5-tp-meta {
+  font-size: 12px;
+  color: var(--text-secondary);
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.m5-outline__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.m5-outline__nav-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.m5-outline__nav-btn:hover {
+  background-color: var(--bg-surface-muted);
+  color: var(--text-primary);
+}
+
+.m5-outline__nav-btn--active {
+  background-color: var(--bg-surface-elevated);
+  border-color: var(--border-hairline);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.m5-outline__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background-color: var(--border-input);
+  flex-shrink: 0;
+}
+
+.m5-outline__nav-btn--active .m5-outline__dot {
+  background-color: var(--accent-violet-visual);
+}
+
+/* Kanvas Dokumen Kanan (#F9F9F9, lebar baca maks 840px sesuai DESIGN.md 5.5) */
+.m5-canvas-col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.m5-doc-sheet {
+  width: 100%;
+  max-width: 840px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-none);
+  padding: 16px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.m5-doc-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.m5-doc-topbar__badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* Bagian-bagian Dokumen RPM */
+.m5-doc-section {
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-subpanel);
+  overflow: hidden;
+  scroll-margin-top: 16px;
+}
+
+.m5-doc-section__head {
+  padding: 12px 16px;
+  background-color: var(--bg-table-header);
+  border-bottom: 1px solid var(--border-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.m5-doc-section__title-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.m5-doc-section__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.m5-doc-section__subtitle {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.m5-doc-section__body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Strip Identitas & Informasi Umum (berpemisah hairline, bukan card grid) */
+.m5-identity-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  overflow: hidden;
+}
+
+.m5-identity-table th,
+.m5-identity-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-hairline);
+  font-size: 13px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.m5-identity-table th {
+  width: 210px;
+  background-color: var(--bg-surface);
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.m5-identity-table tr:last-child th,
+.m5-identity-table tr:last-child td {
+  border-bottom: none;
+}
+
+.m5-inline-number {
+  width: 78px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Form Fields */
+.m5-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.m5-field-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 720px) {
+  .m5-field-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.m5-field__label {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.m5-field__hint {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Chip 8 Dimensi Profil Lulusan */
+.m5-chip-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.m5-dimensi-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: var(--radius-badge);
+  border: 1px solid var(--border-input);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.m5-dimensi-chip--active {
+  background-color: var(--accent-violet-surface);
+  border-color: var(--border-accent-soft);
+  color: var(--accent-violet-pill-text);
+  font-weight: 600;
+}
+
+/* Kotak CP Verbatim Read-Only (Zero Hallucination Guardrail AGENT.md 1.1) */
+.m5-verbatim-box {
+  padding: 12px 14px;
+  background-color: var(--semantic-emerald-tint);
+  border: 1px solid var(--semantic-emerald-bg);
+  border-radius: var(--radius-control);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.m5-verbatim-box__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m5-verbatim-box__text {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--text-primary);
+}
+
+.m5-tp-anchor-box {
+  padding: 10px 14px;
+  background-color: var(--accent-violet-surface);
+  border: 1px solid var(--border-accent-soft);
+  border-radius: var(--radius-control);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Bagian III — Pengalaman Belajar & Pil Prinsip Pembelajaran Mendalam (DESIGN.md 5.5) */
+.m5-duration-bar {
+  padding: 10px 12px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.m5-step-block {
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-surface-elevated);
+  overflow: hidden;
+}
+
+.m5-step-block__head {
+  padding: 10px 12px;
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.m5-step-block__title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m5-step-block__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.m5-step-block__minutes {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+/* Pil Prinsip Pembelajaran Mendalam Eksak DESIGN.md 5.5:
+   - Berkesadaran (Mindful)    -> #EDE9F5 / #3C2888
+   - Bermakna (Meaningful)     -> #CBE8DB / #156148
+   - Menggembirakan (Joyful)   -> #F3E1D2 / #974716
+*/
+.m5-prinsip-bar {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-hairline);
+  background-color: var(--bg-surface-elevated);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m5-prinsip-toggles {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.m5-prinsip-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-badge);
+  border: 1px solid var(--border-input);
+  background-color: var(--bg-surface-muted);
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+.m5-prinsip-pill::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background-color: currentColor;
+  flex-shrink: 0;
+}
+
+.m5-prinsip-pill--mindful-active {
+  background-color: #EDE9F5;
+  border-color: var(--border-accent-soft);
+  color: #3C2888;
+  font-weight: 600;
+}
+
+.m5-prinsip-pill--meaningful-active {
+  background-color: #CBE8DB;
+  border-color: #B4DEC9;
+  color: #156148;
+  font-weight: 600;
+}
+
+.m5-prinsip-pill--joyful-active {
+  background-color: #F3E1D2;
+  border-color: #E7CEB9;
+  color: #974716;
+  font-weight: 600;
+}
+
+.m5-step-block__body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.m5-bullet-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.m5-bullet-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.m5-bullet-num {
+  width: 24px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-align: right;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.m5-icon-btn {
+  height: 32px;
+  padding: 0 10px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-input);
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-secondary);
+  font-size: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.m5-icon-btn:hover:not(:disabled) {
+  background-color: var(--semantic-rose-bg);
+  border-color: var(--semantic-rose-bg);
+  color: var(--semantic-rose-text);
+}
+
+/* Bagian IV — Asesmen Awal, Proses, Akhir */
+.m5-asesmen-block {
+  padding: 12px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.m5-asesmen-block__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m5-source-note {
+  padding: 10px 12px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+/* Lampiran 1 — LKPD Sinkron 1-on-1 */
+.m5-lkpd-zone {
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-surface);
+  overflow: hidden;
+}
+
+.m5-lkpd-zone__head {
+  padding: 10px 12px;
+  background-color: var(--bg-table-header);
+  border-bottom: 1px solid var(--border-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m5-lkpd-sync-strip {
+  padding: 8px 12px;
+  background-color: var(--accent-violet-surface);
+  border-bottom: 1px solid var(--border-accent-soft);
+  font-size: 12px;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m5-lkpd-zone__body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Lampiran 2 — Rubrik 4 Tingkat & Soal Terikat KKTP */
+.m5-kktp-link-bar {
+  padding: 12px;
+  background-color: var(--accent-violet-surface);
+  border: 1px solid var(--border-accent-soft);
+  border-radius: var(--radius-control);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.m5-rubrik-table th,
+.m5-rubrik-table td {
+  vertical-align: top;
+  min-width: 150px;
+}
+
+.m5-rubrik-table th:first-child,
+.m5-rubrik-table td:first-child {
+  min-width: 170px;
+}
+
+.m5-rubrik-cell-textarea {
+  width: 100%;
+  min-height: 82px;
+  padding: 6px 8px;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-badge);
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  line-height: 1.45;
+  resize: vertical;
+}
+
+.m5-soal-card {
+  padding: 12px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.m5-soal-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Inspektor Prompt RPM (JetBrains Mono 13px sesuai DESIGN.md 2.3) */
+.m5-prompt-preview {
+  width: 100%;
+  min-height: 360px;
+  padding: 14px;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  margin: 0;
+}

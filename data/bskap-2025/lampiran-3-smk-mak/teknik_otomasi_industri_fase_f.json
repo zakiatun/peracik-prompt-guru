@@ -1,0 +1,436 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.30",
+    "mata_pelajaran": "Teknik Otomasi Industri",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      708,
+      711
+    ],
+    "halaman_fase": [
+      711,
+      711
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.574483+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Teknik Otomasi Industri adalah mata pelajaran yang mempelajari dan membekali murid dengan kompetensi-kompetensi penguasaan keahlian teknik otomasi industri, yaitu melakukan tugas spesifik dengan merencanakan, menginstalasi, commissioning, dan mengoperasikan sistem kontrol otomasi industri berdasarkan prosedur kerja sesuai dengan bidang pekerjaan.\n\nMateri dan capaian kompetensi pada mata pelajaran ini merujuk pada Kepmenaker RI Nomor 631 Tahun 2016 tentang Penetapan SKKNI Kategori Industri Pengolahan Golongan Pokok Industri Mesin dan Perlengkapan YTDL Bidang Otomasi Industri dan Kepmenaker RI Nomor 49 Tahun 2018 tentang Penetapan SKKNI Bidang Otomasi Industri dengan mempertimbangkan deskriptor jenjang kualifikasi 2 pada KKNI.\n\nPada mata pelajaran ini diharapkan murid mampu: (1) melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan (3) bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain.\n\nPelaksanaan pembelajaran Teknik Otomasi Industri berpusat pada murid (student-centered learning) dengan menerapkan pembelajaran mendalam (deep learning), pembelajaran berbasis projek (project-based learning), teaching factory, kunjungan, serta praktik langsung di dunia kerja. Pelaksanaan pembelajaran juga dapat menerapkan model pembelajaran lain yang relevan untuk mewujudkan dimensi profil lulusan yang memiliki keimanan dan ketakwaan terhadap Tuhan Yang Maha Esa, kewargaan, kreativitas, penalaran kritis, kolaborasi, kemandirian, kesehatan, dan komunikasi.",
+      "paragraf": [
+        "Teknik Otomasi Industri adalah mata pelajaran yang mempelajari dan membekali murid dengan kompetensi-kompetensi penguasaan keahlian teknik otomasi industri, yaitu melakukan tugas spesifik dengan merencanakan, menginstalasi, commissioning, dan mengoperasikan sistem kontrol otomasi industri berdasarkan prosedur kerja sesuai dengan bidang pekerjaan.",
+        "Materi dan capaian kompetensi pada mata pelajaran ini merujuk pada Kepmenaker RI Nomor 631 Tahun 2016 tentang Penetapan SKKNI Kategori Industri Pengolahan Golongan Pokok Industri Mesin dan Perlengkapan YTDL Bidang Otomasi Industri dan Kepmenaker RI Nomor 49 Tahun 2018 tentang Penetapan SKKNI Bidang Otomasi Industri dengan mempertimbangkan deskriptor jenjang kualifikasi 2 pada KKNI.",
+        "Pada mata pelajaran ini diharapkan murid mampu: (1) melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan (3) bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain.",
+        "Pelaksanaan pembelajaran Teknik Otomasi Industri berpusat pada murid (student-centered learning) dengan menerapkan pembelajaran mendalam (deep learning), pembelajaran berbasis projek (project-based learning), teaching factory, kunjungan, serta praktik langsung di dunia kerja. Pelaksanaan pembelajaran juga dapat menerapkan model pembelajaran lain yang relevan untuk mewujudkan dimensi profil lulusan yang memiliki keimanan dan ketakwaan terhadap Tuhan Yang Maha Esa, kewargaan, kreativitas, penalaran kritis, kolaborasi, kemandirian, kesehatan, dan komunikasi."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Teknik Otomasi Industri bertujuan membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menerapkan sistem proteksi dan kontrol elektromekanik;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan sistem kontrol elektronika daya dan driver motor;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan piranti sensor (digital dan analog) dan aktuator yang mendukung otomatisasi industri;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan sistem penyedia udara dan fluida, pneumatik, dan hidrolik;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan sistem kontrol industri yang merupakan integrasi fungsi perangkat PLC, HMI, dan SCADA pada sistem otomasi industri;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menerapkan pengoperasian sistem robot industri (handling system);",
+          "fokus_kecakapan": "handling system"
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 8,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Teknik Otomasi Industri fokus pada kompetensi tingkat menengah dan lanjut yang harus dimiliki oleh tenaga operator, teknisi, dan jabatan lain sesuai dengan standar kualifikasi industri. Mata pelajaran ini membekali murid untuk bekerja, berwirausaha, dan melanjutkan studi tentang teknik otomasi industri. Elemen dan deskripsi elemen mata pelajaran Teknik Otomasi Industri adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Sistem kontrol elektromekanik",
+          "deskripsi": "Meliputi gambar rangkaian, instalasi dan pengujian sistem proteksi rangkaian kelistrikan dan kendali elektromekanik (manual dan otomatis)."
+        },
+        {
+          "elemen": "Sistem kontrol elektronik",
+          "deskripsi": "Meliputi instalasi, pengaturan parameter, dan pengoperasian rangkaian elektronika daya, variabel speed drive, rangkaian digital, dan dasar pemrograman PLC."
+        },
+        {
+          "elemen": "Piranti sensor dan aktuator industri",
+          "deskripsi": "Meliputi instalasi, pengaturan, dan pengujian piranti sensor (digital dan analog) serta aktuator (motor AC, motor DC, servo dan stepper)."
+        },
+        {
+          "elemen": "Sistem kontrol elektro pneumatik dan hidrolik",
+          "deskripsi": "Meliputi gambar rangkaian, penerapan instalasi, dan pengoperasian sistem penyedia udara dan fluida, rangkaian pneumatik (full dan elektro pneumatik), dan hidrolik."
+        },
+        {
+          "elemen": "Sistem kontrol industri",
+          "deskripsi": "Meliputi pemrograman, instalasi, dan pengujian sistem kontrol otomatis berbasis PLC, modul I/O analog, Networking PLC, HMI, pengetahuan CADA, pengoperasian Automatic Transfer Switch dan Automatic Main Failure."
+        },
+        {
+          "elemen": "Sistem robot industri",
+          "deskripsi": "Meliputi jenis, konstruksi, dan pengoperasian sistem robot industri (handling system)."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Sistem kontrol elektromekanik",
+          "halaman": [
+            711
+          ],
+          "deskripsi_utuh": "Menerapkan gambar rangkaian; menerapkan instalasi dan pengujian rangkaian elektromekanik; dan menganalisis gangguan.",
+          "butir_kompetensi": [
+            "Menerapkan gambar rangkaian.",
+            "menerapkan instalasi dan pengujian rangkaian elektromekanik.",
+            "menganalisis gangguan."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Sistem kontrol elektronik",
+          "halaman": [
+            711
+          ],
+          "deskripsi_utuh": "Menerapkan instalasi, pengoperasian rangkaian elektronika daya, dan rangkaian digital; menerapkan pengaturan parameter; dan menganalisis gangguan.",
+          "butir_kompetensi": [
+            "Menerapkan instalasi, pengoperasian rangkaian elektronika daya, dan rangkaian digital.",
+            "menerapkan pengaturan parameter.",
+            "menganalisis gangguan."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Piranti sensor dan aktuator industri",
+          "halaman": [
+            711
+          ],
+          "deskripsi_utuh": "Menerapkan instalasi, pengaturan, dan pengujian piranti sensor serta aktuator dalam proses industri.",
+          "butir_kompetensi": [
+            "Menerapkan instalasi, pengaturan, dan pengujian piranti sensor serta aktuator dalam proses industri."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Sistem kontrol elektro pneumatik dan hidrolik",
+          "halaman": [
+            711
+          ],
+          "deskripsi_utuh": "Menganalisis dan menerapkan gambar rangkaian; menerapkan instalasi; dan mengoperasikan sistem pneumatik dan hidrolik.",
+          "butir_kompetensi": [
+            "Menganalisis dan menerapkan gambar rangkaian.",
+            "menerapkan instalasi.",
+            "mengoperasikan sistem pneumatik dan hidrolik."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Sistem kontrol industri",
+          "halaman": [
+            711
+          ],
+          "deskripsi_utuh": "Menerapkan pemrograman, instalasi, dan pengujian sistem kontrol otomatis berbasis PLC, HMI, dan SCADA; dan menganalisis gangguan yang terjadi.",
+          "butir_kompetensi": [
+            "Menerapkan pemrograman, instalasi, dan pengujian sistem kontrol otomatis berbasis PLC, HMI, dan SCADA.",
+            "menganalisis gangguan yang terjadi."
+          ]
+        },
+        {
+          "kode": "6",
+          "elemen": "Sistem robot industri",
+          "halaman": [
+            711
+          ],
+          "deskripsi_utuh": "Menerapkan pengoperasian sistem robot industri (handling system).",
+          "butir_kompetensi": [
+            "Menerapkan pengoperasian sistem robot industri (handling system)."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [
+        "Pelaksanaan pembelajaran Teknik Otomasi Industri berpusat pada murid (student-centered learning) dengan menerapkan pembelajaran mendalam (deep learning), pembelajaran berbasis projek (project-based learning), teaching factory, kunjungan, serta praktik langsung di dunia kerja."
+      ],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' ditemukan pada teks mapel ini.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Pelaksanaan pembelajaran juga dapat menerapkan model pembelajaran lain yang relevan untuk mewujudkan dimensi profil lulusan yang memiliki keimanan dan ketakwaan terhadap Tuhan Yang Maha Esa, kewargaan, kreativitas, penalaran kritis, kolaborasi, kemandirian, kesehatan, dan komunikasi."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 8,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Teknik Otomasi Industri dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Teknik Otomasi Industri.",
+          "fokus_elemen": [
+            "Sistem kontrol elektromekanik",
+            "Sistem kontrol elektronik",
+            "Piranti sensor dan aktuator industri",
+            "Sistem kontrol elektro pneumatik dan hidrolik",
+            "Sistem kontrol industri",
+            "Sistem robot industri"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Sistem kontrol elektromekanik",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan gambar rangkaian.",
+              "menerapkan instalasi dan pengujian rangkaian elektromekanik."
+            ],
+            "merefleksi": [
+              "menganalisis gangguan."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Sistem kontrol elektronik",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan instalasi, pengoperasian rangkaian elektronika daya, dan rangkaian digital.",
+              "menerapkan pengaturan parameter."
+            ],
+            "merefleksi": [
+              "menganalisis gangguan."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Piranti sensor dan aktuator industri",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan instalasi, pengaturan, dan pengujian piranti sensor serta aktuator dalam proses industri."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Sistem kontrol elektro pneumatik dan hidrolik",
+          "pengalaman_belajar": {
+            "memahami": [
+              "mengoperasikan sistem pneumatik dan hidrolik."
+            ],
+            "mengaplikasi": [
+              "Menganalisis dan menerapkan gambar rangkaian.",
+              "menerapkan instalasi."
+            ],
+            "merefleksi": [
+              "Menganalisis dan menerapkan gambar rangkaian."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Sistem kontrol industri",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pemrograman, instalasi, dan pengujian sistem kontrol otomatis berbasis PLC, HMI, dan SCADA."
+            ],
+            "merefleksi": [
+              "menganalisis gangguan yang terjadi."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Sistem robot industri",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pengoperasian sistem robot industri (handling system)."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Sistem kontrol elektromekanik",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan gambar rangkaian.",
+            "menerapkan instalasi dan pengujian rangkaian elektromekanik.",
+            "menganalisis gangguan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Sistem kontrol elektronik",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan instalasi, pengoperasian rangkaian elektronika daya, dan rangkaian digital.",
+            "menerapkan pengaturan parameter.",
+            "menganalisis gangguan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Piranti sensor dan aktuator industri",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan instalasi, pengaturan, dan pengujian piranti sensor serta aktuator dalam proses industri."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Sistem kontrol elektro pneumatik dan hidrolik",
+          "kata_kerja_operasional": [
+            "menganalisis",
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menganalisis dan menerapkan gambar rangkaian.",
+            "menerapkan instalasi.",
+            "mengoperasikan sistem pneumatik dan hidrolik."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Sistem kontrol industri",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pemrograman, instalasi, dan pengujian sistem kontrol otomatis berbasis PLC, HMI, dan SCADA.",
+            "menganalisis gangguan yang terjadi."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Sistem robot industri",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pengoperasian sistem robot industri (handling system)."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

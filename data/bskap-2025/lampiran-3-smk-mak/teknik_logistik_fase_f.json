@@ -1,0 +1,423 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.26",
+    "mata_pelajaran": "Teknik Logistik",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      693,
+      696
+    ],
+    "halaman_fase": [
+      695,
+      696
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.557257+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Teknik Logistik adalah mata pelajaran yang mempelajari penanganan barang, sistem informasi dan transaksi dalam proses pengadaan, penyimpanan, dan pengiriman yang relevan, fleksibel, efisien, dan efektif sesuai dengan perkembangan kebutuhan masyarakat. Mata pelajaran ini merupakan penerapan dan pendalaman tingkat lanjut materi dari Fase E dasar-dasar teknik logistik.\n\nMata pelajaran ini diharapkan murid mampu menggunakan alat kerja dan melaksanakan Standar Operasional Prosedur (SOP) yang berlaku serta menunjukkan kinerja yang baik dan bertanggung jawab. Mata pelajaran ini membekali murid untuk memiliki kompetensi sesuai Peta Okupasi Bidang Logistik dan Supply Chain, Kepmenaker RI Nomor 170 Tahun 2020 tentang Penetapan SKKNI Kategori Pengangkutan dan Pergudangan Golongan Pokok Pergudangan dan Aktivitas Penunjang Angkutan Bidang Logistik serta Kepmenaker RI Nomor 94 Tahun 2019 tentang penetapan SKKNI Kategori Pengangkutan dan Pergudangan Golongan Pokok Pergudangan dan Aktivitas Penunjang Angkutan Bidang Logistik atau jabatan pekerjaan lain yang akan muncul sejalan dengan perkembangan di bidang logistik dengan mempertimbangkan deskriptor jenjang kualifikasi 2 pada KKNI.\n\nPelaksanaan pembelajaran pada konsentrasi keahlian Teknik Logistik berpusat pada murid (student-centered learning) dengan pendekatan pembelajaran mendalam yang berbasis pada lingkungan belajar. Metode yang digunakan pembelajaran berbasis inkuiri (inquiry-based learning), pembelajaran berbasis masalah (problem-based learning), pembelajaran berbasis projek (project- based learning), teaching factory, kunjungan, serta praktik langsung di dunia kerja atau model lainnya serta metode yang relevan dalam rangka mewujudkan profil lulusan yang sehat, beriman dan takwa kepada Tuhan Yang Maha Esa, bernalar kritis, kreatif, komunikatif, mampu berkolaborasi, dan memiliki kemandirian sebagai warga negara.",
+      "paragraf": [
+        "Teknik Logistik adalah mata pelajaran yang mempelajari penanganan barang, sistem informasi dan transaksi dalam proses pengadaan, penyimpanan, dan pengiriman yang relevan, fleksibel, efisien, dan efektif sesuai dengan perkembangan kebutuhan masyarakat. Mata pelajaran ini merupakan penerapan dan pendalaman tingkat lanjut materi dari Fase E dasar-dasar teknik logistik.",
+        "Mata pelajaran ini diharapkan murid mampu menggunakan alat kerja dan melaksanakan Standar Operasional Prosedur (SOP) yang berlaku serta menunjukkan kinerja yang baik dan bertanggung jawab. Mata pelajaran ini membekali murid untuk memiliki kompetensi sesuai Peta Okupasi Bidang Logistik dan Supply Chain, Kepmenaker RI Nomor 170 Tahun 2020 tentang Penetapan SKKNI Kategori Pengangkutan dan Pergudangan Golongan Pokok Pergudangan dan Aktivitas Penunjang Angkutan Bidang Logistik serta Kepmenaker RI Nomor 94 Tahun 2019 tentang penetapan SKKNI Kategori Pengangkutan dan Pergudangan Golongan Pokok Pergudangan dan Aktivitas Penunjang Angkutan Bidang Logistik atau jabatan pekerjaan lain yang akan muncul sejalan dengan perkembangan di bidang logistik dengan mempertimbangkan deskriptor jenjang kualifikasi 2 pada KKNI.",
+        "Pelaksanaan pembelajaran pada konsentrasi keahlian Teknik Logistik berpusat pada murid (student-centered learning) dengan pendekatan pembelajaran mendalam yang berbasis pada lingkungan belajar. Metode yang digunakan pembelajaran berbasis inkuiri (inquiry-based learning), pembelajaran berbasis masalah (problem-based learning), pembelajaran berbasis projek (project- based learning), teaching factory, kunjungan, serta praktik langsung di dunia kerja atau model lainnya serta metode yang relevan dalam rangka mewujudkan profil lulusan yang sehat, beriman dan takwa kepada Tuhan Yang Maha Esa, bernalar kritis, kreatif, komunikatif, mampu berkolaborasi, dan memiliki kemandirian sebagai warga negara."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Teknik Logistik bertujuan membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menerapkan pengadaan barang/jasa;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan aktivitas pergudangan;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan penyiapan barang untuk kebutuhan produksi dan pengemasan barang;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan teknik pengiriman barang (collecting, processing, transporting, dan delivery);",
+          "fokus_kecakapan": "collecting, processing, transporting, dan delivery"
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan sistem informasi logistik; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menganalisis dan menyiapkan dokumen perdagangan internasional.",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 8,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran ini berfokus pada kompetensi tingkat menengah dan lanjut yang tersedia dalam tiga kegiatan utama dalam sistem logistik yaitu pengadaan, penyimpanan dan pengiriman dengan mengutamakan prinsip-prinsip Keselamatan dan Kesehatan Kerja (K3). Mata pelajaran ini membekali murid untuk bekerja, melanjutkan studi dan berwirausaha di bidang teknik logistik. Elemen dan deskripsi elemen mata pelajaran Teknik Logistik adalah sebagai berikut. Procurement/ Pengadaan Meliputi perencanaan pengadaan barang/jasa, melakukan negosiasi, penyusunan dokumen kontrak, pemilihan penyedia barang/jasa, dan pelaksanaan pengadaan barang/jasa.",
+      "elemen": [
+        {
+          "elemen": "Aktivitas pergudangan",
+          "deskripsi": "Meliputi penanganan barang masuk, penyimpanan barang, pengeluaran barang, peralatan dan fasilitas gudang, dan persediaan barang."
+        },
+        {
+          "elemen": "Pengemasan barang (packing)",
+          "deskripsi": "Meliputi analisis jenis barang yang akan dikemas dan teknik penanganan pengemasan barang (packing)."
+        },
+        {
+          "elemen": "Teknik pengiriman barang",
+          "deskripsi": "Meliputi teknik pengiriman barang (collecting, processing, transporting, dan delivery), penentuan rute serta pemilihan moda transportasi, dan pengurusan dokumen pengiriman barang."
+        },
+        {
+          "elemen": "Sistem informasi logistik",
+          "deskripsi": "Meliputi penerapan pengetahuan, keterampilan, sikap kerja yang diperlukan dalam mengoperasikan sistem informasi logistik, dan aplikasi yang relevan."
+        },
+        {
+          "elemen": "Perdagangan internasional",
+          "deskripsi": "Meliputi dasar-dasar perdagangan internasional."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Procurement/pengadaan",
+          "halaman": [
+            696
+          ],
+          "deskripsi_utuh": "Menerapkan perencanaan; melakukan negosiasi; menyusun dokumen kontrak; melakukan pemilihan penyedia; dan melaksanakan pengadaan barang/jasa.",
+          "butir_kompetensi": [
+            "Menerapkan perencanaan.",
+            "melakukan negosiasi.",
+            "menyusun dokumen kontrak.",
+            "melakukan pemilihan penyedia.",
+            "melaksanakan pengadaan barang/jasa."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Aktivitas pergudangan",
+          "halaman": [
+            696
+          ],
+          "deskripsi_utuh": "Menerapkan prosedur dalam penanganan barang masuk, penyimpanan barang, pengeluaran barang, peralatan, fasilitas gudang, dan mengevaluasi persediaan barang.",
+          "butir_kompetensi": [
+            "Menerapkan prosedur dalam penanganan barang masuk, penyimpanan barang, pengeluaran barang, peralatan, fasilitas gudang, dan mengevaluasi persediaan barang."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Pengemasan barang (packing)",
+          "halaman": [
+            696
+          ],
+          "deskripsi_utuh": "Menganalisis jenis barang dan menerapkan teknik pengemasan barang sesuai jenis barang.",
+          "butir_kompetensi": [
+            "Menganalisis jenis barang dan menerapkan teknik pengemasan barang sesuai jenis barang."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Teknik pengiriman barang",
+          "halaman": [
+            696
+          ],
+          "deskripsi_utuh": "Menerapkan teknik pengiriman barang (collecting, processing, transporting dan delivery); menentukan rute; memilih moda transportasi; dan mengurus dokumen pengiriman barang.",
+          "butir_kompetensi": [
+            "Menerapkan teknik pengiriman barang (collecting, processing, transporting dan delivery).",
+            "menentukan rute.",
+            "memilih moda transportasi.",
+            "mengurus dokumen pengiriman barang."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Sistem informasi logistik",
+          "halaman": [
+            696
+          ],
+          "deskripsi_utuh": "Menerapkan pengoperasian sistem informasi logistik dan menerapkan aplikasi yang relevan.",
+          "butir_kompetensi": [
+            "Menerapkan pengoperasian sistem informasi logistik dan menerapkan aplikasi yang relevan."
+          ]
+        },
+        {
+          "kode": "6",
+          "elemen": "Perdagangan internasional",
+          "halaman": [
+            696
+          ],
+          "deskripsi_utuh": "Menganalisis dasar-dasar perdagangan internasional.",
+          "butir_kompetensi": [
+            "Menganalisis dasar-dasar perdagangan internasional."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [
+        "Pelaksanaan pembelajaran pada konsentrasi keahlian Teknik Logistik berpusat pada murid (student-centered learning) dengan pendekatan pembelajaran mendalam yang berbasis pada lingkungan belajar."
+      ],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' ditemukan pada teks mapel ini.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Kolaborasi",
+          "Kemandirian"
+        ],
+        "kutipan_sumber": [
+          "Metode yang digunakan pembelajaran berbasis inkuiri (inquiry-based learning), pembelajaran berbasis masalah (problem-based learning), pembelajaran berbasis projek (project- based learning), teaching factory, kunjungan, serta praktik langsung di dunia kerja atau model lainnya serta metode yang relevan dalam rangka mewujudkan profil lulusan yang sehat, beriman dan takwa kepada Tuhan Yang Maha Esa, bernalar kritis, kreatif, komunikatif, mampu berkolaborasi, dan memiliki kemandirian sebagai warga negara."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 8,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Teknik Logistik dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Teknik Logistik.",
+          "fokus_elemen": [
+            "Aktivitas pergudangan",
+            "Pengemasan barang (packing)",
+            "Teknik pengiriman barang",
+            "Sistem informasi logistik",
+            "Perdagangan internasional"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Procurement/pengadaan",
+          "pengalaman_belajar": {
+            "memahami": [
+              "melaksanakan pengadaan barang/jasa."
+            ],
+            "mengaplikasi": [
+              "Menerapkan perencanaan.",
+              "melakukan negosiasi.",
+              "menyusun dokumen kontrak.",
+              "melakukan pemilihan penyedia."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Aktivitas pergudangan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan prosedur dalam penanganan barang masuk, penyimpanan barang, pengeluaran barang, peralatan, fasilitas gudang, dan mengevaluasi persediaan barang."
+            ],
+            "merefleksi": [
+              "Menerapkan prosedur dalam penanganan barang masuk, penyimpanan barang, pengeluaran barang, peralatan, fasilitas gudang, dan mengevaluasi persediaan barang."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Pengemasan barang (packing)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menganalisis jenis barang dan menerapkan teknik pengemasan barang sesuai jenis barang."
+            ],
+            "merefleksi": [
+              "Menganalisis jenis barang dan menerapkan teknik pengemasan barang sesuai jenis barang."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Teknik pengiriman barang",
+          "pengalaman_belajar": {
+            "memahami": [
+              "memilih moda transportasi.",
+              "mengurus dokumen pengiriman barang."
+            ],
+            "mengaplikasi": [
+              "Menerapkan teknik pengiriman barang (collecting, processing, transporting dan delivery).",
+              "menentukan rute."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Sistem informasi logistik",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pengoperasian sistem informasi logistik dan menerapkan aplikasi yang relevan."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Perdagangan internasional",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [],
+            "merefleksi": [
+              "Menganalisis dasar-dasar perdagangan internasional."
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Procurement/pengadaan",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "melakukan",
+            "menyusun"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perencanaan.",
+            "melakukan negosiasi.",
+            "menyusun dokumen kontrak.",
+            "melakukan pemilihan penyedia.",
+            "melaksanakan pengadaan barang/jasa."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Aktivitas pergudangan",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "mengevaluasi"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan prosedur dalam penanganan barang masuk, penyimpanan barang, pengeluaran barang, peralatan, fasilitas gudang, dan mengevaluasi persediaan barang."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Pengemasan barang (packing)",
+          "kata_kerja_operasional": [
+            "menganalisis",
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menganalisis jenis barang dan menerapkan teknik pengemasan barang sesuai jenis barang."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Teknik pengiriman barang",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menentukan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan teknik pengiriman barang (collecting, processing, transporting dan delivery).",
+            "menentukan rute.",
+            "memilih moda transportasi.",
+            "mengurus dokumen pengiriman barang."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Sistem informasi logistik",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pengoperasian sistem informasi logistik dan menerapkan aplikasi yang relevan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Perdagangan internasional",
+          "kata_kerja_operasional": [
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Menganalisis dasar-dasar perdagangan internasional."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

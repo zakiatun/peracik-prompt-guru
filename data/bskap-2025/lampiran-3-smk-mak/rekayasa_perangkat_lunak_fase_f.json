@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.63",
+    "mata_pelajaran": "Rekayasa Perangkat Lunak",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      855,
+      858
+    ],
+    "halaman_fase": [
+      858,
+      858
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.732421+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Mata pelajaran Rekayasa Perangkat Lunak berisi tentang beberapa kompetensi terkait penguasaan keahlian pengembangan perangkat lunak. Mata pelajaran ini dilengkapi dengan konsep serta implementasi pemrograman pada beragam perangkat dan pengelolaan basis data. Mata pelajaran ini berfungsi untuk membekali murid dengan seperangkat pengetahuan, keterampilan, dan persiapan yang cukup untuk masuk ke dalam dunia kerja.\n\nMateri dan capaian kompetensi tersebut merujuk pada Kepmenaker RI nomor 282 Tahun 2016 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Aktivitas Pemrograman, Konsultasi Komputer dan Kegiatan Yang Berhubungan Dengan Itu (YBDI) Bidang Software Development Sub Bidang Pemrograman dengan mempertimbangkan deskriptor jenjang 2 pada KKNI. Mata pelajaran ini diharapkan akan mengarahkan murid untuk (1) menerapkan tugas pemrograman dan pengelolaan basis data dengan menggunakan alat, informasi, dan prosedur kerja yang dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan, (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang pemrograman dan pengelolaan basis data, sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang timbul, dan (3) bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain.\n\nMurid diarahkan untuk memahami dan menerapkan aspek digital consumer behaviour melalui penemuan berbagai fakta, pembangunan konsep, dan penemuan nilai-nilai baru secara mandiri. Pelaksanaan ini berpusat pada murid (student-centered learning) dengan menerapkan model-model pembelajaran yang dapat digunakan, antara lain, project-based learning, teaching factory, discovery-based learning, problem-based learning, inquiry-based learning, atau metode yang relevan. Mata pelajaran ini dirancang untuk membentuk murid yang terampil dalam pengembangan perangkat lunak dan memiliki kemampuan berpikir komputasional, yaitu mengenali masalah, menguraikannya menjadi bagian-bagian sederhana, merumuskan solusi, serta menyusun langkah-langkah pengembangan perangkat lunak yang relevan dengan kebutuhan pelanggan. Melalui penguasaan kemampuan ini, murid dibiasakan bernalar kritis, bekerja mandiri, dan kreatif dalam menyelesaikan berbagai persoalan kehidupan sesuai dengan dimensi profil lulusan.",
+      "paragraf": [
+        "Mata pelajaran Rekayasa Perangkat Lunak berisi tentang beberapa kompetensi terkait penguasaan keahlian pengembangan perangkat lunak. Mata pelajaran ini dilengkapi dengan konsep serta implementasi pemrograman pada beragam perangkat dan pengelolaan basis data. Mata pelajaran ini berfungsi untuk membekali murid dengan seperangkat pengetahuan, keterampilan, dan persiapan yang cukup untuk masuk ke dalam dunia kerja.",
+        "Materi dan capaian kompetensi tersebut merujuk pada Kepmenaker RI nomor 282 Tahun 2016 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Aktivitas Pemrograman, Konsultasi Komputer dan Kegiatan Yang Berhubungan Dengan Itu (YBDI) Bidang Software Development Sub Bidang Pemrograman dengan mempertimbangkan deskriptor jenjang 2 pada KKNI. Mata pelajaran ini diharapkan akan mengarahkan murid untuk (1) menerapkan tugas pemrograman dan pengelolaan basis data dengan menggunakan alat, informasi, dan prosedur kerja yang dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan, (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang pemrograman dan pengelolaan basis data, sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang timbul, dan (3) bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain.",
+        "Murid diarahkan untuk memahami dan menerapkan aspek digital consumer behaviour melalui penemuan berbagai fakta, pembangunan konsep, dan penemuan nilai-nilai baru secara mandiri. Pelaksanaan ini berpusat pada murid (student-centered learning) dengan menerapkan model-model pembelajaran yang dapat digunakan, antara lain, project-based learning, teaching factory, discovery-based learning, problem-based learning, inquiry-based learning, atau metode yang relevan. Mata pelajaran ini dirancang untuk membentuk murid yang terampil dalam pengembangan perangkat lunak dan memiliki kemampuan berpikir komputasional, yaitu mengenali masalah, menguraikannya menjadi bagian-bagian sederhana, merumuskan solusi, serta menyusun langkah-langkah pengembangan perangkat lunak yang relevan dengan kebutuhan pelanggan. Melalui penguasaan kemampuan ini, murid dibiasakan bernalar kritis, bekerja mandiri, dan kreatif dalam menyelesaikan berbagai persoalan kehidupan sesuai dengan dimensi profil lulusan."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Rekayasa Perangkat Lunak bertujuan untuk membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menerapkan perancangan basis data dan penggunaan SQL (Structured Query Language);",
+          "fokus_kecakapan": "Structured Query Language"
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan prinsip pemrograman terstruktur, pemrograman berorientasi objek lanjutan, dasar pemodelan perangkat lunak, dan pemrograman antar muka grafis;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan konsep pemrograman web statis dan dinamis;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan penggunaan bahasa pemrograman, IDE (Integrated Development Environment), framework, basis data dan API (Application Programming Interface) pada pengembangan aplikasi perangkat bergerak;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Rekayasa Perangkat Lunak memiliki elemen materi seperti basis data, pemrograman berbasis teks, grafis dan multimedia, pemrograman web, dan pemrograman perangkat bergerak. Elemen dan deskripsi elemen mata pelajaran Rekayasa Perangkat Lunak adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Basis data",
+          "deskripsi": "Meliputi konsep dan implementasi perancangan basis data serta penggunaan SQL (Structured Query Language)."
+        },
+        {
+          "elemen": "Pemrograman berbasis teks, grafis, dan multimedia",
+          "deskripsi": "Meliputi perintah eksekusi bahasa pemrograman yang mengimplementasikan pemrograman terstruktur, pemrograman berorientasi objek lanjutan, pemodelan perangkat lunak, pemrograman antarmuka GUI (Graphical User Interface), dan pemanfaatan pustaka (library)."
+        },
+        {
+          "elemen": "Pemrograman web",
+          "deskripsi": "Meliputi bahasa pemrograman server- side, framework dan pendokumentasian pada pembuatan web statis dan dinamis."
+        },
+        {
+          "elemen": "Pemrograman perangkat bergerak",
+          "deskripsi": "Meliputi penggunaan bahasa pemrograman, IDE (Integrated Development Environment), framework, basis data dan API (Application Programming Interface) pada pengembangan aplikasi perangkat bergerak dan pendokumentasian aplikasi perangkat bergerak."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Basis data",
+          "halaman": [
+            858
+          ],
+          "deskripsi_utuh": "Menerapkan perancangan dan pembuatan basis data serta penggunaan SQL (Structured Query Language).",
+          "butir_kompetensi": [
+            "Menerapkan perancangan dan pembuatan basis data serta penggunaan SQL (Structured Query Language)."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Pemrograman berbasis teks, grafis, dan multimedia",
+          "halaman": [
+            858
+          ],
+          "deskripsi_utuh": "Menerapkan perintah eksekusi bahasa pemrograman yang mengimplementasikan pemrograman terstruktur, pemrograman berorientasi objek lanjutan, pemodelan perangkat lunak, pemrograman antarmuka GUI (Graphical User Interface), dan pemanfaatan pustaka (library).",
+          "butir_kompetensi": [
+            "Menerapkan perintah eksekusi bahasa pemrograman yang mengimplementasikan pemrograman terstruktur, pemrograman berorientasi objek lanjutan, pemodelan perangkat lunak, pemrograman antarmuka GUI (Graphical User Interface), dan pemanfaatan pustaka (library)."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Pemrograman web",
+          "halaman": [
+            858
+          ],
+          "deskripsi_utuh": "Menerapkan bahasa pemrograman server-side, framework, dan pendokumentasian pada pembuatan web statis dan dinamis untuk beragam kebutuhan yang kontekstual.",
+          "butir_kompetensi": [
+            "Menerapkan bahasa pemrograman server-side, framework, dan pendokumentasian pada pembuatan web statis dan dinamis untuk beragam kebutuhan yang kontekstual."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Pemrograman perangkat bergerak",
+          "halaman": [
+            858
+          ],
+          "deskripsi_utuh": "Menerapkan bahasa pemrograman bergerak, IDE (Integrated Development Environment), framework, basis data, API (Application Programming Interface), dan pendokumentasian pada aplikasi perangkat bergerak untuk beragam kebutuhan yang kontekstual.",
+          "butir_kompetensi": [
+            "Menerapkan bahasa pemrograman bergerak, IDE (Integrated Development Environment), framework, basis data, API (Application Programming Interface), dan pendokumentasian pada aplikasi perangkat bergerak untuk beragam kebutuhan yang kontekstual."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [],
+        "kutipan_sumber": [
+          "Melalui penguasaan kemampuan ini, murid dibiasakan bernalar kritis, bekerja mandiri, dan kreatif dalam menyelesaikan berbagai persoalan kehidupan sesuai dengan dimensi profil lulusan."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 6,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Rekayasa Perangkat Lunak dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Rekayasa Perangkat Lunak.",
+          "fokus_elemen": [
+            "Basis data",
+            "Pemrograman berbasis teks, grafis, dan multimedia",
+            "Pemrograman web",
+            "Pemrograman perangkat bergerak"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Basis data",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perancangan dan pembuatan basis data serta penggunaan SQL (Structured Query Language)."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Pemrograman berbasis teks, grafis, dan multimedia",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perintah eksekusi bahasa pemrograman yang mengimplementasikan pemrograman terstruktur, pemrograman berorientasi objek lanjutan, pemodelan perangkat lunak, pemrograman antarmuka GUI (Graphical User Interface), dan pemanfaatan pustaka (library)."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Pemrograman web",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan bahasa pemrograman server-side, framework, dan pendokumentasian pada pembuatan web statis dan dinamis untuk beragam kebutuhan yang kontekstual."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Pemrograman perangkat bergerak",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan bahasa pemrograman bergerak, IDE (Integrated Development Environment), framework, basis data, API (Application Programming Interface), dan pendokumentasian pada aplikasi perangkat bergerak untuk beragam kebutuhan yang kontekstual."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Basis data",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perancangan dan pembuatan basis data serta penggunaan SQL (Structured Query Language)."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Pemrograman berbasis teks, grafis, dan multimedia",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perintah eksekusi bahasa pemrograman yang mengimplementasikan pemrograman terstruktur, pemrograman berorientasi objek lanjutan, pemodelan perangkat lunak, pemrograman antarmuka GUI (Graphical User Interface), dan pemanfaatan pustaka (library)."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Pemrograman web",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan bahasa pemrograman server-side, framework, dan pendokumentasian pada pembuatan web statis dan dinamis untuk beragam kebutuhan yang kontekstual."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Pemrograman perangkat bergerak",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan bahasa pemrograman bergerak, IDE (Integrated Development Environment), framework, basis data, API (Application Programming Interface), dan pendokumentasian pada aplikasi perangkat bergerak untuk beragam kebutuhan yang kontekstual."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

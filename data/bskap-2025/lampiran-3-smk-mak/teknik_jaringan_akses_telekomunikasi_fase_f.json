@@ -1,0 +1,394 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.67",
+    "mata_pelajaran": "Teknik Jaringan Akses Telekomunikasi",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      875,
+      879
+    ],
+    "halaman_fase": [
+      878,
+      879
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.751575+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Mata pelajaran Teknik Jaringan Akses Telekomunikasi merupakan kelanjutan dari mata pelajaran Dasar-dasar Teknik Jaringan Komputer dan Telekomunikasi. Materi dan capaian kompetensi tersebut merujuk pada Keputusan Menteri Ketenagakerjaan Republik Indonesia Nomor 198 Tahun 2017 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi bidang Penggelaran Jaringan Selular Sub Sistem Radio Akses, Kepmenaker Republik Indonesia Nomor 101 Tahun 2018 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi Bidang Instalasi Fiber Optik, Kepmenaker RI Nomor 140 Tahun 2019 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi Bidang Telekomunikasi Satelit dengan mempertimbangkan deskriptor skema sertifikasi okupasi.\n\nMata pelajaran ini diharapkan akan memampukan murid untuk (1) melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik, sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan (3) bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain. Pelaksanaan pembelajaran ini dapat menggunakan model berbasis proyek (project-based learning), discovery learning, pembelajaran berbasis masalah (problem-based learning), pembelajaran berbasis inkuiri (inquiry based learning), serta metode pembelajaran, antara lain ceramah, tanya jawab, diskusi, observasi, dan peragaan atau demonstrasi yang dipilih berdasarkan karakteristik materi dan tujuan pembelajaran. Mata pelajaran ini juga berperan untuk membentuk murid agar memiliki keahlian pada bidang Teknik Jaringan Akses Telekomunikasi, meningkatkan kemampuan logika, dan teknologi digital (computational thinking). Penguasaan kemampuan computational thinking ini secara tidak langsung dapat membiasakan murid bernalar kritis dalam menghadapi permasalahan, bekerja mandiri atau tim, serta kreatif dalam menemukan solusi masalah dalam kehidupan sehingga terbentuk karakter yang sesuai 8 dimensi profil lulusan yaitu Keimanan dan Ketakwaan terhadap Tuhan YME, Kewargaan, Penalaran Kritis, Kreativitas, Kolaborasi, Kemandirian, Kesehatan dan Komunikasi dengan berlandaskan tiga prinsip pembelajaran yaitu berkesadaran, bermakna dan menggembirakan.",
+      "paragraf": [
+        "Mata pelajaran Teknik Jaringan Akses Telekomunikasi merupakan kelanjutan dari mata pelajaran Dasar-dasar Teknik Jaringan Komputer dan Telekomunikasi. Materi dan capaian kompetensi tersebut merujuk pada Keputusan Menteri Ketenagakerjaan Republik Indonesia Nomor 198 Tahun 2017 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi bidang Penggelaran Jaringan Selular Sub Sistem Radio Akses, Kepmenaker Republik Indonesia Nomor 101 Tahun 2018 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi Bidang Instalasi Fiber Optik, Kepmenaker RI Nomor 140 Tahun 2019 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi Bidang Telekomunikasi Satelit dengan mempertimbangkan deskriptor skema sertifikasi okupasi.",
+        "Mata pelajaran ini diharapkan akan memampukan murid untuk (1) melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik, sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan (3) bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain. Pelaksanaan pembelajaran ini dapat menggunakan model berbasis proyek (project-based learning), discovery learning, pembelajaran berbasis masalah (problem-based learning), pembelajaran berbasis inkuiri (inquiry based learning), serta metode pembelajaran, antara lain ceramah, tanya jawab, diskusi, observasi, dan peragaan atau demonstrasi yang dipilih berdasarkan karakteristik materi dan tujuan pembelajaran. Mata pelajaran ini juga berperan untuk membentuk murid agar memiliki keahlian pada bidang Teknik Jaringan Akses Telekomunikasi, meningkatkan kemampuan logika, dan teknologi digital (computational thinking). Penguasaan kemampuan computational thinking ini secara tidak langsung dapat membiasakan murid bernalar kritis dalam menghadapi permasalahan, bekerja mandiri atau tim, serta kreatif dalam menemukan solusi masalah dalam kehidupan sehingga terbentuk karakter yang sesuai 8 dimensi profil lulusan yaitu Keimanan dan Ketakwaan terhadap Tuhan YME, Kewargaan, Penalaran Kritis, Kreativitas, Kolaborasi, Kemandirian, Kesehatan dan Komunikasi dengan berlandaskan tiga prinsip pembelajaran yaitu berkesadaran, bermakna dan menggembirakan."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Teknik Jaringan Akses Telekomunikasi bertujuan membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menerapkan teknik kerja bengkel dan kelistrikan;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan sistem komputer, dan Internet of Things (IoT);",
+          "fokus_kecakapan": "IoT"
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan perencanaan, instalasi, operasi, dan pemeliharaan jaringan FTTx (Fiber to The x);",
+          "fokus_kecakapan": "Fiber to The x"
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan instalasi, operasi, dan pemeliharaan teknologi VSAT (Very Small Aperture Terminal);",
+          "fokus_kecakapan": "Very Small Aperture Terminal"
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan instalasi, operasi, dan pemeliharaan jaringan Wireless Access/Radio Akses;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menerapkan instalasi, operasi, dan pemeliharaan Customer Premise Equipment;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 8,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Teknik Jaringan Akses Telekomunikasi berisi materi pembelajaran tentang kompetensi lanjut dari dasar Teknik Jaringan Komputer dan Telekomunikasi. Mata pelajaran ini membekali murid untuk bekerja, berwirausaha, dan melanjutkan studi yang relevan dengan Teknik Jaringan Akses Telekomunikasi. Elemen dan deskripsi elemen mata pelajaran Teknik Jaringan Akses Telekomunikasi adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Teknik kerja bengkel dan kelistrikan",
+          "deskripsi": "Meliputi penggunaan perkakas, pemeliharaan grounding, konsep catu daya, dan teknik kelistrikan. Sistem Komputer dan Internet Of Things (IoT) Meliputi konsep sistem komputer, komunikasi data, pemrograman dasar, dan Internet of Things (IoT)."
+        },
+        {
+          "elemen": "FTTx",
+          "deskripsi": "Meliputi prinsip propagasi gelombang cahaya, konsep dan implementasi konfigurasi jaringan FTTx, instalasi, terminasi dan troubleshooting jaringan FTTx, pengukuran jaringan FTTx, perencanaan jaringan FTTx dengan perangkat lunak yang relevan."
+        },
+        {
+          "elemen": "VSAT",
+          "deskripsi": "Meliputi konsep dan implementasi arsitektur sistem komunikasi satelit, jenis-jenis satelit dan orbit satelit, konsep dan implementasi perencanaan instalasi stasiun bumi, perhitungan dan analisis link budget, pointing antena ground segment, monitoring performansi, penggunaan alat ukur, serta troubleshooting VSAT."
+        },
+        {
+          "elemen": "Wireless Access",
+          "deskripsi": "Meliputi konsep dan implementasi catu daya grounding perangkat jaringan akses radio dan instalasinya, konsep dan implementasi antena, sistem komunikasi radio bergerak, sistem kinerja multiple access, trafik telekomunikasi dan perencanaan jaringan akses radio."
+        },
+        {
+          "elemen": "Customer Premise Equipment",
+          "deskripsi": "Meliputi konsep dan implementasi etika pelayanan terhadap pelanggan atau Code of Conduct (CoC), tata kelola instalasi kabel premises, dan instalasi serta pemeliharaan perangkat pelanggan."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Teknik kerja bengkel dan kelistrikan",
+          "halaman": [
+            878
+          ],
+          "deskripsi_utuh": "Menerapkan penggunaan perkakas bidang telekomunikasi, pendokumentasian pemeliharaan grounding dan catu daya, serta instalasi listrik sederhana.",
+          "butir_kompetensi": [
+            "Menerapkan penggunaan perkakas bidang telekomunikasi, pendokumentasian pemeliharaan grounding dan catu daya, serta instalasi listrik sederhana."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Sistem komputer, dan Internet of Things (IoT)",
+          "halaman": [
+            878
+          ],
+          "deskripsi_utuh": "Menerapkan konsep sistem komputer, komunikasi data, menerapkan pendokumentasian pemrograman dasar pada Internet of Things (IoT).",
+          "butir_kompetensi": [
+            "Menerapkan konsep sistem komputer, komunikasi data, menerapkan pendokumentasian pemrograman dasar pada Internet of Things (IoT)."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "FTTx",
+          "halaman": [
+            878
+          ],
+          "deskripsi_utuh": "Menerapkan prinsip propagasi gelombang cahaya, konsep implementasi konfigurasi jaringan FTTx, menerapkan instalasi, terminasi, pengukuran, troubleshooting, serta pendokumentasian perencanaan jaringan FTTx menggunakan perangkat lunak yang relevan.",
+          "butir_kompetensi": [
+            "Menerapkan prinsip propagasi gelombang cahaya, konsep implementasi konfigurasi jaringan FTTx, menerapkan instalasi, terminasi, pengukuran, troubleshooting, serta pendokumentasian perencanaan jaringan FTTx menggunakan perangkat lunak yang relevan."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "VSAT",
+          "halaman": [
+            878
+          ],
+          "deskripsi_utuh": "Menerapkan arsitektur sistem komunikasi satelit, instalasi, troubleshooting, dan pemeliharaan perangkat VSAT serta pendokumentasian perencanaan jaringan satelit.",
+          "butir_kompetensi": [
+            "Menerapkan arsitektur sistem komunikasi satelit, instalasi, troubleshooting, dan pemeliharaan perangkat VSAT serta pendokumentasian perencanaan jaringan satelit."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Wireless Access",
+          "halaman": [
+            878
+          ],
+          "deskripsi_utuh": "Menerapkan pengetahuan dasar kelistrikan, grounding, instalasi, troubleshooting, pendokumentasian perencanaan, dan optimasi jaringan akses radio.",
+          "butir_kompetensi": [
+            "Menerapkan pengetahuan dasar kelistrikan, grounding, instalasi, troubleshooting, pendokumentasian perencanaan, dan optimasi jaringan akses radio."
+          ]
+        },
+        {
+          "kode": "6",
+          "elemen": "Customer Premise Equipment",
+          "halaman": [
+            878,
+            879
+          ],
+          "deskripsi_utuh": "Menerapkan konsep, implementasi etika pelayanan pelanggan, tata kelola kabel premises, instalasi perangkat pelanggan, pendokumentasian pengukuran, dan pemeliharaan perangkat pelanggan.",
+          "butir_kompetensi": [
+            "Menerapkan konsep, implementasi etika pelayanan pelanggan, tata kelola kabel premises, instalasi perangkat pelanggan, pendokumentasian pengukuran, dan pemeliharaan perangkat pelanggan."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Penguasaan kemampuan computational thinking ini secara tidak langsung dapat membiasakan murid bernalar kritis dalam menghadapi permasalahan, bekerja mandiri atau tim, serta kreatif dalam menemukan solusi masalah dalam kehidupan sehingga terbentuk karakter yang sesuai 8 dimensi profil lulusan yaitu Keimanan dan Ketakwaan terhadap Tuhan YME, Kewargaan, Penalaran Kritis, Kreativitas, Kolaborasi, Kemandirian, Kesehatan dan Komunikasi dengan berlandaskan tiga prinsip pembelajaran yaitu berkesadaran, bermakna dan menggembirakan."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 8,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Teknik Jaringan Akses Telekomunikasi dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Teknik Jaringan Akses Telekomunikasi.",
+          "fokus_elemen": [
+            "Teknik kerja bengkel dan kelistrikan",
+            "FTTx",
+            "VSAT",
+            "Wireless Access",
+            "Customer Premise Equipment"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Teknik kerja bengkel dan kelistrikan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan penggunaan perkakas bidang telekomunikasi, pendokumentasian pemeliharaan grounding dan catu daya, serta instalasi listrik sederhana."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Sistem komputer, dan Internet of Things (IoT)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan konsep sistem komputer, komunikasi data, menerapkan pendokumentasian pemrograman dasar pada Internet of Things (IoT)."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "FTTx",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan prinsip propagasi gelombang cahaya, konsep implementasi konfigurasi jaringan FTTx, menerapkan instalasi, terminasi, pengukuran, troubleshooting, serta pendokumentasian perencanaan jaringan FTTx menggunakan perangkat lunak yang relevan."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "VSAT",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan arsitektur sistem komunikasi satelit, instalasi, troubleshooting, dan pemeliharaan perangkat VSAT serta pendokumentasian perencanaan jaringan satelit."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Wireless Access",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pengetahuan dasar kelistrikan, grounding, instalasi, troubleshooting, pendokumentasian perencanaan, dan optimasi jaringan akses radio."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Customer Premise Equipment",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan konsep, implementasi etika pelayanan pelanggan, tata kelola kabel premises, instalasi perangkat pelanggan, pendokumentasian pengukuran, dan pemeliharaan perangkat pelanggan."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Teknik kerja bengkel dan kelistrikan",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan penggunaan perkakas bidang telekomunikasi, pendokumentasian pemeliharaan grounding dan catu daya, serta instalasi listrik sederhana."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Sistem komputer, dan Internet of Things (IoT)",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan konsep sistem komputer, komunikasi data, menerapkan pendokumentasian pemrograman dasar pada Internet of Things (IoT)."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "FTTx",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menggunakan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan prinsip propagasi gelombang cahaya, konsep implementasi konfigurasi jaringan FTTx, menerapkan instalasi, terminasi, pengukuran, troubleshooting, serta pendokumentasian perencanaan jaringan FTTx menggunakan perangkat lunak yang relevan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "VSAT",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan arsitektur sistem komunikasi satelit, instalasi, troubleshooting, dan pemeliharaan perangkat VSAT serta pendokumentasian perencanaan jaringan satelit."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Wireless Access",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pengetahuan dasar kelistrikan, grounding, instalasi, troubleshooting, pendokumentasian perencanaan, dan optimasi jaringan akses radio."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Customer Premise Equipment",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan konsep, implementasi etika pelayanan pelanggan, tata kelola kabel premises, instalasi perangkat pelanggan, pendokumentasian pengukuran, dan pemeliharaan perangkat pelanggan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

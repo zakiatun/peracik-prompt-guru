@@ -1,0 +1,400 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.14",
+    "mata_pelajaran": "Teknik Konstruksi Rangka Pesawat Udara",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      640,
+      643
+    ],
+    "halaman_fase": [
+      642,
+      643
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.499011+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Teknik Konstruksi Rangka Pesawat Udara (Airframe Mechanic) adalah mata pelajaran yang membekali murid dengan keterampilan dan pengetahuan di bidang perakitan dan perawatan struktur pesawat udara. Mata pelajaran ini membantu murid memahami penggunaan alat, informasi, dan prosedur kerja sesuai standar industri, serta mampu memecahkan masalah teknis yang umum di bidangnya.\n\nMata pelajaran ini termasuk dalam fase F dan merupakan pendalaman lanjutan dari dasar-dasar teknologi penerbangan. Cakupan materi meliputi: 1) Dasar-dasar Teknologi Penerbangan; 2) Gambar Teknik Pesawat Udara dan CAD; 3) Alat Bantu Perakitan Pesawat Udara; 4) Instalasi Hidrolik dan Pneumatik Pesawat Udara; 5) Material Komposit Pesawat Udara; 6) Perakitan Struktur Pesawat Udara; 7) Teknologi Terbarukan pada Teknik Konstruksi Rangka Pesawat Udara (Airframe Mechanic).\n\nPembelajaran dirancang agar murid: 1) Mampu mengerjakan tugas teknis dengan prosedur yang benar dan mutu terukur; 2) Menguasai pengetahuan dasar untuk menyelesaikan masalah yang umum di bidang kerja; 3) Bertanggung jawab atas pekerjaan sendiri dan membimbing orang lain.\n\nProses belajar dilaksanakan secara aktif dan menyenangkan, dengan model seperti project-based learning, problem-based learning, teaching factory, dan pendekatan lain yang sesuai. Pembelajaran juga dapat dilakukan secara kontekstual, kolaboratif, maupun mandiri.\n\nMateri dan kompetensi mengacu pada SKKNI (Kepmenaker RI No. 109 Tahun 2018), KKNI jenjang 2, dan Standar Kompetensi Industri Penerbangan Nasional (National Aerospace Industry Competency Standard). Pembelajaran teknik konstruksi rangka pesawat udara membiasakan murid menemukan solusi permasalahan kehidupan serta sesuai dengan delapan dimensi profil Lulusan (keimanan dan ketakwaan kepada Tuhan Yang Maha Esa, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi).",
+      "paragraf": [
+        "Teknik Konstruksi Rangka Pesawat Udara (Airframe Mechanic) adalah mata pelajaran yang membekali murid dengan keterampilan dan pengetahuan di bidang perakitan dan perawatan struktur pesawat udara. Mata pelajaran ini membantu murid memahami penggunaan alat, informasi, dan prosedur kerja sesuai standar industri, serta mampu memecahkan masalah teknis yang umum di bidangnya.",
+        "Mata pelajaran ini termasuk dalam fase F dan merupakan pendalaman lanjutan dari dasar-dasar teknologi penerbangan. Cakupan materi meliputi: 1) Dasar-dasar Teknologi Penerbangan; 2) Gambar Teknik Pesawat Udara dan CAD; 3) Alat Bantu Perakitan Pesawat Udara; 4) Instalasi Hidrolik dan Pneumatik Pesawat Udara; 5) Material Komposit Pesawat Udara; 6) Perakitan Struktur Pesawat Udara; 7) Teknologi Terbarukan pada Teknik Konstruksi Rangka Pesawat Udara (Airframe Mechanic).",
+        "Pembelajaran dirancang agar murid: 1) Mampu mengerjakan tugas teknis dengan prosedur yang benar dan mutu terukur; 2) Menguasai pengetahuan dasar untuk menyelesaikan masalah yang umum di bidang kerja; 3) Bertanggung jawab atas pekerjaan sendiri dan membimbing orang lain.",
+        "Proses belajar dilaksanakan secara aktif dan menyenangkan, dengan model seperti project-based learning, problem-based learning, teaching factory, dan pendekatan lain yang sesuai. Pembelajaran juga dapat dilakukan secara kontekstual, kolaboratif, maupun mandiri.",
+        "Materi dan kompetensi mengacu pada SKKNI (Kepmenaker RI No. 109 Tahun 2018), KKNI jenjang 2, dan Standar Kompetensi Industri Penerbangan Nasional (National Aerospace Industry Competency Standard). Pembelajaran teknik konstruksi rangka pesawat udara membiasakan murid menemukan solusi permasalahan kehidupan serta sesuai dengan delapan dimensi profil Lulusan (keimanan dan ketakwaan kepada Tuhan Yang Maha Esa, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi)."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Teknik Konstruksi Rangka Pesawat Udara (Airframe Mechanic) bertujuan membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menganalisis dasar-dasar teknologi penerbangan;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan gambar teknik manufaktur dan CAD dalam lingkup Teknik Konstruksi Rangka Pesawat Udara (Airframe Mechanic);",
+          "fokus_kecakapan": "Airframe Mechanic"
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan alat bantu perakitan pesawat udara (Aircraft Tools JIG and Fixture);",
+          "fokus_kecakapan": "Aircraft Tools JIG and Fixture"
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan berbagai jenis sistem instalasi hidrolik dan pneumatik pesawat udara;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan aircraft composite material pesawat udara;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menerapkan perakitan struktur pesawat udara (Aircraft Structure Assy);",
+          "fokus_kecakapan": "Aircraft Structure Assy"
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 8,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Teknik Konstruksi Rangka Pesawat Udara (Airframe Mechanic) berfokus pada penguasaan keterampilan tingkat menengah dan lanjutan yang dibutuhkan tenaga kerja seperti operator dan teknisi, sesuai standar industri penerbangan. Pelajaran ini membekali murid agar siap bekerja, berwirausaha, atau melanjutkan pendidikan di bidang terkait. Elemen dan deskripsi elemen mata pelajaran Teknik Konstruksi Pesawat Udara (Airframe Mechanic) adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Basic Aircraft Technical Knowledge (BATK)",
+          "deskripsi": "Meliputi dasar-dasar pesawat, sistem pesawat, teori penerbangan, jenis material dan hardware, serta aturan keselamatan penerbangan seperti CASR (Civil Aviation Safety Regulation) khususnya bagian struktur pesawat udara."
+        },
+        {
+          "elemen": "Gambar teknik pesawat udara dan CAD",
+          "deskripsi": "Meliputi gambar teknik pesawat udara, membuat desain sederhana dan kompleks secara manual dan digital menggunakan software CAD 2D/3D. Alat Bantu Perakitan (Jig and Fixture) Meliputi desain dan pembuatan alat bantu perakitan pesawat udara, menentukan material, dan melakukan perawatan."
+        },
+        {
+          "elemen": "Instalasi hidrolik dan pneumatik pesawat udara (Aircraft",
+          "deskripsi": "Hydraulic and Pneumatic Installation) Meliputi sistem hidrolik dan pneumatik pesawat udara, termasuk komponen, cara kerja, serta perawatannya."
+        },
+        {
+          "elemen": "Material komposit pesawat udara (Aircraft Material Composite)",
+          "deskripsi": "Meliputi bahan material komposit pada pesawat udara, alat dan proses pembuatannya, serta teknik perawatan part dari material ini. Perakitan Struktur Pesawat Udara (Aircraft Structure Assy) Meliputi pengoperasian alat perakitan, riveting (pengelingan), pemilihan alat, perlakuan permukaan, pengecatan, dan perawatan struktur pesawat udara."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Basic Aircraft Technical Knowledge (BATK)",
+          "halaman": [
+            642,
+            643
+          ],
+          "deskripsi_utuh": "Menganalisis human factor dalam penerbangan, bahan dan komponen pesawat udara, teori penerbangan, sistem dan struktur pesawat, dasar-dasar mesin pesawat, serta regulasi penerbangan CASR (Civil Aviation Safety Regulation) khususnya bagian struktur pesawat udara.",
+          "butir_kompetensi": [
+            "Menganalisis human factor dalam penerbangan, bahan dan komponen pesawat udara, teori penerbangan, sistem dan struktur pesawat, dasar-dasar mesin pesawat, serta regulasi penerbangan CASR (Civil Aviation Safety Regulation) khususnya bagian struktur pesawat udara."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Gambar teknik pesawat udara dan CAD",
+          "halaman": [
+            643
+          ],
+          "deskripsi_utuh": "Menerapkan pembuatan gambar teknik pesawat udara secara manual dan digital (2D & 3D) dengan aturan standar yang berlaku menggunakan aplikasi CAD.",
+          "butir_kompetensi": [
+            "Menerapkan pembuatan gambar teknik pesawat udara secara manual dan digital (2D & 3D) dengan aturan standar yang berlaku menggunakan aplikasi CAD."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Alat bantu perakitan pesawat udara (Aircraft Tools JIG and Fixture)",
+          "halaman": [
+            643
+          ],
+          "deskripsi_utuh": "Menerapkan cara mendesain dan membuat alat bantu perakitan, menentukan material, serta merawat alat agar tidak rusak.",
+          "butir_kompetensi": [
+            "Menerapkan cara mendesain dan membuat alat bantu perakitan, menentukan material, serta merawat alat agar tidak rusak."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Instalasi hidrolik dan pneumatik pesawat udara (Aircraft",
+          "halaman": [
+            643
+          ],
+          "deskripsi_utuh": "Hydraulic and Pneumatic Installation) Menerapkan sistem hidrolik dan pneumatik pesawat udara, serta dapat melakukan proses perawatan.",
+          "butir_kompetensi": [
+            "Hydraulic and Pneumatic Installation) Menerapkan sistem hidrolik dan pneumatik pesawat udara, serta dapat melakukan proses perawatan."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Material komposit pesawat udara (Aircraft Material Composite)",
+          "halaman": [
+            643
+          ],
+          "deskripsi_utuh": "Menganalisis bahan komposit pesawat udara, cara pembuatannya, penyimpanannya, serta dapat membuat dan merawat komponen sederhana dari material ini.",
+          "butir_kompetensi": [
+            "Menganalisis bahan komposit pesawat udara, cara pembuatannya, penyimpanannya, serta dapat membuat dan merawat komponen sederhana dari material ini."
+          ]
+        },
+        {
+          "kode": "6",
+          "elemen": "Perakitan Struktur Pesawat (Aircraft Structure Assy)",
+          "halaman": [
+            643
+          ],
+          "deskripsi_utuh": "Menerapkan perakitan struktur pesawat termasuk pengoperasian alat, riveting, perlakuan permukaan, pengecatan, dan perawatan hasil rakitan.",
+          "butir_kompetensi": [
+            "Menerapkan perakitan struktur pesawat termasuk pengoperasian alat, riveting, perlakuan permukaan, pengecatan, dan perawatan hasil rakitan."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Pembelajaran teknik konstruksi rangka pesawat udara membiasakan murid menemukan solusi permasalahan kehidupan serta sesuai dengan delapan dimensi profil Lulusan (keimanan dan ketakwaan kepada Tuhan Yang Maha Esa, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi)."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 8,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Teknik Konstruksi Rangka Pesawat Udara dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Teknik Konstruksi Rangka Pesawat Udara.",
+          "fokus_elemen": [
+            "Basic Aircraft Technical Knowledge (BATK)",
+            "Gambar teknik pesawat udara dan CAD",
+            "Instalasi hidrolik dan pneumatik pesawat udara (Aircraft",
+            "Material komposit pesawat udara (Aircraft Material Composite)"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Basic Aircraft Technical Knowledge (BATK)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [],
+            "merefleksi": [
+              "Menganalisis human factor dalam penerbangan, bahan dan komponen pesawat udara, teori penerbangan, sistem dan struktur pesawat, dasar-dasar mesin pesawat, serta regulasi penerbangan CASR (Civil Aviation Safety Regulation) khususnya bagian struktur pesawat udara."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Gambar teknik pesawat udara dan CAD",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pembuatan gambar teknik pesawat udara secara manual dan digital (2D & 3D) dengan aturan standar yang berlaku menggunakan aplikasi CAD."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Alat bantu perakitan pesawat udara (Aircraft Tools JIG and Fixture)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan cara mendesain dan membuat alat bantu perakitan, menentukan material, serta merawat alat agar tidak rusak."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Instalasi hidrolik dan pneumatik pesawat udara (Aircraft",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Hydraulic and Pneumatic Installation) Menerapkan sistem hidrolik dan pneumatik pesawat udara, serta dapat melakukan proses perawatan."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Material komposit pesawat udara (Aircraft Material Composite)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menganalisis bahan komposit pesawat udara, cara pembuatannya, penyimpanannya, serta dapat membuat dan merawat komponen sederhana dari material ini."
+            ],
+            "merefleksi": [
+              "Menganalisis bahan komposit pesawat udara, cara pembuatannya, penyimpanannya, serta dapat membuat dan merawat komponen sederhana dari material ini."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Perakitan Struktur Pesawat (Aircraft Structure Assy)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perakitan struktur pesawat termasuk pengoperasian alat, riveting, perlakuan permukaan, pengecatan, dan perawatan hasil rakitan."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Basic Aircraft Technical Knowledge (BATK)",
+          "kata_kerja_operasional": [
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Menganalisis human factor dalam penerbangan, bahan dan komponen pesawat udara, teori penerbangan, sistem dan struktur pesawat, dasar-dasar mesin pesawat, serta regulasi penerbangan CASR (Civil Aviation Safety Regulation) khususnya bagian struktur pesawat udara."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Gambar teknik pesawat udara dan CAD",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menggunakan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pembuatan gambar teknik pesawat udara secara manual dan digital (2D & 3D) dengan aturan standar yang berlaku menggunakan aplikasi CAD."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Alat bantu perakitan pesawat udara (Aircraft Tools JIG and Fixture)",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "membuat",
+            "menentukan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan cara mendesain dan membuat alat bantu perakitan, menentukan material, serta merawat alat agar tidak rusak."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Unjuk Kerja / Proyek (pembuatan representasi, diagram, produk, atau praktik)",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Instalasi hidrolik dan pneumatik pesawat udara (Aircraft",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "melakukan"
+          ],
+          "indikator_ketercapaian": [
+            "Hydraulic and Pneumatic Installation) Menerapkan sistem hidrolik dan pneumatik pesawat udara, serta dapat melakukan proses perawatan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Material komposit pesawat udara (Aircraft Material Composite)",
+          "kata_kerja_operasional": [
+            "menganalisis",
+            "membuat"
+          ],
+          "indikator_ketercapaian": [
+            "Menganalisis bahan komposit pesawat udara, cara pembuatannya, penyimpanannya, serta dapat membuat dan merawat komponen sederhana dari material ini."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Unjuk Kerja / Proyek (pembuatan representasi, diagram, produk, atau praktik)",
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Perakitan Struktur Pesawat (Aircraft Structure Assy)",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perakitan struktur pesawat termasuk pengoperasian alat, riveting, perlakuan permukaan, pengecatan, dan perawatan hasil rakitan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

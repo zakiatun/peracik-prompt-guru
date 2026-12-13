@@ -1,0 +1,380 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran II - Capaian Pembelajaran pada SD MI, SMP MTs, SMA MA",
+    "kode_mapel": "IV.2",
+    "mata_pelajaran": "Matematika Tingkat Lanjut",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI dan XII SMA/MA/Program Paket C",
+    "halaman_mapel": [
+      120,
+      126
+    ],
+    "halaman_fase": [
+      125,
+      126
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:37.888942+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Matematika Tingkat Lanjut memuat materi pembelajaran untuk memperdalam pemahaman konsep-konsep matematika yang telah dipelajari pada mata pelajaran Matematika sebelumnya. Mata pelajaran Matematika Tingkat Lanjut merupakan mata pelajaran pilihan dalam struktur kurikulum di fase F dalam memperkuat abstraksi murid dalam meningkatkan pengetahuan, konsep, dan keterampilan matematika yang dibutuhkan dalam berbagai bidang disiplin ilmu seperti teknik dan kerekayasaan serta aplikasi lainnya yang lebih luas dalam kehidupan sehari-hari.\n\nSesuai dengan karakteristiknya, mata pelajaran matematika tingkat lanjut tetap relevan dan berkontribusi dalam mewujudkan delapan dimensi profil lulusan, di antaranya untuk mengembangkan kompetensi penalaran kritis, kreativitas, kolaborasi, kemandirian, dan komunikasi murid. Adapun materi pembelajaran pada mata pelajaran Matematika Tingkat Lanjut dikemas melalui elemen, domain atau bidang kajian Aljabar dan Fungsi, Geometri, Analisis Data dan Peluang, serta Kalkulus.",
+      "paragraf": [
+        "Matematika Tingkat Lanjut memuat materi pembelajaran untuk memperdalam pemahaman konsep-konsep matematika yang telah dipelajari pada mata pelajaran Matematika sebelumnya. Mata pelajaran Matematika Tingkat Lanjut merupakan mata pelajaran pilihan dalam struktur kurikulum di fase F dalam memperkuat abstraksi murid dalam meningkatkan pengetahuan, konsep, dan keterampilan matematika yang dibutuhkan dalam berbagai bidang disiplin ilmu seperti teknik dan kerekayasaan serta aplikasi lainnya yang lebih luas dalam kehidupan sehari-hari.",
+        "Sesuai dengan karakteristiknya, mata pelajaran matematika tingkat lanjut tetap relevan dan berkontribusi dalam mewujudkan delapan dimensi profil lulusan, di antaranya untuk mengembangkan kompetensi penalaran kritis, kreativitas, kolaborasi, kemandirian, dan komunikasi murid. Adapun materi pembelajaran pada mata pelajaran Matematika Tingkat Lanjut dikemas melalui elemen, domain atau bidang kajian Aljabar dan Fungsi, Geometri, Analisis Data dan Peluang, serta Kalkulus."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Matematika Tingkat Lanjut bertujuan untuk membekali murid agar dapat:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "memahami materi pembelajaran Matematika berupa fakta, konsep, prinsip, operasi, dan relasi matematis dan mengaplikasikannya secara luwes, akurat, efisien, dan tepat dalam pemecahan masalah matematis (pemahaman matematis dan kecakapan prosedural);",
+          "fokus_kecakapan": "pemahaman matematis dan kecakapan prosedural"
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menggunakan penalaran pada pola dan sifat, melakukan manipulasi matematis dalam membuat generalisasi, menyusun bukti, atau menjelaskan gagasan dan pernyataan Matematika (penalaran dan pembuktian matematis);",
+          "fokus_kecakapan": "penalaran dan pembuktian matematis"
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "memecahkan masalah yang meliputi kemampuan memahami masalah, merancang model matematis, menyelesaikan model atau menafsirkan solusi yang diperoleh (pemecahan masalah matematis);",
+          "fokus_kecakapan": "pemecahan masalah matematis"
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "mengomunikasikan gagasan dengan simbol, tabel, diagram, atau media lain untuk memperjelas keadaan atau masalah, serta menyajikan suatu situasi ke dalam simbol atau model matematis (komunikasi dan representasi matematis);",
+          "fokus_kecakapan": "komunikasi dan representasi matematis"
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "mengaitkan materi pembelajaran Matematika berupa fakta, konsep, prinsip, operasi, dan relasi matematis pada suatu bidang kajian, lintas bidang kajian, lintas bidang ilmu, dan dengan kehidupan (koneksi matematis); dan",
+          "fokus_kecakapan": "koneksi matematis"
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "memiliki sikap menghargai kegunaan Matematika dalam kehidupan, yaitu memiliki rasa ingin tahu, perhatian, dan minat dalam mempelajari Matematika, serta sikap kreatif, sabar, mandiri, tekun, terbuka, tangguh, ulet, dan percaya diri dalam pemecahan masalah (disposisi matematis).",
+          "fokus_kecakapan": "disposisi matematis"
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Matematika Tingkat Lanjut diorganisasikan dalam lingkup empat elemen konten dan lima elemen proses.",
+      "pengantar_elemen_konten": "1. Elemen konten dalam mata pelajaran Matematika Tingkat Lanjut terkait dengan pandangan bahwa matematika sebagai materi pembelajaran (subject matter) yang harus dipahami murid. Pemahaman matematis terkait erat dengan pembentukan alur pemahaman terhadap materi pembelajaran Matematika berupa fakta, konsep, prinsip, operasi, dan relasi yang bersifat formal-universal. Elemen dan deskripsi elemen konten mata pelajaran Matematika Tingkat Lanjut adalah sebagai berikut.",
+      "elemen_konten": [
+        {
+          "elemen": "Aljabar dan Fungsi",
+          "deskripsi": "Bidang kajian Aljabar membahas tentang bentuk aljabar nonformal dalam bentuk simbol gambar sampai dengan aljabar formal dalam bentuk simbol huruf yang mewakili bilangan tertentu dalam subelemen persamaan dan pertidaksamaan, relasi dan pola bilangan, rasio dan proporsi, transformasi geometri, dan fungsi trigonometri"
+        },
+        {
+          "elemen": "Geometri",
+          "deskripsi": "Bidang kajian Geometri membahas tentang berbagai bentuk bangun datar dan bangun ruang, vektor, serta ciri-cirinya dalam subelemen geometri datar dan geometri ruang."
+        },
+        {
+          "elemen": "Analisis Data",
+          "deskripsi": "Bidang kajian Analisis Data dan dan Peluang Peluang membahas tentang pengertian data, jenis-jenis data, pengolahan data dalam berbagai bentuk representasi, dan analisis data kuantitatif terkait pemusatan dan penyebaran data serta peluang munculnya suatu data atau kejadian tertentu dalam sub-elemen data dan representasinya, serta membahas variabel acak diskrit dan fungsi peluang."
+        },
+        {
+          "elemen": "Kalkulus",
+          "deskripsi": "Bidang kajian Kalkulus membahas tentang laju perubahan sesaat dari suatu fungsi kontinu, dan mencakup topik limit, diferensial, dan integral, serta penggunaannya."
+        }
+      ],
+      "pengantar_elemen_proses": "2. Elemen proses dalam mata pelajaran Matematika Tingkat Lanjut, terkait dengan pandangan bahwa Matematika sebagai alat konseptual untuk mengkonstruksi dan merekonstruksi materi pembelajaran Matematika berupa aktivitas mental yang membentuk alur berpikir dan alur pemahaman yang dapat mengembangkan kecakapan Matematika. Elemen dan deskripsi elemen mata pelajaran Matematika Tingkat Lanjut adalah sebagai berikut.",
+      "elemen_proses": [
+        {
+          "elemen": "Penalaran dan Pembuktian Matematis",
+          "deskripsi": "Penalaran terkait dengan proses penggunaan pola hubungan dalam menganalisis situasi untuk menyusun serta menyelidiki praduga. Pembuktian matematis terkait proses membuktikan Elemen Pemecahan Masalah Matematis Komunikasi Representasi Matematis Koneksi Deskripsi kebenaran suatu prinsip, rumus, atau teorema tertentu. Pemecahan masalah matematis terkait dengan proses penyelesaian masalah matematis atau masalah sehari-hari dengan cara menerapkan dan mengadaptasi berbagai strategi yang efektif. Proses ini juga mencakup konstruksi dan rekonstruksi pemahaman Matematika melalui pemecahan masalah. Komunikasi matematis terkait dengan pembentukan alur pemahaman materi pembelajaran Matematika melalui cara mengomunikasikan pemikiran matematis menggunakan bahasa matematis yang tepat. Komunikasi matematis juga mencakup proses menganalisis dan mengevaluasi pemikiran matematis orang lain. Representasi matematis terkait dengan proses membuat dan menggunakan simbol, tabel, diagram, atau bentuk lain untuk mengomunikasikan gagasan dan pemodelan Matematika. Proses ini juga mencakup fleksibilitas dalam mengubah dari satu bentuk representasi ke bentuk representasi lainnya, dan memilih representasi yang paling sesuai untuk memecahkan masalah. Koneksi matematis terkait dengan Matematis proses mengaitkan antara materi pembelajaran Matematika pada suatu bidang kajian, lintas bidang kajian, lintas bidang ilmu, dan dengan kehidupan."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI dan XII SMA/MA/Program Paket C",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Aljabar dan Fungsi",
+          "halaman": [
+            125
+          ],
+          "deskripsi_utuh": "Melakukan operasi aritmetika pada polinomial (suku banyak), menentukan faktor polinomial, dan menggunakan identitas polinomial untuk menyelesaikan masalah; melakukan operasi aljabar pada matriks dan menerapkannya dalam transformasi geometri; menyatakan fungsi trigonometri menggunakan lingkaran satuan, memodelkan fenomena periodik dengan fungsi trigonometri, dan membuktikan serta menerapkan identitas trigonometri dan aturan cosinus dan sinus; mengenal berbagai fungsi (termasuk fungsi rasional, fungsi akar, fungsi eksponensial, fungsi logaritma, fungsi nilai mutlak, fungsi tangga dan fungsi piecewise) dan menggunakannya untuk memodelkan berbagai fenomena.",
+          "butir_kompetensi": [
+            "Melakukan operasi aritmetika pada polinomial (suku banyak), menentukan faktor polinomial, dan menggunakan identitas polinomial untuk menyelesaikan masalah.",
+            "melakukan operasi aljabar pada matriks dan menerapkannya dalam transformasi geometri.",
+            "menyatakan fungsi trigonometri menggunakan lingkaran satuan, memodelkan fenomena periodik dengan fungsi trigonometri, dan membuktikan serta menerapkan identitas trigonometri dan aturan cosinus dan sinus.",
+            "mengenal berbagai fungsi (termasuk fungsi rasional, fungsi akar, fungsi eksponensial, fungsi logaritma, fungsi nilai mutlak, fungsi tangga dan fungsi piecewise) dan menggunakannya untuk memodelkan berbagai fenomena."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Geometri",
+          "halaman": [
+            125
+          ],
+          "deskripsi_utuh": "Menyatakan vektor pada bidang datar, dan melakukan operasi aljabar pada vektor; melakukan pembuktian geometris menggunakan vektor; serta menyatakan sifat-sifat geometri dari persamaan lingkaran, elips dan persamaan garis singgung.",
+          "butir_kompetensi": [
+            "Menyatakan vektor pada bidang datar, dan melakukan operasi aljabar pada vektor.",
+            "melakukan pembuktian geometris menggunakan vektor.",
+            "menyatakan sifat-sifat geometri dari persamaan lingkaran, elips dan persamaan garis singgung."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Analisis Data dan Peluang",
+          "halaman": [
+            125,
+            126
+          ],
+          "deskripsi_utuh": "Memahami variabel acak diskrit (distribusi binomial) dan fungsi peluang (distribusi normal), dan menggunakannya dalam memodelkan data; menginterpretasi parameter distribusi data secara statistik, menghitung nilai harapan distribusi binomial dan normal, dan menggunakannya dalam penyelesaian masalah.",
+          "butir_kompetensi": [
+            "Memahami variabel acak diskrit (distribusi binomial) dan fungsi peluang (distribusi normal), dan menggunakannya dalam memodelkan data.",
+            "menginterpretasi parameter distribusi data secara statistik, menghitung nilai harapan distribusi binomial dan normal, dan menggunakannya dalam penyelesaian masalah."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Kalkulus",
+          "halaman": [
+            126
+          ],
+          "deskripsi_utuh": "Memahami laju perubahan dan laju perubahan rata-rata, serta laju perubahan sesaat sebagai konsep kunci derivatif (turunan), baik secara geometris maupun aljabar; menentukan turunan dari fungsi polinomial, eksponensial, dan trigonometri, dan menerapkan derivatif untuk membuat sketsa kurva, menghitung gradien dan menentukan persamaan garis singgung, menentukan kecepatan sesaat dan menyelesaikan soal optimasi; memahami integral, baik sebagai proses yang merupakan kebalikan dari derivatif dan juga sebagai cara menghitung luas; serta memahami teorema dasar kalkulus sebagai penghubung antara derivatif dan integral.",
+          "butir_kompetensi": [
+            "Memahami laju perubahan dan laju perubahan rata-rata, serta laju perubahan sesaat sebagai konsep kunci derivatif (turunan), baik secara geometris maupun aljabar.",
+            "menentukan turunan dari fungsi polinomial, eksponensial, dan trigonometri, dan menerapkan derivatif untuk membuat sketsa kurva, menghitung gradien dan menentukan persamaan garis singgung, menentukan kecepatan sesaat dan menyelesaikan soal optimasi.",
+            "memahami integral, baik sebagai proses yang merupakan kebalikan dari derivatif dan juga sebagai cara menghitung luas.",
+            "memahami teorema dasar kalkulus sebagai penghubung antara derivatif dan integral."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Sesuai dengan karakteristiknya, mata pelajaran matematika tingkat lanjut tetap relevan dan berkontribusi dalam mewujudkan delapan dimensi profil lulusan, di antaranya untuk mengembangkan kompetensi penalaran kritis, kreativitas, kolaborasi, kemandirian, dan komunikasi murid."
+        ]
+      },
+      "elemen_proses_pendukung": [
+        {
+          "elemen": "Penalaran dan Pembuktian Matematis",
+          "deskripsi": "Penalaran terkait dengan proses penggunaan pola hubungan dalam menganalisis situasi untuk menyusun serta menyelidiki praduga. Pembuktian matematis terkait proses membuktikan Elemen Pemecahan Masalah Matematis Komunikasi Representasi Matematis Koneksi Deskripsi kebenaran suatu prinsip, rumus, atau teorema tertentu. Pemecahan masalah matematis terkait dengan proses penyelesaian masalah matematis atau masalah sehari-hari dengan cara menerapkan dan mengadaptasi berbagai strategi yang efektif. Proses ini juga mencakup konstruksi dan rekonstruksi pemahaman Matematika melalui pemecahan masalah. Komunikasi matematis terkait dengan pembentukan alur pemahaman materi pembelajaran Matematika melalui cara mengomunikasikan pemikiran matematis menggunakan bahasa matematis yang tepat. Komunikasi matematis juga mencakup proses menganalisis dan mengevaluasi pemikiran matematis orang lain. Representasi matematis terkait dengan proses membuat dan menggunakan simbol, tabel, diagram, atau bentuk lain untuk mengomunikasikan gagasan dan pemodelan Matematika. Proses ini juga mencakup fleksibilitas dalam mengubah dari satu bentuk representasi ke bentuk representasi lainnya, dan memilih representasi yang paling sesuai untuk memecahkan masalah. Koneksi matematis terkait dengan Matematis proses mengaitkan antara materi pembelajaran Matematika pada suatu bidang kajian, lintas bidang kajian, lintas bidang ilmu, dan dengan kehidupan."
+        }
+      ],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 5,
+          "deskripsi": "mengaitkan materi pembelajaran Matematika berupa fakta, konsep, prinsip, operasi, dan relasi matematis pada suatu bidang kajian, lintas bidang kajian, lintas bidang ilmu, dan dengan kehidupan (koneksi matematis); dan",
+          "fokus_kecakapan": "koneksi matematis"
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "memiliki sikap menghargai kegunaan Matematika dalam kehidupan, yaitu memiliki rasa ingin tahu, perhatian, dan minat dalam mempelajari Matematika, serta sikap kreatif, sabar, mandiri, tekun, terbuka, tangguh, ulet, dan percaya diri dalam pemecahan masalah (disposisi matematis).",
+          "fokus_kecakapan": "disposisi matematis"
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": [
+            "memiliki sikap menghargai kegunaan Matematika dalam kehidupan, yaitu memiliki rasa ingin tahu, perhatian, dan minat dalam mempelajari Matematika, serta sikap kreatif, sabar, mandiri, tekun, terbuka, tangguh, ulet, dan percaya diri dalam pemecahan masalah (disposisi matematis)."
+          ]
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Matematika Tingkat Lanjut dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "mengaitkan materi pembelajaran Matematika berupa fakta, konsep, prinsip, operasi, dan relasi matematis pada suatu bidang kajian, lintas bidang kajian, lintas bidang ilmu, dan dengan kehidupan (koneksi matematis); dan",
+            "memiliki sikap menghargai kegunaan Matematika dalam kehidupan, yaitu memiliki rasa ingin tahu, perhatian, dan minat dalam mempelajari Matematika, serta sikap kreatif, sabar, mandiri, tekun, terbuka, tangguh, ulet, dan percaya diri dalam pemecahan masalah (disposisi matematis)."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Matematika Tingkat Lanjut.",
+          "fokus_elemen": [
+            "Penalaran dan Pembuktian Matematis"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Aljabar dan Fungsi",
+          "pengalaman_belajar": {
+            "memahami": [
+              "menyatakan fungsi trigonometri menggunakan lingkaran satuan, memodelkan fenomena periodik dengan fungsi trigonometri, dan membuktikan serta menerapkan identitas trigonometri dan aturan cosinus dan sinus.",
+              "mengenal berbagai fungsi (termasuk fungsi rasional, fungsi akar, fungsi eksponensial, fungsi logaritma, fungsi nilai mutlak, fungsi tangga dan fungsi piecewise) dan menggunakannya untuk memodelkan berbagai fenomena."
+            ],
+            "mengaplikasi": [
+              "Melakukan operasi aritmetika pada polinomial (suku banyak), menentukan faktor polinomial, dan menggunakan identitas polinomial untuk menyelesaikan masalah.",
+              "melakukan operasi aljabar pada matriks dan menerapkannya dalam transformasi geometri.",
+              "menyatakan fungsi trigonometri menggunakan lingkaran satuan, memodelkan fenomena periodik dengan fungsi trigonometri, dan membuktikan serta menerapkan identitas trigonometri dan aturan cosinus dan sinus.",
+              "mengenal berbagai fungsi (termasuk fungsi rasional, fungsi akar, fungsi eksponensial, fungsi logaritma, fungsi nilai mutlak, fungsi tangga dan fungsi piecewise) dan menggunakannya untuk memodelkan berbagai fenomena."
+            ],
+            "merefleksi": [
+              "menyatakan fungsi trigonometri menggunakan lingkaran satuan, memodelkan fenomena periodik dengan fungsi trigonometri, dan membuktikan serta menerapkan identitas trigonometri dan aturan cosinus dan sinus."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Geometri",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Menyatakan vektor pada bidang datar, dan melakukan operasi aljabar pada vektor.",
+              "menyatakan sifat-sifat geometri dari persamaan lingkaran, elips dan persamaan garis singgung."
+            ],
+            "mengaplikasi": [
+              "Menyatakan vektor pada bidang datar, dan melakukan operasi aljabar pada vektor.",
+              "melakukan pembuktian geometris menggunakan vektor."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Analisis Data dan Peluang",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Memahami variabel acak diskrit (distribusi binomial) dan fungsi peluang (distribusi normal), dan menggunakannya dalam memodelkan data."
+            ],
+            "mengaplikasi": [
+              "Memahami variabel acak diskrit (distribusi binomial) dan fungsi peluang (distribusi normal), dan menggunakannya dalam memodelkan data.",
+              "menginterpretasi parameter distribusi data secara statistik, menghitung nilai harapan distribusi binomial dan normal, dan menggunakannya dalam penyelesaian masalah."
+            ],
+            "merefleksi": [
+              "menginterpretasi parameter distribusi data secara statistik, menghitung nilai harapan distribusi binomial dan normal, dan menggunakannya dalam penyelesaian masalah."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Kalkulus",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Memahami laju perubahan dan laju perubahan rata-rata, serta laju perubahan sesaat sebagai konsep kunci derivatif (turunan), baik secara geometris maupun aljabar.",
+              "memahami integral, baik sebagai proses yang merupakan kebalikan dari derivatif dan juga sebagai cara menghitung luas.",
+              "memahami teorema dasar kalkulus sebagai penghubung antara derivatif dan integral."
+            ],
+            "mengaplikasi": [
+              "menentukan turunan dari fungsi polinomial, eksponensial, dan trigonometri, dan menerapkan derivatif untuk membuat sketsa kurva, menghitung gradien dan menentukan persamaan garis singgung, menentukan kecepatan sesaat dan menyelesaikan soal optimasi.",
+              "memahami integral, baik sebagai proses yang merupakan kebalikan dari derivatif dan juga sebagai cara menghitung luas."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran II hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Aljabar dan Fungsi",
+          "kata_kerja_operasional": [
+            "melakukan",
+            "menentukan",
+            "menggunakan",
+            "menyelesaikan",
+            "menyatakan",
+            "memodelkan",
+            "membuktikan",
+            "menerapkan",
+            "mengenal"
+          ],
+          "indikator_ketercapaian": [
+            "Melakukan operasi aritmetika pada polinomial (suku banyak), menentukan faktor polinomial, dan menggunakan identitas polinomial untuk menyelesaikan masalah.",
+            "melakukan operasi aljabar pada matriks dan menerapkannya dalam transformasi geometri.",
+            "menyatakan fungsi trigonometri menggunakan lingkaran satuan, memodelkan fenomena periodik dengan fungsi trigonometri, dan membuktikan serta menerapkan identitas trigonometri dan aturan cosinus dan sinus.",
+            "mengenal berbagai fungsi (termasuk fungsi rasional, fungsi akar, fungsi eksponensial, fungsi logaritma, fungsi nilai mutlak, fungsi tangga dan fungsi piecewise) dan menggunakannya untuk memodelkan berbagai fenomena."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Unjuk Kerja / Proyek (pembuatan representasi, diagram, produk, atau praktik)",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Geometri",
+          "kata_kerja_operasional": [
+            "menyatakan",
+            "melakukan",
+            "menggunakan"
+          ],
+          "indikator_ketercapaian": [
+            "Menyatakan vektor pada bidang datar, dan melakukan operasi aljabar pada vektor.",
+            "melakukan pembuktian geometris menggunakan vektor.",
+            "menyatakan sifat-sifat geometri dari persamaan lingkaran, elips dan persamaan garis singgung."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Analisis Data dan Peluang",
+          "kata_kerja_operasional": [
+            "memahami",
+            "memodelkan",
+            "menginterpretasi",
+            "menghitung"
+          ],
+          "indikator_ketercapaian": [
+            "Memahami variabel acak diskrit (distribusi binomial) dan fungsi peluang (distribusi normal), dan menggunakannya dalam memodelkan data.",
+            "menginterpretasi parameter distribusi data secara statistik, menghitung nilai harapan distribusi binomial dan normal, dan menggunakannya dalam penyelesaian masalah."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Kalkulus",
+          "kata_kerja_operasional": [
+            "memahami",
+            "menentukan",
+            "menerapkan",
+            "membuat",
+            "menghitung",
+            "menyelesaikan"
+          ],
+          "indikator_ketercapaian": [
+            "Memahami laju perubahan dan laju perubahan rata-rata, serta laju perubahan sesaat sebagai konsep kunci derivatif (turunan), baik secara geometris maupun aljabar.",
+            "menentukan turunan dari fungsi polinomial, eksponensial, dan trigonometri, dan menerapkan derivatif untuk membuat sketsa kurva, menghitung gradien dan menentukan persamaan garis singgung, menentukan kecepatan sesaat dan menyelesaikan soal optimasi.",
+            "memahami integral, baik sebagai proses yang merupakan kebalikan dari derivatif dan juga sebagai cara menghitung luas.",
+            "memahami teorema dasar kalkulus sebagai penghubung antara derivatif dan integral."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Unjuk Kerja / Proyek (pembuatan representasi, diagram, produk, atau praktik)",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

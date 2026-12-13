@@ -1,0 +1,296 @@
+/* Design Tokens Terkunci 100% dari DESIGN.md (Ekstraksi Referensi EduCore) */
+
+:root {
+  /* Surfaces */
+  --bg-canvas: #F3F3F3;
+  --bg-surface: #F9F9F9;
+  --bg-surface-elevated: #FFFFFF;
+  --bg-surface-muted: #F2F2F2;
+  --bg-table-header: #F4F4F4;
+  --bg-icon-inactive: #EFEFEF;
+
+  /* Borders */
+  --border-hairline: #EAEAEA;
+  --border-input: #DCDCE0;
+  --border-accent-soft: #DCD6F2;
+
+  /* Ink */
+  --text-primary: #1B1B1B;
+  --text-secondary: #545357;
+  --text-muted: #6C6C6C;
+  --text-subtle: #888888;
+
+  /* Brand & Accents */
+  --accent-violet-visual: #A888F5;
+  --accent-violet-cta: #7B5CE0;
+  --accent-violet-cta-hover: #6949CC;
+  --accent-violet-surface: #EDE9F5;
+  --accent-violet-pill-bg: #DCD8ED;
+  --accent-violet-pill-text: #3C2888;
+  --accent-violet-stroke: #8377A7;
+  --accent-terracotta: #F85E06;
+
+  /* Semantics */
+  --semantic-emerald-bg: #CBE8DB;
+  --semantic-emerald-tint: #E9F5F1;
+  --semantic-emerald-bar: #5BB98A;
+  --semantic-emerald-text: #156148;
+
+  --semantic-apricot-bg: #F3E1D2;
+  --semantic-apricot-tint: #F5EDE6;
+  --semantic-apricot-bar: #FFB96F;
+  --semantic-apricot-text: #974716;
+
+  --semantic-rose-bg: #FDECEC;
+  --semantic-rose-text: #B93842;
+
+  /* Radius & Elevation */
+  --radius-panel: 16px;
+  --radius-subpanel: 12px;
+  --radius-control: 8px;
+  --radius-badge: 6px;
+  --shadow-none: none;
+  --shadow-popover: 0 2px 8px rgba(27, 27, 27, 0.06);
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing scale (4px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-none);
+}
+
+.subpanel {
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-subpanel);
+  box-shadow: var(--shadow-none);
+}
+
+/* Buttons */
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  height: 36px;
+  padding: 0 14px;
+  border-radius: var(--radius-control);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent-violet-cta);
+  color: #FFFFFF;
+  border: 1px solid var(--accent-violet-cta);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-violet-cta-hover);
+  border-color: var(--accent-violet-cta-hover);
+}
+
+.btn-secondary {
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-input);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--bg-surface-muted);
+}
+
+.btn-primary:disabled,
+.btn-secondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Status Pills ber-dot (adaptasi Beginner/Intermediate/Advanced EduCore) */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border-radius: var(--radius-badge);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.pill::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background-color: currentColor;
+  flex-shrink: 0;
+}
+
+.pill--emerald {
+  background-color: var(--semantic-emerald-bg);
+  color: var(--semantic-emerald-text);
+}
+
+.pill--apricot {
+  background-color: var(--semantic-apricot-bg);
+  color: var(--semantic-apricot-text);
+}
+
+.pill--violet {
+  background-color: var(--accent-violet-pill-bg);
+  color: var(--accent-violet-pill-text);
+}
+
+.pill--rose {
+  background-color: var(--semantic-rose-bg);
+  color: var(--semantic-rose-text);
+}
+
+.pill--neutral {
+  background-color: var(--bg-surface-muted);
+  color: var(--text-secondary);
+}
+
+/* Segmented Control (adaptasi Day | Week) */
+.segmented {
+  display: inline-flex;
+  padding: 3px;
+  background-color: var(--bg-surface-muted);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  gap: 2px;
+}
+
+.segmented__item {
+  height: 28px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.segmented__item--active {
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-hairline);
+}
+
+/* Segmented Horizontal JP Meter (adaptasi Course Progress Overview) */
+.jp-meter {
+  display: grid;
+  grid-template-columns: repeat(40, minmax(0, 1fr));
+  gap: 3px;
+  align-items: stretch;
+  height: 18px;
+}
+
+.jp-meter__tick {
+  border-radius: 2px;
+  background-color: var(--border-hairline);
+}
+
+.jp-meter__tick--used {
+  background-color: var(--semantic-emerald-bar);
+}
+
+.jp-meter__tick--reserve {
+  background-color: var(--semantic-apricot-bar);
+}
+
+.jp-meter__tick--over {
+  background-color: var(--semantic-rose-text);
+}
+
+/* Editorial Data Table (adaptasi Student List) */
+.data-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-subpanel);
+  background-color: var(--bg-surface-elevated);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.data-table th {
+  background-color: var(--bg-table-header);
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.3;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.data-table td {
+  padding: 10px 14px;
+  font-size: 13.5px;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-hairline);
+  vertical-align: middle;
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table tbody tr:hover {
+  background-color: var(--bg-surface);
+}

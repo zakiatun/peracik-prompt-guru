@@ -1,0 +1,385 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran V - Capaian Pembelajaran pada TKLB SDLB SMPLB SMALB",
+    "kode_mapel": "XXXI",
+    "mata_pelajaran": "Pendidikan Khusus Keterampilan Koding dan Kecerdasan Artifisial",
+    "fase": "Fase D",
+    "target_jenjang": "Umumnya untuk Usia Mental ± 9 Tahun/Kelas VII, VIII dan IX SMPLB",
+    "halaman_mapel": [
+      1592,
+      1598
+    ],
+    "halaman_fase": [
+      1595,
+      1596
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase D",
+      "Fase E",
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:39.713334+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Pembelajaran Koding dan Kecerdasan Artifisial (KA) memiliki kaitan erat dengan perkembangan zaman yang semakin mengarah pada digitalisasi di berbagai sektor, mengharuskan sumber daya manusia berkualitas dan memiliki keterampilan abad ke-21 seperti Critical Thinking (berpikir kritis), Creativity (kreativitas), Communication (berkomunikasi), dan Collaboration (bekerja sama) tak terkecuali dengan murid berkebutuhan khusus.\n\nKoding dan KA menjadi salah satu bentuk implementasi yang relevan dalam menumbuhkan keterampilan abad ke-21. Koding melatih logika, kreativitas, dan kemampuan pemecahan masalah secara sistematis, sedangkan pembelajaran KA memperluas pemahaman murid terhadap teknologi masa depan dan penerapannya dalam kehidupan sehari-hari.\n\nDalam implementasi pembelajaran setiap materi haruslah mengacu pada hasil asesmen (kemampuan dan kebutuhan murid), dimana dapat dilakukan sesuai fase, lintas fase, lintas elemen, bahkan dapat mengakomodasi kurikulum pada capaian pembelajaran pendidikan umum, perkembangan teknologi, kebutuhan Dunia Usaha dan Dunia Industri, serta kesesuaian standar kompetensi kerja.\n\nDalam mewujudkan pendidikan yang bermutu untuk semua memerlukan prinsip pembelajaran mendalam yaitu berkesadaran, bermakna, dan menggembirakan dengan harapan murid dapat memahami, mengaplikasi, dan merefleksikan kompetensi serta materi yang diberikan sehingga terwujudnya 8 dimensi profil lulusan yaitu keimanan dan ketakwaan terhadap Tuhan YME, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi. Selain itu murid berkebutuhan khusus ini diharapkan dapat berkontribusi pada perkembangan teknologi guna menyelesaikan berbagai tantangan di tengah keterbatasan yang dimiliki mereka. Murid dapat membantu dan/atau menemukan solusi inovatif di era industri digital yang serba cepat.",
+      "paragraf": [
+        "Pembelajaran Koding dan Kecerdasan Artifisial (KA) memiliki kaitan erat dengan perkembangan zaman yang semakin mengarah pada digitalisasi di berbagai sektor, mengharuskan sumber daya manusia berkualitas dan memiliki keterampilan abad ke-21 seperti Critical Thinking (berpikir kritis), Creativity (kreativitas), Communication (berkomunikasi), dan Collaboration (bekerja sama) tak terkecuali dengan murid berkebutuhan khusus.",
+        "Koding dan KA menjadi salah satu bentuk implementasi yang relevan dalam menumbuhkan keterampilan abad ke-21. Koding melatih logika, kreativitas, dan kemampuan pemecahan masalah secara sistematis, sedangkan pembelajaran KA memperluas pemahaman murid terhadap teknologi masa depan dan penerapannya dalam kehidupan sehari-hari.",
+        "Dalam implementasi pembelajaran setiap materi haruslah mengacu pada hasil asesmen (kemampuan dan kebutuhan murid), dimana dapat dilakukan sesuai fase, lintas fase, lintas elemen, bahkan dapat mengakomodasi kurikulum pada capaian pembelajaran pendidikan umum, perkembangan teknologi, kebutuhan Dunia Usaha dan Dunia Industri, serta kesesuaian standar kompetensi kerja.",
+        "Dalam mewujudkan pendidikan yang bermutu untuk semua memerlukan prinsip pembelajaran mendalam yaitu berkesadaran, bermakna, dan menggembirakan dengan harapan murid dapat memahami, mengaplikasi, dan merefleksikan kompetensi serta materi yang diberikan sehingga terwujudnya 8 dimensi profil lulusan yaitu keimanan dan ketakwaan terhadap Tuhan YME, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi. Selain itu murid berkebutuhan khusus ini diharapkan dapat berkontribusi pada perkembangan teknologi guna menyelesaikan berbagai tantangan di tengah keterbatasan yang dimiliki mereka. Murid dapat membantu dan/atau menemukan solusi inovatif di era industri digital yang serba cepat."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Keterampilan Koding dan KA bertujuan untuk memampukan murid berkebutuhan khusus agar:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "Terampil berpikir komputasional secara sederhana dan bertahap untuk menemukan solusi atas permasalahan nyata secara logis, sistematis, kritis, analitis, kolaboratif, dan kreatif;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "Adaptif terhadap perubahan teknologi dan perkembangan industri digital;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "Cakap dan bijak sebagai warga masyarakat digital yang literat, produktif, beretika, aman, berbudaya, dan bertanggung jawab;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "Terampil mengelola dan memanfaatkan data secara efisien untuk pemecahan masalah kehidupan sehari-hari; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "Terampil berkarya dengan menggunakan atau mengembangkan perangkat lunak sederhana melalui proses koding dan pemanfaatan KA.",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "Mandiri dan percaya diri dalam berkreasi, memecahkan masalah serta berpartisipasi dalam kehidupan digital.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Keterampilan Koding dan KA merupakan pendalaman computer science dengan fokus pada berpikir komputasional, literasi digital, algoritma pemrograman, analisis data, dan etika KA. Mata pelajaran Keterampilan Koding dan KA pada Pendidikan Khusus memiliki karakteristik pembelajaran sebagai berikut. 1. Pembelajaran bisa dilaksanakan dengan mempertimbangkan hasil asesmen murid sesuai dengan kebutuhan, minat, bakat, dan kemampuan masing-masing sehingga dapat diterapkan sesuai fase, lintas fase, atau lintas elemen, bahkan dapat mengakomodasi kurikulum pada capaian pembelajaran pendidikan umum, perkembangan teknologi, kebutuhan Dunia Usaha dan Dunia Industri, serta kesesuaian standar kompetensi kerja. 2. Penanaman etika (keadaban) sebagai fondasi bagi penguasaan kompetensi di semua jenjang. 3. Kontekstualisasi pembelajaran sesuai dengan situasi yang dihadapi peserta didik sehari-hari dan permasalahan yang terjadi di masyarakat/lingkungan sekitar. 4. Pembelajaran dapat dilaksanakan secara fleksibel melalui metode internet-based, plugged (dengan perangkat digital), atau unplugged (tanpa perangkat digital). 5. Penggunaan pendekatan human-centered di mana manusia sebagai fokus dalam pembelajaran, pemanfaatan, dan pengembangan KA. Elemen dan deskripsi elemen mata pelajaran Keterampilan Koding dan KA adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Berpikir Komputasional",
+          "deskripsi": "Keterampilan pemecahan masalah yang berjenjang melalui pemodelan dan melalui simulasi untuk menghasilkan solusi efektif, efisien, dan optimal melalui tindakan komputasional yang dapat dijalankan oleh manusia atau mesin meliputi penalaran logis, kritis, dan kreatif berdasarkan data, baik secara mandiri maupun berkolaborasi."
+        },
+        {
+          "elemen": "Literasi Digital",
+          "deskripsi": "Kecakapan bermedia digital yang berfokus pada produksi dan diseminasi konten digital dengan memahami etika dan keamanan digital."
+        },
+        {
+          "elemen": "Algoritma Pemrograman",
+          "deskripsi": "Mengembangkan solusi dari berbagai persoalan dengan membaca bermakna dan menulis instruksi yang logis, sistematis, bertahap, konvergen, dan linier berdasarkan paradigma pemrograman yang meningkat secara berjenjang, serta dapat dikerjakan secara mandiri atau berkolaborasi dengan yang lain."
+        },
+        {
+          "elemen": "Analisis Data",
+          "deskripsi": "Kemampuan untuk menstrukturkan, menginput, memproses (antara lain menganalisis, mengambil kesimpulan, membuat keputusan, dan memprediksi), dan menyajikan data bermakna."
+        },
+        {
+          "elemen": "Literasi dan Etika Kecerdasan Artifisial",
+          "deskripsi": "Mengetahui konsep dasar KA, cara kerja KA, manfaat dan dampak KA, serta sikap kritis dan beretika dalam pemanfaatan KA."
+        },
+        {
+          "elemen": "Pemanfaatan dan Pengembangan Kecerdasan Artifisial",
+          "deskripsi": "Kemampuan memanfaatkan KA untuk penyelesaian masalah dan peningkatan efisiensi pada kehidupan nyata, serta mengembangkan teknologi KA."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase D",
+      "target_jenjang": "Umumnya untuk Usia Mental ± 9 Tahun/Kelas VII, VIII dan IX SMPLB",
+      "pengantar": "Pada akhir Fase D, murid memiliki kemampuan sebagai berikut",
+      "elemen": [
+        {
+          "kode": "1.1",
+          "elemen": "Berpikir Komputasional",
+          "halaman": [
+            1595
+          ],
+          "deskripsi_utuh": "Mengenali permasalahan dan pemecahan masalah sederhana dalam kehidupan sehari-hari secara sistematis, serta menuliskan instruksi logis dan terstruktur menggunakan sekumpulan kosakata atau simbol.",
+          "butir_kompetensi": [
+            "Mengenali permasalahan dan pemecahan masalah sederhana dalam kehidupan sehari-hari secara sistematis, serta menuliskan instruksi logis dan terstruktur menggunakan sekumpulan kosakata atau simbol."
+          ]
+        },
+        {
+          "kode": "1.2",
+          "elemen": "Literasi Digital",
+          "halaman": [
+            1595,
+            1596
+          ],
+          "deskripsi_utuh": "Mengidentifikasi dan mengoperasikan perangkat digital sederhana; memproduksi dan mendiseminasi konten digital aplikatif sederhana; serta memahami keamanan digital, konsep berbagi konten yang aman dan bertanggung jawab.",
+          "butir_kompetensi": [
+            "Mengidentifikasi dan mengoperasikan perangkat digital sederhana.",
+            "memproduksi dan mendiseminasi konten digital aplikatif sederhana.",
+            "memahami keamanan digital, konsep berbagi konten yang aman dan bertanggung jawab."
+          ]
+        },
+        {
+          "kode": "1.3",
+          "elemen": "Literasi dan Etika Kecerdasan Artifisial",
+          "halaman": [
+            1596
+          ],
+          "deskripsi_utuh": "Memahami konsep KA sederhana, manfaat dan dampak KA pada kehidupan sehari-hari; mengenali perbedaan manusia dan gawai dalam melakukan penginderaan; membedakan antara mesin cerdas dan mesin non-cerdas; membedakan cara manusia dan KA menggabungkan informasi dari beberapa perangkat penginderaan atau sensor; mengidentifikasi cara gawai memaknai informasi dari perangkat penginderaan atau sensor; serta mengenali prinsip bahwa KA dikembangkan untuk meningkatkan kesejahteraan manusia dan tidak boleh merugikan manusia.",
+          "butir_kompetensi": [
+            "Memahami konsep KA sederhana, manfaat dan dampak KA pada kehidupan sehari-hari.",
+            "mengenali perbedaan manusia dan gawai dalam melakukan penginderaan.",
+            "membedakan antara mesin cerdas dan mesin non-cerdas.",
+            "membedakan cara manusia dan KA menggabungkan informasi dari beberapa perangkat penginderaan atau sensor.",
+            "mengidentifikasi cara gawai memaknai informasi dari perangkat penginderaan atau sensor.",
+            "mengenali prinsip bahwa KA dikembangkan untuk meningkatkan kesejahteraan manusia dan tidak boleh merugikan manusia."
+          ]
+        },
+        {
+          "kode": "1.4",
+          "elemen": "Pemanfaatan dan Pengembangan Kecerdasan Artifisial",
+          "halaman": [
+            1596
+          ],
+          "deskripsi_utuh": "Mengklasifikasi benda konkret berdasarkan sifatnya; menggunakan perangkat KA sederhana; menyimulasikan secara sederhana kerja KA saat mengenali pola; dan menentukan perintah bermakna ke dalam sistem KA.",
+          "butir_kompetensi": [
+            "Mengklasifikasi benda konkret berdasarkan sifatnya.",
+            "menggunakan perangkat KA sederhana.",
+            "menyimulasikan secara sederhana kerja KA saat mengenali pola.",
+            "menentukan perintah bermakna ke dalam sistem KA."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [
+        "Dalam mewujudkan pendidikan yang bermutu untuk semua memerlukan prinsip pembelajaran mendalam yaitu berkesadaran, bermakna, dan menggembirakan dengan harapan murid dapat memahami, mengaplikasi, dan merefleksikan kompetensi serta materi yang diberikan sehingga terwujudnya 8 dimensi profil lulusan yaitu keimanan dan ketakwaan terhadap Tuhan YME, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi."
+      ],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' ditemukan pada teks mapel ini.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Dalam mewujudkan pendidikan yang bermutu untuk semua memerlukan prinsip pembelajaran mendalam yaitu berkesadaran, bermakna, dan menggembirakan dengan harapan murid dapat memahami, mengaplikasi, dan merefleksikan kompetensi serta materi yang diberikan sehingga terwujudnya 8 dimensi profil lulusan yaitu keimanan dan ketakwaan terhadap Tuhan YME, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 1,
+          "deskripsi": "Terampil berpikir komputasional secara sederhana dan bertahap untuk menemukan solusi atas permasalahan nyata secara logis, sistematis, kritis, analitis, kolaboratif, dan kreatif;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "Terampil mengelola dan memanfaatkan data secara efisien untuk pemecahan masalah kehidupan sehari-hari; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "Mandiri dan percaya diri dalam berkreasi, memecahkan masalah serta berpartisipasi dalam kehidupan digital.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": [
+            "Mandiri dan percaya diri dalam berkreasi, memecahkan masalah serta berpartisipasi dalam kehidupan digital."
+          ]
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Pendidikan Khusus Keterampilan Koding dan Kecerdasan Artifisial dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "Terampil berpikir komputasional secara sederhana dan bertahap untuk menemukan solusi atas permasalahan nyata secara logis, sistematis, kritis, analitis, kolaboratif, dan kreatif;",
+            "Terampil mengelola dan memanfaatkan data secara efisien untuk pemecahan masalah kehidupan sehari-hari; dan",
+            "Mandiri dan percaya diri dalam berkreasi, memecahkan masalah serta berpartisipasi dalam kehidupan digital."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Pendidikan Khusus Keterampilan Koding dan Kecerdasan Artifisial.",
+          "fokus_elemen": [
+            "Berpikir Komputasional",
+            "Literasi Digital",
+            "Algoritma Pemrograman",
+            "Analisis Data",
+            "Literasi dan Etika Kecerdasan Artifisial",
+            "Pemanfaatan dan Pengembangan Kecerdasan Artifisial"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1.1",
+          "elemen": "Berpikir Komputasional",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Mengenali permasalahan dan pemecahan masalah sederhana dalam kehidupan sehari-hari secara sistematis, serta menuliskan instruksi logis dan terstruktur menggunakan sekumpulan kosakata atau simbol."
+            ],
+            "mengaplikasi": [
+              "Mengenali permasalahan dan pemecahan masalah sederhana dalam kehidupan sehari-hari secara sistematis, serta menuliskan instruksi logis dan terstruktur menggunakan sekumpulan kosakata atau simbol."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "1.2",
+          "elemen": "Literasi Digital",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Mengidentifikasi dan mengoperasikan perangkat digital sederhana.",
+              "memahami keamanan digital, konsep berbagi konten yang aman dan bertanggung jawab."
+            ],
+            "mengaplikasi": [
+              "memproduksi dan mendiseminasi konten digital aplikatif sederhana."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "1.3",
+          "elemen": "Literasi dan Etika Kecerdasan Artifisial",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Memahami konsep KA sederhana, manfaat dan dampak KA pada kehidupan sehari-hari.",
+              "mengenali perbedaan manusia dan gawai dalam melakukan penginderaan.",
+              "membedakan antara mesin cerdas dan mesin non-cerdas.",
+              "membedakan cara manusia dan KA menggabungkan informasi dari beberapa perangkat penginderaan atau sensor.",
+              "mengidentifikasi cara gawai memaknai informasi dari perangkat penginderaan atau sensor.",
+              "mengenali prinsip bahwa KA dikembangkan untuk meningkatkan kesejahteraan manusia dan tidak boleh merugikan manusia."
+            ],
+            "mengaplikasi": [
+              "mengenali perbedaan manusia dan gawai dalam melakukan penginderaan."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "1.4",
+          "elemen": "Pemanfaatan dan Pengembangan Kecerdasan Artifisial",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Mengklasifikasi benda konkret berdasarkan sifatnya.",
+              "menyimulasikan secara sederhana kerja KA saat mengenali pola."
+            ],
+            "mengaplikasi": [
+              "menggunakan perangkat KA sederhana.",
+              "menentukan perintah bermakna ke dalam sistem KA."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran V memuat rujukan eksplisit tentang asesmen pada bagian ini (lihat 'sumber_eksplisit_pdf'). Indikator ketercapaian per elemen di bawah tetap dipetakan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [
+      "Dalam implementasi pembelajaran setiap materi haruslah mengacu pada hasil asesmen (kemampuan dan kebutuhan murid), dimana dapat dilakukan sesuai fase, lintas fase, lintas elemen, bahkan dapat mengakomodasi kurikulum pada capaian pembelajaran pendidikan umum, perkembangan teknologi, kebutuhan Dunia Usaha dan Dunia Industri, serta kesesuaian standar kompetensi kerja.",
+      "Pembelajaran bisa dilaksanakan dengan mempertimbangkan hasil asesmen murid sesuai dengan kebutuhan, minat, bakat, dan kemampuan masing-masing sehingga dapat diterapkan sesuai fase, lintas fase, atau lintas elemen, bahkan dapat mengakomodasi kurikulum pada capaian pembelajaran pendidikan umum, perkembangan teknologi, kebutuhan Dunia Usaha dan Dunia Industri, serta kesesuaian standar kompetensi kerja."
+    ],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1.1",
+          "elemen": "Berpikir Komputasional",
+          "kata_kerja_operasional": [
+            "mengenali",
+            "menggunakan"
+          ],
+          "indikator_ketercapaian": [
+            "Mengenali permasalahan dan pemecahan masalah sederhana dalam kehidupan sehari-hari secara sistematis, serta menuliskan instruksi logis dan terstruktur menggunakan sekumpulan kosakata atau simbol."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "1.2",
+          "elemen": "Literasi Digital",
+          "kata_kerja_operasional": [
+            "mengidentifikasi",
+            "memproduksi",
+            "mendiseminasi",
+            "memahami"
+          ],
+          "indikator_ketercapaian": [
+            "Mengidentifikasi dan mengoperasikan perangkat digital sederhana.",
+            "memproduksi dan mendiseminasi konten digital aplikatif sederhana.",
+            "memahami keamanan digital, konsep berbagi konten yang aman dan bertanggung jawab."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Unjuk Kerja / Proyek (pembuatan representasi, diagram, produk, atau praktik)",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "1.3",
+          "elemen": "Literasi dan Etika Kecerdasan Artifisial",
+          "kata_kerja_operasional": [
+            "memahami",
+            "mengenali",
+            "melakukan",
+            "membedakan",
+            "mengidentifikasi"
+          ],
+          "indikator_ketercapaian": [
+            "Memahami konsep KA sederhana, manfaat dan dampak KA pada kehidupan sehari-hari.",
+            "mengenali perbedaan manusia dan gawai dalam melakukan penginderaan.",
+            "membedakan antara mesin cerdas dan mesin non-cerdas.",
+            "membedakan cara manusia dan KA menggabungkan informasi dari beberapa perangkat penginderaan atau sensor.",
+            "mengidentifikasi cara gawai memaknai informasi dari perangkat penginderaan atau sensor.",
+            "mengenali prinsip bahwa KA dikembangkan untuk meningkatkan kesejahteraan manusia dan tidak boleh merugikan manusia."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "1.4",
+          "elemen": "Pemanfaatan dan Pengembangan Kecerdasan Artifisial",
+          "kata_kerja_operasional": [
+            "menggunakan",
+            "mengenali",
+            "menentukan"
+          ],
+          "indikator_ketercapaian": [
+            "Mengklasifikasi benda konkret berdasarkan sifatnya.",
+            "menggunakan perangkat KA sederhana.",
+            "menyimulasikan secara sederhana kerja KA saat mengenali pola.",
+            "menentukan perintah bermakna ke dalam sistem KA."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Unjuk Kerja / Proyek (pembuatan representasi, diagram, produk, atau praktik)",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

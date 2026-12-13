@@ -1,0 +1,428 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.60",
+    "mata_pelajaran": "Teknik Produksi Minyak dan Gas",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      842,
+      846
+    ],
+    "halaman_fase": [
+      845,
+      846
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.720082+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Mata pelajaran Teknik Produksi Minyak dan Gas mencakup kompetensi dalam kegiatan produksi minyak dan gas. Penyusunan mata pelajaran ini mengacu pada SKKNI Kepmenakertrans No. 129 Tahun 2015 tentang Standar Kompetensi Kerja Nasional Indonesia untuk bidang Pertambangan dan Penggalian, khususnya pada produksi minyak bumi, gas alam, dan panas bumi, dengan memperhatikan deskriptor jenjang kualifikasi 2 pada KKNI. Murid diharapkan mampu: (1) melaksanakan tugas spesifik menggunakan alat, informasi, dan prosedur kerja yang lazim serta menunjukkan kinerja terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan faktual bidang kerja spesifik untuk memilih penyelesaian dari masalah umum; dan (3) bertanggung jawab atas pekerjaan sendiri serta dapat membimbing orang lain.\n\nMata pelajaran ini membekali murid dengan pengetahuan, keterampilan, dan sikap untuk bekerja, melanjutkan studi, atau berwirausaha.\n\nMateri pelajaran ini merupakan kelanjutan dari mata pelajaran Dasar-dasar Teknik Perminyakan dan didukung oleh mata pelajaran umum serta kejuruan lainnya.\n\nPembelajaran dilaksanakan secara berpusat pada murid (student-centered learning), menggunakan berbagai model seperti project-based learning, teaching factory, discovery learning, problem-based learning, inquiry-based learning, atau model lainnya dan metode relevan lainnya.\n\nKegiatan pembelajaran dapat berupa teori dan praktik di satuan pendidikan, serta melalui Praktik Kerja Lapangan (PKL). Jika satuan pendidikan telah memiliki kerja sama intensif dengan dunia industri, pembelajaran dapat dilakukan melalui proyek kolaboratif atau teaching factory.\n\nNilai Ketuhanan Yang Maha Esa menjadi dasar dalam pembelajaran Teknik Produksi Minyak dan Gas, dengan tujuan membentuk murid yang selalu mengingat Tuhan dalam setiap aktivitas, serta memiliki logika, berpikir kritis, mandiri, gotong royong, dan kreatif dalam menghadapi tantangan.",
+      "paragraf": [
+        "Mata pelajaran Teknik Produksi Minyak dan Gas mencakup kompetensi dalam kegiatan produksi minyak dan gas. Penyusunan mata pelajaran ini mengacu pada SKKNI Kepmenakertrans No. 129 Tahun 2015 tentang Standar Kompetensi Kerja Nasional Indonesia untuk bidang Pertambangan dan Penggalian, khususnya pada produksi minyak bumi, gas alam, dan panas bumi, dengan memperhatikan deskriptor jenjang kualifikasi 2 pada KKNI. Murid diharapkan mampu: (1) melaksanakan tugas spesifik menggunakan alat, informasi, dan prosedur kerja yang lazim serta menunjukkan kinerja terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan faktual bidang kerja spesifik untuk memilih penyelesaian dari masalah umum; dan (3) bertanggung jawab atas pekerjaan sendiri serta dapat membimbing orang lain.",
+        "Mata pelajaran ini membekali murid dengan pengetahuan, keterampilan, dan sikap untuk bekerja, melanjutkan studi, atau berwirausaha.",
+        "Materi pelajaran ini merupakan kelanjutan dari mata pelajaran Dasar-dasar Teknik Perminyakan dan didukung oleh mata pelajaran umum serta kejuruan lainnya.",
+        "Pembelajaran dilaksanakan secara berpusat pada murid (student-centered learning), menggunakan berbagai model seperti project-based learning, teaching factory, discovery learning, problem-based learning, inquiry-based learning, atau model lainnya dan metode relevan lainnya.",
+        "Kegiatan pembelajaran dapat berupa teori dan praktik di satuan pendidikan, serta melalui Praktik Kerja Lapangan (PKL). Jika satuan pendidikan telah memiliki kerja sama intensif dengan dunia industri, pembelajaran dapat dilakukan melalui proyek kolaboratif atau teaching factory.",
+        "Nilai Ketuhanan Yang Maha Esa menjadi dasar dalam pembelajaran Teknik Produksi Minyak dan Gas, dengan tujuan membentuk murid yang selalu mengingat Tuhan dalam setiap aktivitas, serta memiliki logika, berpikir kritis, mandiri, gotong royong, dan kreatif dalam menghadapi tantangan."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Teknik Produksi Minyak dan Gas bertujuan membekali murid dengan keterampilan teknis (hard skills) dan non teknis (soft skills) untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menerapkan operasi sumur produksi minyak dan gas bumi, baik secara alami (natural flow) maupun buatan (artificial lift);",
+          "fokus_kecakapan": "artificial lift"
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan operasi peralatan pemisah fluida dari reservoir;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan operasi peralatan pengolahan gas, minyak mentah (crude oil), dan air;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan proses penampungan hasil produksi migas;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan teknik pengukuran laju alir (flow metering) minyak dan gas bumi;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Teknik Produksi Minyak dan Gas menjadi dasar penguasaan pengetahuan, keterampilan, dan sikap dalam bidang produksi minyak dan gas bumi. Karakteristik penting dalam pembelajaran ini mencakup penggunaan teknologi, penguasaan Prosedur Operasi Standar (POS) pada setiap pekerjaan, serta kerja sama dengan dunia kerja dan industri untuk memperbanyak praktik lapangan. Untuk membentuk keterampilan teknis (hard skills) dan non teknis (soft skills), murid diperkenalkan pada kompetensi produksi minyak dan gas bumi melalui pembelajaran di kelas, kegiatan di laboratorium lapangan migas, interaksi dengan alumni dan praktisi industri, praktik kerja lapangan, kunjungan ke industri terkait, serta pencarian informasi melalui media digital. Elemen dan deskripsi elemen mata pelajaran Teknik Produksi Minyak dan Gas adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Operasi sumur minyak dan gas bumi",
+          "deskripsi": "Meliputi kegiatan persiapan, penyusunan program operasi, penyesuaian kondisi dan lokasi, serta pengoperasian sumur produksi minyak dan gas bumi dengan metode sembur alam (natural flow) dan pengangkatan buatan (artificial lift)."
+        },
+        {
+          "elemen": "Pemisahan fluida dari reservoir",
+          "deskripsi": "Meliputi pemeriksaan kondisi peralatan, identifikasi lokasi unit pemisahan, pelaksanaan uji produksi, serta pemantauan parameter pada unit pemisahan fluida dari reservoir."
+        },
+        {
+          "elemen": "Operasi pengolahan minyak mentah (crude oil treatment)",
+          "deskripsi": "Meliputi pemeriksaan program kerja, evaluasi kondisi peralatan, serta pengamatan parameter dalam proses pengolahan minyak mentah (crude oil treatment)."
+        },
+        {
+          "elemen": "Operasi pengolahan gas (gas treatment)",
+          "deskripsi": "Meliputi pemeriksaan program kerja, evaluasi kondisi peralatan, identifikasi lokasi unit, pelaksanaan operasi start-up dan shut-down, serta pengamatan parameter proses pengolahan gas."
+        },
+        {
+          "elemen": "Operasi pengolahan air terproduksi (produced water",
+          "deskripsi": "treatment) Meliputi pemeriksaan program kerja, evaluasi kondisi peralatan, identifikasi lokasi unit, pelaksanaan operasi start-up dan shut-down, serta pengamatan parameter pada proses pengolahan air terproduksi (produced water treatment)."
+        },
+        {
+          "elemen": "Operasi penampungan hasil produksi minyak dan gas bumi",
+          "deskripsi": "Meliputi pengukuran tangki yang meliputi tinggi permukaan (level), suhu (temperatur), dan pengambilan sampel (sampling); pengujian kualitas dan kuantitas, serta pengiriman minyak dan gas bumi."
+        },
+        {
+          "elemen": "Operasi pengukuran laju alir (flow metering) minyak dan gas bumi",
+          "deskripsi": "Meliputi pemeriksaan program kerja, evaluasi kondisi peralatan, identifikasi lokasi unit, serta pelaksanaan operasi pengukuran laju alir (flow metering) minyak dan gas bumi."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Operasi sumur minyak dan gas bumi",
+          "halaman": [
+            845,
+            846
+          ],
+          "deskripsi_utuh": "Menerapkan operasi sumur produksi minyak dan gas bumi dengan metode sembur alam (natural flow) dan pengangkatan buatan (artificial lift).",
+          "butir_kompetensi": [
+            "Menerapkan operasi sumur produksi minyak dan gas bumi dengan metode sembur alam (natural flow) dan pengangkatan buatan (artificial lift)."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Pemisahan fluida dari reservoir",
+          "halaman": [
+            846
+          ],
+          "deskripsi_utuh": "Menerapkan proses pemisahan fluida reservoir, termasuk menjalankan operasi start-up dan shut-down, serta pengamatan terhadap parameter operasi pada unit pemisahan fluida reservoir.",
+          "butir_kompetensi": [
+            "Menerapkan proses pemisahan fluida reservoir, termasuk menjalankan operasi start-up dan shut-down, serta pengamatan terhadap parameter operasi pada unit pemisahan fluida reservoir."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Operasi pengolahan minyak mentah (crude oil treatment)",
+          "halaman": [
+            846
+          ],
+          "deskripsi_utuh": "Menerapkan operasi pengolahan minyak mentah (crude oil treatment) serta pengamatan terhadap parameter operasi pada unit pengolahan tersebut.",
+          "butir_kompetensi": [
+            "Menerapkan operasi pengolahan minyak mentah (crude oil treatment) serta pengamatan terhadap parameter operasi pada unit pengolahan tersebut."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Operasi pengolahan gas (gas treatment)",
+          "halaman": [
+            846
+          ],
+          "deskripsi_utuh": "Menerapkan operasi pengolahan gas (gas treatment) serta pengamatan terhadap parameter operasi pada unit pengolahan gas.",
+          "butir_kompetensi": [
+            "Menerapkan operasi pengolahan gas (gas treatment) serta pengamatan terhadap parameter operasi pada unit pengolahan gas."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Operasi pengolahan air terproduksi (produced water",
+          "halaman": [
+            846
+          ],
+          "deskripsi_utuh": "treatment) Menerapkan operasi pengolahan air terproduksi (produced water treatment) serta pengamatan terhadap parameter operasi pada unit pengolahan tersebut.",
+          "butir_kompetensi": [
+            "treatment) Menerapkan operasi pengolahan air terproduksi (produced water treatment) serta pengamatan terhadap parameter operasi pada unit pengolahan tersebut."
+          ]
+        },
+        {
+          "kode": "6",
+          "elemen": "Operasi penampungan hasil produksi minyak dan gas bumi",
+          "halaman": [
+            846
+          ],
+          "deskripsi_utuh": "Menerapkan operasi penampungan hasil produksi, pengukuran pada tangki (tinggi permukaan, suhu, dan pengambilan sampel), menguji kualitas fluida, serta mengelola pengiriman minyak dan gas bumi.",
+          "butir_kompetensi": [
+            "Menerapkan operasi penampungan hasil produksi, pengukuran pada tangki (tinggi permukaan, suhu, dan pengambilan sampel), menguji kualitas fluida, serta mengelola pengiriman minyak dan gas bumi."
+          ]
+        },
+        {
+          "kode": "7",
+          "elemen": "Operasi pengukuran laju alir (flow metering) minyak dan gas bumi",
+          "halaman": [
+            846
+          ],
+          "deskripsi_utuh": "Menerapkan operasi pengukuran laju alir (flow metering) minyak dan gas bumi sesuai dengan prosedur kerja dan parameter yang ditetapkan.",
+          "butir_kompetensi": [
+            "Menerapkan operasi pengukuran laju alir (flow metering) minyak dan gas bumi sesuai dengan prosedur kerja dan parameter yang ditetapkan."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [],
+        "kutipan_sumber": []
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 7,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Teknik Produksi Minyak dan Gas dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Teknik Produksi Minyak dan Gas.",
+          "fokus_elemen": [
+            "Operasi sumur minyak dan gas bumi",
+            "Pemisahan fluida dari reservoir",
+            "Operasi pengolahan minyak mentah (crude oil treatment)",
+            "Operasi pengolahan gas (gas treatment)",
+            "Operasi pengolahan air terproduksi (produced water",
+            "Operasi penampungan hasil produksi minyak dan gas bumi",
+            "Operasi pengukuran laju alir (flow metering) minyak dan gas bumi"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Operasi sumur minyak dan gas bumi",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan operasi sumur produksi minyak dan gas bumi dengan metode sembur alam (natural flow) dan pengangkatan buatan (artificial lift)."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Pemisahan fluida dari reservoir",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan proses pemisahan fluida reservoir, termasuk menjalankan operasi start-up dan shut-down, serta pengamatan terhadap parameter operasi pada unit pemisahan fluida reservoir."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Operasi pengolahan minyak mentah (crude oil treatment)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan operasi pengolahan minyak mentah (crude oil treatment) serta pengamatan terhadap parameter operasi pada unit pengolahan tersebut."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Operasi pengolahan gas (gas treatment)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan operasi pengolahan gas (gas treatment) serta pengamatan terhadap parameter operasi pada unit pengolahan gas."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Operasi pengolahan air terproduksi (produced water",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "treatment) Menerapkan operasi pengolahan air terproduksi (produced water treatment) serta pengamatan terhadap parameter operasi pada unit pengolahan tersebut."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Operasi penampungan hasil produksi minyak dan gas bumi",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan operasi penampungan hasil produksi, pengukuran pada tangki (tinggi permukaan, suhu, dan pengambilan sampel), menguji kualitas fluida, serta mengelola pengiriman minyak dan gas bumi."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "7",
+          "elemen": "Operasi pengukuran laju alir (flow metering) minyak dan gas bumi",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan operasi pengukuran laju alir (flow metering) minyak dan gas bumi sesuai dengan prosedur kerja dan parameter yang ditetapkan."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Operasi sumur minyak dan gas bumi",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan operasi sumur produksi minyak dan gas bumi dengan metode sembur alam (natural flow) dan pengangkatan buatan (artificial lift)."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Pemisahan fluida dari reservoir",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan proses pemisahan fluida reservoir, termasuk menjalankan operasi start-up dan shut-down, serta pengamatan terhadap parameter operasi pada unit pemisahan fluida reservoir."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Operasi pengolahan minyak mentah (crude oil treatment)",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan operasi pengolahan minyak mentah (crude oil treatment) serta pengamatan terhadap parameter operasi pada unit pengolahan tersebut."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Operasi pengolahan gas (gas treatment)",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan operasi pengolahan gas (gas treatment) serta pengamatan terhadap parameter operasi pada unit pengolahan gas."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Operasi pengolahan air terproduksi (produced water",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "treatment) Menerapkan operasi pengolahan air terproduksi (produced water treatment) serta pengamatan terhadap parameter operasi pada unit pengolahan tersebut."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Operasi penampungan hasil produksi minyak dan gas bumi",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "mengelola"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan operasi penampungan hasil produksi, pengukuran pada tangki (tinggi permukaan, suhu, dan pengambilan sampel), menguji kualitas fluida, serta mengelola pengiriman minyak dan gas bumi."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "7",
+          "elemen": "Operasi pengukuran laju alir (flow metering) minyak dan gas bumi",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan operasi pengukuran laju alir (flow metering) minyak dan gas bumi sesuai dengan prosedur kerja dan parameter yang ditetapkan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.49",
+    "mata_pelajaran": "Teknik Instalasi Tenaga Listrik",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      795,
+      799
+    ],
+    "halaman_fase": [
+      798,
+      799
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.674935+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Mata pelajaran Teknik Instalasi Tenaga Listrik berisi kompetensi yang berhubungan dengan pekerjaan bidang instalasi tenaga listrik. Dengan mengikuti mata pelajaran ini, murid diharapkan mampu untuk: (1) melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik, sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan (3) bertanggung jawab pada pekerjaan sendiri dan mampu membimbing orang lain. Materi dan capaian kompetensi pada mata pelajaran ini merujuk pada Kepmenaker RI Nomor 304 Tahun 2019 tentang Penetapan SKKNI Kategori Pengadaan Listrik, Gas, Uap/Air Panas dan Udara Dingin Golongan Pokok Pengadaan Listrik, Gas, Uap/Air Panas dan Udara Dingin Bidang Instalasi pemanfaatan Tenaga Listrik dengan mempertimbangkan deskriptor jenjang kualifikasi 2 pada KKNI.\n\nPelaksanaan pembelajaran Teknik Instalasi Tenaga Listrik berpusat pada murid (student-centered learning) dengan dapat menerapkan pembelajaran berbasis penyelidikan (inquiry-based learning), pembelajaran berbasis masalah (problem-based learning), pembelajaran berbasis projek (project-based learning), pembelajaran berbasis industri (teaching factory), pelaksanaan kunjungan Industri serta praktik langsung di dunia kerja (Praktik Kerja Lapangan), atau pembelajaran lainnya yang relevan. Selain itu, pembelajaran ini juga diharapkan mampu mewujudkan delapan dimensi profil lulusan yaitu keimanan dan ketakwaan terhadap Tuhan Yang Maha Esa, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi.",
+      "paragraf": [
+        "Mata pelajaran Teknik Instalasi Tenaga Listrik berisi kompetensi yang berhubungan dengan pekerjaan bidang instalasi tenaga listrik. Dengan mengikuti mata pelajaran ini, murid diharapkan mampu untuk: (1) melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik, sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan (3) bertanggung jawab pada pekerjaan sendiri dan mampu membimbing orang lain. Materi dan capaian kompetensi pada mata pelajaran ini merujuk pada Kepmenaker RI Nomor 304 Tahun 2019 tentang Penetapan SKKNI Kategori Pengadaan Listrik, Gas, Uap/Air Panas dan Udara Dingin Golongan Pokok Pengadaan Listrik, Gas, Uap/Air Panas dan Udara Dingin Bidang Instalasi pemanfaatan Tenaga Listrik dengan mempertimbangkan deskriptor jenjang kualifikasi 2 pada KKNI.",
+        "Pelaksanaan pembelajaran Teknik Instalasi Tenaga Listrik berpusat pada murid (student-centered learning) dengan dapat menerapkan pembelajaran berbasis penyelidikan (inquiry-based learning), pembelajaran berbasis masalah (problem-based learning), pembelajaran berbasis projek (project-based learning), pembelajaran berbasis industri (teaching factory), pelaksanaan kunjungan Industri serta praktik langsung di dunia kerja (Praktik Kerja Lapangan), atau pembelajaran lainnya yang relevan. Selain itu, pembelajaran ini juga diharapkan mampu mewujudkan delapan dimensi profil lulusan yaitu keimanan dan ketakwaan terhadap Tuhan Yang Maha Esa, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Teknik Instalasi Tenaga Listrik bertujuan membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menerapkan standar dan peraturan dalam instalasi tenaga listrik;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan sistem kendali;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan instalasi penerangan listrik;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan instalasi tenaga listrik;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan instalasi motor listrik;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menerapkan perbaikan peralatan listrik;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "menerapkan perawatan sistem kelistrikan sesuai kebutuhan industri;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 8,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 9,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Teknik Instalasi Tenaga Listrik membangun soft skills dan hard skills pada konsentrasi keahlian Teknik Instalasi Tenaga Listrik. Mata pelajaran ini memiliki berbagai karakteristik yang harus diperhatikan dalam pengorganisasian pembelajaran, yaitu memiliki keterkaitan dengan perkembangan teknologi; menuntut kemahiran dalam menggunakan berbagai peralatan khusus; menuntut ketelitian dalam pengukuran dan kemampuan matematis serta kompetensi pengorganisasian pada setiap langkah persiapan, pelaksanaan dan pengujian; memiliki kepatuhan tinggi terhadap standar berlaku; memerlukan kemampuan menganalisis kegagalan kerja suatu sistem dan memberikan solusi; memerlukan kemampuan interpretasi terhadap gambar kerja yang harus dilaksanakan dalam pekerjaan, dan memiliki tingkat bahaya yang tinggi sehingga diperlukan kepatuhan terhadap K3LH, Keselamatan Ketenagalistrikan (K2) dan peraturan yang berlaku. Mata pelajaran ini membekali murid untuk bekerja, berwirausaha, dan berencana melanjutkan studi. Struktur elemen pembangun CP digambarkan sebagai berikut. Elemen dan deskripsi elemen mata pelajaran Teknik Pembuatan Kain adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Standar dan peraturan",
+          "deskripsi": "Meliputi standar dan peraturan dalam pekerjaan kelistrikan mencakup teknis dan prosedur kerja sesuai peraturan K2 dan K3LH."
+        },
+        {
+          "elemen": "Sistem kendali",
+          "deskripsi": "Meliputi pemasangan sistem kendali berbasis mekanis, elektro mekanis, Inverter, PLC, Smart Building, dan IoT sesuai perkembangan teknologi."
+        },
+        {
+          "elemen": "Instalasi penerangan listrik",
+          "deskripsi": "Meliputi perencanaan (berupa gambar kerja, iluminasi, kebutuhan alat, bahan, dan biaya), pemasangan dengan berbagai instrumentasi dan kendali sesuai SOP, serta komisioning/pengujian dan pelaporan."
+        },
+        {
+          "elemen": "Instalasi tenaga listrik",
+          "deskripsi": "Meliputi perencanaan (berupa gambar kerja, pemilihan proteksi, pembagian beban, kebutuhan alat, bahan, dan biaya), pada pemasangan instalasi tenaga dengan berbagai instrumentasi dan kendali, instalasi penyalur petir, instalasi pembumian (grounding), instalasi genset, dan instalasi tenaga surya serta proteksinya sesuai standar teknis dan proses, komisioning/pengujian, dan pelaporan."
+        },
+        {
+          "elemen": "Instalasi motor listrik",
+          "deskripsi": "Meliputi perencanaan (berupa gambar kerja, kebutuhan alat, bahan serta biaya), pemasangan instalasi motor listrik dengan berbagai kendali dan proteksi sesuai standar teknis pekerjaan, serta dilakukan komisioning/pengujian dan pelaporan."
+        },
+        {
+          "elemen": "Perbaikan peralatan listrik",
+          "deskripsi": "Meliputi pemeliharaan, pengecekan fungsi dan penggantian komponen pada peralatan listrik di rumah tangga maupun industri sesuai standar teknis dan proses kerja."
+        },
+        {
+          "elemen": "Perawatan sistem kelistrikan",
+          "deskripsi": "Meliputi perencanaan dan pelaksanaan pekerjaan perawatan preventif dan korektif pada sistem kelistrikan pada industri."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Standar dan peraturan",
+          "halaman": [
+            798,
+            799
+          ],
+          "deskripsi_utuh": "Menerapkan standar dan peraturan dalam pekerjaan teknik instalasi tenaga listrik yang meliputi teknis dan prosedur kerja dengan tetap patuh pada peraturan K2 dan K3LH.",
+          "butir_kompetensi": [
+            "Menerapkan standar dan peraturan dalam pekerjaan teknik instalasi tenaga listrik yang meliputi teknis dan prosedur kerja dengan tetap patuh pada peraturan K2 dan K3LH."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Sistem kendali",
+          "halaman": [
+            799
+          ],
+          "deskripsi_utuh": "Menerapkan pemasangan sistem kendali berbasis mekanis, elektro mekanis, Inverter, PLC, Smart Building, dan IoT sesuai perkembangan teknologi.",
+          "butir_kompetensi": [
+            "Menerapkan pemasangan sistem kendali berbasis mekanis, elektro mekanis, Inverter, PLC, Smart Building, dan IoT sesuai perkembangan teknologi."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Instalasi penerangan listrik",
+          "halaman": [
+            799
+          ],
+          "deskripsi_utuh": "Menerapkan perencanaan (berupa gambar kerja, iluminasi, kebutuhan alat, bahan, dan biaya), pemasangan dengan berbagai instrumentasi dan kendali sesuai SOP, serta komisioning/pengujian dan pelaporan.",
+          "butir_kompetensi": [
+            "Menerapkan perencanaan (berupa gambar kerja, iluminasi, kebutuhan alat, bahan, dan biaya), pemasangan dengan berbagai instrumentasi dan kendali sesuai SOP, serta komisioning/pengujian dan pelaporan."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Instalasi tenaga listrik",
+          "halaman": [
+            799
+          ],
+          "deskripsi_utuh": "Menerapkan pemasangan instalasi tenaga listrik dengan perangkat dari menghitung kebutuhan pemasangan instalasi tenaga listrik dengan berbagai instrumentasi dan kontrol, instalasi penyalur petir, instalasi pembumian (grounding), instalasi genset, dan instalasi tenaga surya, serta proteksinya sesuai standar.",
+          "butir_kompetensi": [
+            "Menerapkan pemasangan instalasi tenaga listrik dengan perangkat dari menghitung kebutuhan pemasangan instalasi tenaga listrik dengan berbagai instrumentasi dan kontrol, instalasi penyalur petir, instalasi pembumian (grounding), instalasi genset, dan instalasi tenaga surya, serta proteksinya sesuai standar."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Instalasi motor listrik",
+          "halaman": [
+            799
+          ],
+          "deskripsi_utuh": "Menerapkan perencanaan (berupa gambar kerja, kebutuhan alat, bahan serta biaya), pemasangan instalasi motor listrik dengan berbagai kendali dan proteksi sesuai standar teknis pekerjaan, serta dilakukan komisioning/pengujian dan pelaporan.",
+          "butir_kompetensi": [
+            "Menerapkan perencanaan (berupa gambar kerja, kebutuhan alat, bahan serta biaya), pemasangan instalasi motor listrik dengan berbagai kendali dan proteksi sesuai standar teknis pekerjaan, serta dilakukan komisioning/pengujian dan pelaporan."
+          ]
+        },
+        {
+          "kode": "6",
+          "elemen": "Perbaikan peralatan listrik",
+          "halaman": [
+            799
+          ],
+          "deskripsi_utuh": "Menerapkan pemeliharaan, pengecekan fungsi dan penggantian komponen pada peralatan listrik di rumah tangga maupun industri sesuai standar teknis dan proses kerja.",
+          "butir_kompetensi": [
+            "Menerapkan pemeliharaan, pengecekan fungsi dan penggantian komponen pada peralatan listrik di rumah tangga maupun industri sesuai standar teknis dan proses kerja."
+          ]
+        },
+        {
+          "kode": "7",
+          "elemen": "Perawatan sistem kelistrikan",
+          "halaman": [
+            799
+          ],
+          "deskripsi_utuh": "Menerapkan perencanaan dan pelaksanaan pekerjaan perawatan preventif dan korektif pada sistem kelistrikan sesuai kebutuhan industri.",
+          "butir_kompetensi": [
+            "Menerapkan perencanaan dan pelaksanaan pekerjaan perawatan preventif dan korektif pada sistem kelistrikan sesuai kebutuhan industri."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Selain itu, pembelajaran ini juga diharapkan mampu mewujudkan delapan dimensi profil lulusan yaitu keimanan dan ketakwaan terhadap Tuhan Yang Maha Esa, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 9,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Teknik Instalasi Tenaga Listrik dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda"
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Teknik Instalasi Tenaga Listrik.",
+          "fokus_elemen": [
+            "Standar dan peraturan",
+            "Sistem kendali",
+            "Instalasi penerangan listrik",
+            "Instalasi tenaga listrik",
+            "Instalasi motor listrik",
+            "Perbaikan peralatan listrik",
+            "Perawatan sistem kelistrikan"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Standar dan peraturan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan standar dan peraturan dalam pekerjaan teknik instalasi tenaga listrik yang meliputi teknis dan prosedur kerja dengan tetap patuh pada peraturan K2 dan K3LH."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Sistem kendali",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pemasangan sistem kendali berbasis mekanis, elektro mekanis, Inverter, PLC, Smart Building, dan IoT sesuai perkembangan teknologi."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Instalasi penerangan listrik",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perencanaan (berupa gambar kerja, iluminasi, kebutuhan alat, bahan, dan biaya), pemasangan dengan berbagai instrumentasi dan kendali sesuai SOP, serta komisioning/pengujian dan pelaporan."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Instalasi tenaga listrik",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pemasangan instalasi tenaga listrik dengan perangkat dari menghitung kebutuhan pemasangan instalasi tenaga listrik dengan berbagai instrumentasi dan kontrol, instalasi penyalur petir, instalasi pembumian (grounding), instalasi genset, dan instalasi tenaga surya, serta proteksinya sesuai standar."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Instalasi motor listrik",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perencanaan (berupa gambar kerja, kebutuhan alat, bahan serta biaya), pemasangan instalasi motor listrik dengan berbagai kendali dan proteksi sesuai standar teknis pekerjaan, serta dilakukan komisioning/pengujian dan pelaporan."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Perbaikan peralatan listrik",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pemeliharaan, pengecekan fungsi dan penggantian komponen pada peralatan listrik di rumah tangga maupun industri sesuai standar teknis dan proses kerja."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "7",
+          "elemen": "Perawatan sistem kelistrikan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perencanaan dan pelaksanaan pekerjaan perawatan preventif dan korektif pada sistem kelistrikan sesuai kebutuhan industri."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Standar dan peraturan",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan standar dan peraturan dalam pekerjaan teknik instalasi tenaga listrik yang meliputi teknis dan prosedur kerja dengan tetap patuh pada peraturan K2 dan K3LH."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Sistem kendali",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pemasangan sistem kendali berbasis mekanis, elektro mekanis, Inverter, PLC, Smart Building, dan IoT sesuai perkembangan teknologi."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Instalasi penerangan listrik",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perencanaan (berupa gambar kerja, iluminasi, kebutuhan alat, bahan, dan biaya), pemasangan dengan berbagai instrumentasi dan kendali sesuai SOP, serta komisioning/pengujian dan pelaporan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Instalasi tenaga listrik",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menghitung"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pemasangan instalasi tenaga listrik dengan perangkat dari menghitung kebutuhan pemasangan instalasi tenaga listrik dengan berbagai instrumentasi dan kontrol, instalasi penyalur petir, instalasi pembumian (grounding), instalasi genset, dan instalasi tenaga surya, serta proteksinya sesuai standar."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Instalasi motor listrik",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perencanaan (berupa gambar kerja, kebutuhan alat, bahan serta biaya), pemasangan instalasi motor listrik dengan berbagai kendali dan proteksi sesuai standar teknis pekerjaan, serta dilakukan komisioning/pengujian dan pelaporan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Perbaikan peralatan listrik",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pemeliharaan, pengecekan fungsi dan penggantian komponen pada peralatan listrik di rumah tangga maupun industri sesuai standar teknis dan proses kerja."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "7",
+          "elemen": "Perawatan sistem kelistrikan",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perencanaan dan pelaksanaan pekerjaan perawatan preventif dan korektif pada sistem kelistrikan sesuai kebutuhan industri."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

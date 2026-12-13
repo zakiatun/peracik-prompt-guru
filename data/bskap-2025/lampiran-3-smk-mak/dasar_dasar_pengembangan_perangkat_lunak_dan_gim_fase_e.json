@@ -1,0 +1,356 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "V.21",
+    "mata_pelajaran": "Dasar-dasar Pengembangan Perangkat Lunak dan Gim",
+    "fase": "Fase E",
+    "target_jenjang": "Umumnya untuk Kelas X SMK/MAK/Program Paket C",
+    "halaman_mapel": [
+      453,
+      458
+    ],
+    "halaman_fase": [
+      457,
+      458
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase E"
+    ],
+    "generated_at": "2026-12-13T01:31:38.307130+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Materi dan capaian kompetensi pada Mata pelajaran Dasar-dasar Pengembangan Perangkat Lunak dan Gim merujuk pada Keputusan Menteri Ketenagakerjaan RI Nomor 282 Tahun 2016 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Aktivitas Pemrograman, Konsultasi Komputer dan Kegiatan Yang Berhubungan Dengan Itu (YBDI) Bidang Software Development Sub Bidang Pemrograman; Keputusan Menteri Ketenagakerjaan RI Nomor 321 Tahun 2016 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi Bidang Jaringan Komputer; dan Keputusan Menteri Ketenagakerjaan RI Nomor 172 Tahun 2024 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Aktivitas Pemrograman, Konsultasi Komputer, dan Kegiatan YBDI Bidang Keahlian Pengembangan Video Game dengan mempertimbangkan deskriptor jenjang kualifikasi 2 pada KKNI.\n\nMata pelajaran Dasar-dasar Pengembangan Perangkat Lunak dan Gim berfungsi membekali murid dengan seperangkat pengetahuan, keterampilan, dan sikap agar memiliki dasar yang kuat dalam mempelajari mata pelajaran pada Fase F. Lingkup materi mata pelajaran ini meliputi wawasan di bidang pengembangan perangkat lunak, jaringan komputer dan gim. Pembelajaran dapat dilakukan menggunakan berbagai pendekatan, strategi, metode serta model yang sesuai dengan karakteristik kompetensi yang harus dipelajari, sehingga dapat menciptakan pembelajaran yang interaktif, inspiratif, menyenangkan, menantang, dan memotivasi murid untuk berpartisipasi aktif, serta memberikan ruang yang cukup bagi prakarsa, kreativitas, kemandirian sesuai dengan bakat, minat, renjana, dan perkembangan fisik serta psikologis murid. murid diarahkan untuk menemukan sendiri berbagai fakta, membangun konsep dan nilai-nilai baru secara mandiri serta memahami dan menerapkan aspek digital consumer behaviour. Mata Pelajaran ini bersifat holistik dimana pembelajaran tidak semata-mata terkait dengan kompetensi teknis saja. Akan tetapi murid akan mengembangkan dirinya sebagai pelajar yang beriman dan bertakwa kepada Tuhan Yang, bernalar kritis, peduli, kreatif, kolaboratif, komunikatif, mandiri dan sehat. Model-model pembelajaran yang dapat digunakan antara lain project-based learning, teaching factory, discovery-based learning, problem-based learning, inquiry-based learning, atau model lainnya serta metode yang relevan.\n\nMata pelajaran ini berkontribusi dalam membentuk murid memiliki keahlian pada bidang pengembangan perangkat lunak dan gim, jaringan komputer, meningkatkan lebih lanjut kemampuan logika dan teknologi digital (computational thinking), yaitu suatu cara berpikir yang memungkinkan untuk menguraikan suatu masalah menjadi beberapa bagian yang lebih kecil dan sederhana, menemukan pola masalah, serta menyusun langkah-langkah solusi mengatasi masalah sebagai implementasi customer oriented. Penguasaan kemampuan dasar-dasar pengembangan perangkat lunak dan gim akan membiasakan murid bernalar kritis dalam menghadapi permasalahan, bekerja mandiri, serta kreatif dalam mengembangkan produk-produk yang memegang prinsip kebhinekaan global dan menemukan solusi permasalahan kehidupan.",
+      "paragraf": [
+        "Materi dan capaian kompetensi pada Mata pelajaran Dasar-dasar Pengembangan Perangkat Lunak dan Gim merujuk pada Keputusan Menteri Ketenagakerjaan RI Nomor 282 Tahun 2016 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Aktivitas Pemrograman, Konsultasi Komputer dan Kegiatan Yang Berhubungan Dengan Itu (YBDI) Bidang Software Development Sub Bidang Pemrograman; Keputusan Menteri Ketenagakerjaan RI Nomor 321 Tahun 2016 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi Bidang Jaringan Komputer; dan Keputusan Menteri Ketenagakerjaan RI Nomor 172 Tahun 2024 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Aktivitas Pemrograman, Konsultasi Komputer, dan Kegiatan YBDI Bidang Keahlian Pengembangan Video Game dengan mempertimbangkan deskriptor jenjang kualifikasi 2 pada KKNI.",
+        "Mata pelajaran Dasar-dasar Pengembangan Perangkat Lunak dan Gim berfungsi membekali murid dengan seperangkat pengetahuan, keterampilan, dan sikap agar memiliki dasar yang kuat dalam mempelajari mata pelajaran pada Fase F. Lingkup materi mata pelajaran ini meliputi wawasan di bidang pengembangan perangkat lunak, jaringan komputer dan gim. Pembelajaran dapat dilakukan menggunakan berbagai pendekatan, strategi, metode serta model yang sesuai dengan karakteristik kompetensi yang harus dipelajari, sehingga dapat menciptakan pembelajaran yang interaktif, inspiratif, menyenangkan, menantang, dan memotivasi murid untuk berpartisipasi aktif, serta memberikan ruang yang cukup bagi prakarsa, kreativitas, kemandirian sesuai dengan bakat, minat, renjana, dan perkembangan fisik serta psikologis murid. murid diarahkan untuk menemukan sendiri berbagai fakta, membangun konsep dan nilai-nilai baru secara mandiri serta memahami dan menerapkan aspek digital consumer behaviour. Mata Pelajaran ini bersifat holistik dimana pembelajaran tidak semata-mata terkait dengan kompetensi teknis saja. Akan tetapi murid akan mengembangkan dirinya sebagai pelajar yang beriman dan bertakwa kepada Tuhan Yang, bernalar kritis, peduli, kreatif, kolaboratif, komunikatif, mandiri dan sehat. Model-model pembelajaran yang dapat digunakan antara lain project-based learning, teaching factory, discovery-based learning, problem-based learning, inquiry-based learning, atau model lainnya serta metode yang relevan.",
+        "Mata pelajaran ini berkontribusi dalam membentuk murid memiliki keahlian pada bidang pengembangan perangkat lunak dan gim, jaringan komputer, meningkatkan lebih lanjut kemampuan logika dan teknologi digital (computational thinking), yaitu suatu cara berpikir yang memungkinkan untuk menguraikan suatu masalah menjadi beberapa bagian yang lebih kecil dan sederhana, menemukan pola masalah, serta menyusun langkah-langkah solusi mengatasi masalah sebagai implementasi customer oriented. Penguasaan kemampuan dasar-dasar pengembangan perangkat lunak dan gim akan membiasakan murid bernalar kritis dalam menghadapi permasalahan, bekerja mandiri, serta kreatif dalam mengembangkan produk-produk yang memegang prinsip kebhinekaan global dan menemukan solusi permasalahan kehidupan."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Dasar-dasar Pengembangan Perangkat Lunak dan Gim bertujuan membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "memahami dunia kerja bidang Pengembangan Perangkat Lunak dan Gim;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan kecakapan kerja dasar (Basic Job Skills), K3 (Kesehatan, Keselamatan Kerja) dan budaya kerja;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan dasar-dasar jaringan komputer;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan pemrograman terstruktur; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan pemrograman berorientasi objek.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Pada hakikatnya mata pelajaran Dasar-dasar Pengembangan Perangkat Lunak dan Gim berfokus pada kompetensi bersifat dasar yang harus dimiliki oleh tenaga pengembang IT, programmer, database administrator, web engineer (merancang dan membangun website), game developer (mengembangkan perangkat lunak multimedia gim), network engineer, cloud engineer, IT support, field engineer, dan jabatan lain sesuai dengan perkembangan dunia kerja. Selain itu murid diberikan pemahaman tentang proses bisnis, perkembangan penerapan teknologi dan isu-isu global, entrepreneur profile, job-profile, peluang usaha dan pekerjaan/profesi. Pengembangan soft skills pada mata pelajaran Dasar-dasar Pengembangan Perangkat Lunak dan Gim sangat penting sebagai pembekalan dasar di dalam membangun etos kerja, meliputi komunikasi, critical thinking, kolaborasi, dan kreativitas. Mata pelajaran Dasar-dasar Pengembangan Perangkat Lunak dan Gim membangun soft skills yang menjadi fondasi dalam pengembangan hard skills seperti pemodelan, implementasi, dokumentasi serta testing perangkat lunak. Elemen dan deskripsi elemen mata pelajaran Dasar-dasar Perangkat Lunak dan Gim adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Wawasan dunia kerja bidang pengembangan perangkat",
+          "deskripsi": "Lunak dan Gim Meliputi perkembangan teknologi di bidang pengembangan perangkat lunak dan gim, jaringan komputer, serta cloud computing, pengenalan jenis-jenis profesi dan kewirausahaan (job-profile and technopreneurship), personal branding, peluang usaha di bidang perangkat lunak dan gim, Elemen Kecakapan Kerja Dasar (Basic Job Skills), K3, dan Budaya Kerja Teknologi Jaringan Komputer Pemrograman Terstruktur Deskripsi budaya mutu, manajemen proyek serta pemahaman terhadap kebutuhan pelanggan, dan validasi perangkat lunak dan gim sesuai dengan User Experience (UX). Meliputi penerapan K3 dan budaya kerja, seperti cara bekerja yang aman, identifikasi bahaya di tempat kerja, penerapan budaya kerja 5R, serta prosedur kerja untuk mencegah kecelakaan. Selain itu, dibutuhkan pemahaman dasar tentang cara menggunakan peralatan atau teknologi yang biasa digunakan dalam bidang pengembangan perangkat lunak dan gim, pengelolaan aset, desain antarmuka pengguna (grafis, tipografi, warna, audio, video, dan interaksi pengguna), serta mempelajari prinsip dasar algoritma pemrograman. Meliputi ragam sistem operasi, pengenalan perangkat keras komputer (hardware), perangkat jaringan, topologi jaringan, TCP/IP, dan IP Address. Meliputi konsep atau sudut pandang pemrograman yang membagi-bagi program berdasarkan fungsi atau prosedur yang dibutuhkan program komputer, pengenalan struktur data yang terdiri dari data statis (array baik dimensi, panjang, tipe data, pengurutan) dan data dinamis (list, stack), penggunaan tipe data, struktur kontrol perulangan dan percabangan."
+        },
+        {
+          "elemen": "Pemrograman berorientasi objek",
+          "deskripsi": "Meliputi penggunaan prosedur dan fungsi, class, objek, method, package, access modifier, enkapsulasi, interface, pewarisan, dan polymorphism."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase E",
+      "target_jenjang": "Umumnya untuk Kelas X SMK/MAK/Program Paket C",
+      "pengantar": "Pada akhir Fase E, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Wawasan dunia kerja bidang pengembangan perangkat",
+          "halaman": [
+            457
+          ],
+          "deskripsi_utuh": "lunak dan gim Menganalisis langkah-langkah kerja dalam pengembangan perangkat lunak dan gim dengan metode yang menerapkan prinsip sesuai kebutuhan pelanggan; menganalisis perkembangan teknologi di bidang perangkat lunak, jaringan komputer, cloud computing, dan gim; menganalisis berbagai profesi serta peluang kewirausahaan di bidang tersebut; serta menyimpulkan pentingnya personal branding untuk membangun rencana karier, mentransfer minat dan semangat ke dalam upaya berkarir atau berwirausaha di industri perangkat lunak dan gim.",
+          "butir_kompetensi": [
+            "lunak dan gim Menganalisis langkah-langkah kerja dalam pengembangan perangkat lunak dan gim dengan metode yang menerapkan prinsip sesuai kebutuhan pelanggan.",
+            "menganalisis perkembangan teknologi di bidang perangkat lunak, jaringan komputer, cloud computing, dan gim.",
+            "menganalisis berbagai profesi serta peluang kewirausahaan di bidang tersebut.",
+            "menyimpulkan pentingnya personal branding untuk membangun rencana karier, mentransfer minat dan semangat ke dalam upaya berkarir atau berwirausaha di industri perangkat lunak dan gim."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Kecakapan kerja dasar (basic job skills), K3, dan budaya",
+          "halaman": [
+            457
+          ],
+          "deskripsi_utuh": "kerja Menerapkan prinsip K3, budaya kerja, prosedur kerja, dan pencegahan kecelakaan kerja, pengelolaan penggunaan tools pengembangan perangkat lunak dan gim, pengelolaan aset, pengembangan antarmuka pengguna (User Interface), serta menganalisis algoritma pemrograman dalam proses pengembangan dengan tepat dan efisien.",
+          "butir_kompetensi": [
+            "kerja Menerapkan prinsip K3, budaya kerja, prosedur kerja, dan pencegahan kecelakaan kerja, pengelolaan penggunaan tools pengembangan perangkat lunak dan gim, pengelolaan aset, pengembangan antarmuka pengguna (User Interface), serta menganalisis algoritma pemrograman dalam proses pengembangan dengan tepat dan efisien."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Teknologi jaringan komputer",
+          "halaman": [
+            457
+          ],
+          "deskripsi_utuh": "Menerapkan dasar-dasar jaringan komputer; menganalisis perangkat keras komputer; membandingkan jenis topologi dan perangkat jaringan; serta menyusun dan memecahkan masalah dasar dalam pengaturan konektivitas jaringan sesuai dengan kebutuhan dan konteks penggunaannya.",
+          "butir_kompetensi": [
+            "Menerapkan dasar-dasar jaringan komputer.",
+            "menganalisis perangkat keras komputer.",
+            "membandingkan jenis topologi dan perangkat jaringan.",
+            "menyusun dan memecahkan masalah dasar dalam pengaturan konektivitas jaringan sesuai dengan kebutuhan dan konteks penggunaannya."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Pemrograman terstruktur",
+          "halaman": [
+            457,
+            458
+          ],
+          "deskripsi_utuh": "Menerapkan prinsip-prinsip pemrograman terstruktur dalam proyek sederhana pengembangan perangkat lunak dan gim serta menganalisis dan memecahkan masalah terkait logika program untuk menghasilkan solusi yang efektif dan efisien.",
+          "butir_kompetensi": [
+            "Menerapkan prinsip-prinsip pemrograman terstruktur dalam proyek sederhana pengembangan perangkat lunak dan gim serta menganalisis dan memecahkan masalah terkait logika program untuk menghasilkan solusi yang efektif dan efisien."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Pemrograman berorientasi objek",
+          "halaman": [
+            458
+          ],
+          "deskripsi_utuh": "Menerapkan konsep dasar pemrograman berorientasi objek pada proyek sederhana pengembangan perangkat lunak dan gim, serta menganalisis dan memecahkan masalah dengan memanfaatkan prinsip enkapsulasi, pewarisan, dan polimorfisme untuk menghasilkan solusi pemrograman yang tepat.",
+          "butir_kompetensi": [
+            "Menerapkan konsep dasar pemrograman berorientasi objek pada proyek sederhana pengembangan perangkat lunak dan gim, serta menganalisis dan memecahkan masalah dengan memanfaatkan prinsip enkapsulasi, pewarisan, dan polimorfisme untuk menghasilkan solusi pemrograman yang tepat."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Kreativitas",
+          "Kemandirian",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": []
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": []
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Dasar-dasar Pengembangan Perangkat Lunak dan Gim dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": []
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Dasar-dasar Pengembangan Perangkat Lunak dan Gim.",
+          "fokus_elemen": [
+            "Wawasan dunia kerja bidang pengembangan perangkat",
+            "Pemrograman berorientasi objek"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Wawasan dunia kerja bidang pengembangan perangkat",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "lunak dan gim Menganalisis langkah-langkah kerja dalam pengembangan perangkat lunak dan gim dengan metode yang menerapkan prinsip sesuai kebutuhan pelanggan."
+            ],
+            "merefleksi": [
+              "lunak dan gim Menganalisis langkah-langkah kerja dalam pengembangan perangkat lunak dan gim dengan metode yang menerapkan prinsip sesuai kebutuhan pelanggan.",
+              "menganalisis perkembangan teknologi di bidang perangkat lunak, jaringan komputer, cloud computing, dan gim.",
+              "menganalisis berbagai profesi serta peluang kewirausahaan di bidang tersebut.",
+              "menyimpulkan pentingnya personal branding untuk membangun rencana karier, mentransfer minat dan semangat ke dalam upaya berkarir atau berwirausaha di industri perangkat lunak dan gim."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Kecakapan kerja dasar (basic job skills), K3, dan budaya",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "kerja Menerapkan prinsip K3, budaya kerja, prosedur kerja, dan pencegahan kecelakaan kerja, pengelolaan penggunaan tools pengembangan perangkat lunak dan gim, pengelolaan aset, pengembangan antarmuka pengguna (User Interface), serta menganalisis algoritma pemrograman dalam proses pengembangan dengan tepat dan efisien."
+            ],
+            "merefleksi": [
+              "kerja Menerapkan prinsip K3, budaya kerja, prosedur kerja, dan pencegahan kecelakaan kerja, pengelolaan penggunaan tools pengembangan perangkat lunak dan gim, pengelolaan aset, pengembangan antarmuka pengguna (User Interface), serta menganalisis algoritma pemrograman dalam proses pengembangan dengan tepat dan efisien."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Teknologi jaringan komputer",
+          "pengalaman_belajar": {
+            "memahami": [
+              "membandingkan jenis topologi dan perangkat jaringan."
+            ],
+            "mengaplikasi": [
+              "Menerapkan dasar-dasar jaringan komputer.",
+              "menyusun dan memecahkan masalah dasar dalam pengaturan konektivitas jaringan sesuai dengan kebutuhan dan konteks penggunaannya."
+            ],
+            "merefleksi": [
+              "menganalisis perangkat keras komputer."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Pemrograman terstruktur",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan prinsip-prinsip pemrograman terstruktur dalam proyek sederhana pengembangan perangkat lunak dan gim serta menganalisis dan memecahkan masalah terkait logika program untuk menghasilkan solusi yang efektif dan efisien."
+            ],
+            "merefleksi": [
+              "Menerapkan prinsip-prinsip pemrograman terstruktur dalam proyek sederhana pengembangan perangkat lunak dan gim serta menganalisis dan memecahkan masalah terkait logika program untuk menghasilkan solusi yang efektif dan efisien."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Pemrograman berorientasi objek",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan konsep dasar pemrograman berorientasi objek pada proyek sederhana pengembangan perangkat lunak dan gim, serta menganalisis dan memecahkan masalah dengan memanfaatkan prinsip enkapsulasi, pewarisan, dan polimorfisme untuk menghasilkan solusi pemrograman yang tepat."
+            ],
+            "merefleksi": [
+              "Menerapkan konsep dasar pemrograman berorientasi objek pada proyek sederhana pengembangan perangkat lunak dan gim, serta menganalisis dan memecahkan masalah dengan memanfaatkan prinsip enkapsulasi, pewarisan, dan polimorfisme untuk menghasilkan solusi pemrograman yang tepat."
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Wawasan dunia kerja bidang pengembangan perangkat",
+          "kata_kerja_operasional": [
+            "menganalisis",
+            "menerapkan",
+            "menyimpulkan"
+          ],
+          "indikator_ketercapaian": [
+            "lunak dan gim Menganalisis langkah-langkah kerja dalam pengembangan perangkat lunak dan gim dengan metode yang menerapkan prinsip sesuai kebutuhan pelanggan.",
+            "menganalisis perkembangan teknologi di bidang perangkat lunak, jaringan komputer, cloud computing, dan gim.",
+            "menganalisis berbagai profesi serta peluang kewirausahaan di bidang tersebut.",
+            "menyimpulkan pentingnya personal branding untuk membangun rencana karier, mentransfer minat dan semangat ke dalam upaya berkarir atau berwirausaha di industri perangkat lunak dan gim."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Kecakapan kerja dasar (basic job skills), K3, dan budaya",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "kerja Menerapkan prinsip K3, budaya kerja, prosedur kerja, dan pencegahan kecelakaan kerja, pengelolaan penggunaan tools pengembangan perangkat lunak dan gim, pengelolaan aset, pengembangan antarmuka pengguna (User Interface), serta menganalisis algoritma pemrograman dalam proses pengembangan dengan tepat dan efisien."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Teknologi jaringan komputer",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menganalisis",
+            "membandingkan",
+            "menyusun"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan dasar-dasar jaringan komputer.",
+            "menganalisis perangkat keras komputer.",
+            "membandingkan jenis topologi dan perangkat jaringan.",
+            "menyusun dan memecahkan masalah dasar dalam pengaturan konektivitas jaringan sesuai dengan kebutuhan dan konteks penggunaannya."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Pemrograman terstruktur",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menganalisis",
+            "menghasilkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan prinsip-prinsip pemrograman terstruktur dalam proyek sederhana pengembangan perangkat lunak dan gim serta menganalisis dan memecahkan masalah terkait logika program untuk menghasilkan solusi yang efektif dan efisien."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Pemrograman berorientasi objek",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menganalisis",
+            "menghasilkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan konsep dasar pemrograman berorientasi objek pada proyek sederhana pengembangan perangkat lunak dan gim, serta menganalisis dan memecahkan masalah dengan memanfaatkan prinsip enkapsulasi, pewarisan, dan polimorfisme untuk menghasilkan solusi pemrograman yang tepat."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

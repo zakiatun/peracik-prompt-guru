@@ -1,0 +1,338 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.68",
+    "mata_pelajaran": "Teknik Transmisi Telekomunikasi",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      879,
+      882
+    ],
+    "halaman_fase": [
+      882,
+      882
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.755671+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Mata pelajaran Teknik Transmisi Telekomunikasi merupakan kelanjutan dari mata pelajaran Dasar-dasar Teknik Jaringan Komputer dan Telekomunikasi. Mata pelajaran ini dilengkapi konsep serta implementasi teknik transmisi telekomunikasi meliputi infrastruktur kabel serat optik, satelit, dan radio serta penerapannya dalam teknologi terkini. Mata pelajaran tersebut untuk membekali murid dengan seperangkat pengetahuan, keterampilan, dan sikap agar memiliki persiapan cukup untuk masuk ke dalam dunia kerja. Mata pelajaran ini diharapkan akan memampukan murid untuk (1) melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik, sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan (3) bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain. Materi dan capaian kompetensi tersebut merujuk pada [1] Keputusan Menteri Ketenagakerjaan Republik Indonesia Nomor 637 Tahun 2016 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi bidang Optimalisasi Jaringan Seluler Subsistem Radio Akses; [2] Keputusan Menteri Ketenagakerjaan Republik Indonesia Nomor 198 Tahun 2017 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi bidang Penggelaran Jaringan Selular Sub Sistem Radio Akses; [3] Kepmenaker Republik Indonesia Nomor 101 Tahun 2018 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi Bidang Instalasi Fiber Optik; [4] Kepmenaker RI Nomor 140 Tahun 2019 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi Bidang Telekomunikasi Satelit; [5] Kepmenaker RI Nomor 224 Tahun 2019 tentang Penetapan SKKNI Kategori Informasi, dan Komunikasi Golongan Pokok Telekomunikasi Bidang Telekomunikasi dengan mempertimbangkan deskriptor jenjang kualifikasi 2 pada KKNI.\n\nMurid diarahkan untuk memahami dan menerapkan aspek digital dalam layanan pelanggan melalui penemuan berbagai fakta, pembangunan konsep, dan penemuan nilai-nilai baru secara mandiri. Pelaksanaan pembelajaran ini berpusat pada murid (student-centered learning) dengan menerapkan model-model pembelajaran yang dapat digunakan, seperti project-based learning, teaching factory, discovery-based learning, problem-based learning, inquiry-based learning, serta metode yang relevan dalam rangka mewujudkan 8 dimensi profil lulusan. Mata pelajaran ini berkontribusi dalam membentuk murid agar memiliki keahlian pada bidang teknik transmisi telekomunikasi, peningkatan kemampuan berpikir komputasional, yaitu suatu cara berpikir untuk menguraikan suatu masalah menjadi beberapa bagian yang lebih sederhana, menemukan pola masalah, serta menyusun langkah-langkah terhadap masalah yang dialami oleh pelanggan. Penguasaan kemampuan berpikir ini secara tidak langsung dapat membiasakan murid untuk bernalar kritis dalam menghadapi permasalahan, bekerja mandiri, serta kreatif dalam menemukan solusi masalah kehidupan sesuai dengan dimensi 8 dimensi profil lulusan.",
+      "paragraf": [
+        "Mata pelajaran Teknik Transmisi Telekomunikasi merupakan kelanjutan dari mata pelajaran Dasar-dasar Teknik Jaringan Komputer dan Telekomunikasi. Mata pelajaran ini dilengkapi konsep serta implementasi teknik transmisi telekomunikasi meliputi infrastruktur kabel serat optik, satelit, dan radio serta penerapannya dalam teknologi terkini. Mata pelajaran tersebut untuk membekali murid dengan seperangkat pengetahuan, keterampilan, dan sikap agar memiliki persiapan cukup untuk masuk ke dalam dunia kerja. Mata pelajaran ini diharapkan akan memampukan murid untuk (1) melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik, sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan (3) bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain. Materi dan capaian kompetensi tersebut merujuk pada [1] Keputusan Menteri Ketenagakerjaan Republik Indonesia Nomor 637 Tahun 2016 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi bidang Optimalisasi Jaringan Seluler Subsistem Radio Akses; [2] Keputusan Menteri Ketenagakerjaan Republik Indonesia Nomor 198 Tahun 2017 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi bidang Penggelaran Jaringan Selular Sub Sistem Radio Akses; [3] Kepmenaker Republik Indonesia Nomor 101 Tahun 2018 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi Bidang Instalasi Fiber Optik; [4] Kepmenaker RI Nomor 140 Tahun 2019 tentang Penetapan SKKNI Kategori Informasi dan Komunikasi Golongan Pokok Telekomunikasi Bidang Telekomunikasi Satelit; [5] Kepmenaker RI Nomor 224 Tahun 2019 tentang Penetapan SKKNI Kategori Informasi, dan Komunikasi Golongan Pokok Telekomunikasi Bidang Telekomunikasi dengan mempertimbangkan deskriptor jenjang kualifikasi 2 pada KKNI.",
+        "Murid diarahkan untuk memahami dan menerapkan aspek digital dalam layanan pelanggan melalui penemuan berbagai fakta, pembangunan konsep, dan penemuan nilai-nilai baru secara mandiri. Pelaksanaan pembelajaran ini berpusat pada murid (student-centered learning) dengan menerapkan model-model pembelajaran yang dapat digunakan, seperti project-based learning, teaching factory, discovery-based learning, problem-based learning, inquiry-based learning, serta metode yang relevan dalam rangka mewujudkan 8 dimensi profil lulusan. Mata pelajaran ini berkontribusi dalam membentuk murid agar memiliki keahlian pada bidang teknik transmisi telekomunikasi, peningkatan kemampuan berpikir komputasional, yaitu suatu cara berpikir untuk menguraikan suatu masalah menjadi beberapa bagian yang lebih sederhana, menemukan pola masalah, serta menyusun langkah-langkah terhadap masalah yang dialami oleh pelanggan. Penguasaan kemampuan berpikir ini secara tidak langsung dapat membiasakan murid untuk bernalar kritis dalam menghadapi permasalahan, bekerja mandiri, serta kreatif dalam menemukan solusi masalah kehidupan sesuai dengan dimensi 8 dimensi profil lulusan."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Teknik Transmisi Telekomunikasi bertujuan membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menerapkan teknik kerja bengkel dan teknik kelistrikan;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan sistem komputer, elektronika, mikrokontroler, dan aplikasi pada sistem IoT;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan sistem operasi dan pemeliharaan jaringan transmisi kabel serat optik;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan sistem operasi dan pemeliharaan transmisi satelit yang meliputi perangkat pada segmen luar angkasa dan bumi; serta",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan sistem operasi dan pemeliharaan transmisi radio terestrial dan selular;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Teknik Transmisi Telekomunikasi merupakan kelanjutan dari mata pelajaran Dasar-dasar Teknik Jaringan Komputer dan Telekomunikasi. Mata pelajaran ini juga membekali murid untuk berwirausaha dan melanjutkan studi yang relevan dengan bidang teknik transmisi telekomunikasi. Elemen dan deskripsi elemen mata pelajaran Teknik Transmisi Telekomunikasi adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Teknik Kerja Bengkel dan Kelistrikan",
+          "deskripsi": "Meliputi penerapan perkakas bidang telekomunikasi, sistem grounding, catu daya, dan instalasi listrik sederhana."
+        },
+        {
+          "elemen": "Sistem komputer, elektronika, dan mikrokontroler",
+          "deskripsi": "Meliputi konsep sistem komputer, komunikasi data, pemrograman dasar, elektronika analog dan digital, mikrokontroler, serta sistem IoT dalam berbagai aplikasi. Transmisi Kabel Serat Optik Meliputi konsep transmisi kabel serat optik, teknik instalasi, pengoperasian, pemeliharaan, perencanaan dan troubleshooting jaringan utama kabel serat optik."
+        },
+        {
+          "elemen": "Transmisi satelit",
+          "deskripsi": "Meliputi konsep transmisi satelit dan implementasi komponen, perencanaan, instalasi, pengoprasian, pemeliharaan, dan troubleshooting perangkat segmen bumi."
+        },
+        {
+          "elemen": "Transmisi radio terestrial dan seluler",
+          "deskripsi": "Meliputi konsep transmisi radio, teknik pengoperasian, instalasi dan pointing, perencanaan, pemeliharaan dan troubleshooting transmisi radio terestrial dan seluler."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Teknik Kerja Bengkel dan Kelistrikan",
+          "halaman": [
+            882
+          ],
+          "deskripsi_utuh": "Menerapkan perkakas bidang telekomunikasi, sistem grounding, catu daya, dan instalasi listrik sederhana.",
+          "butir_kompetensi": [
+            "Menerapkan perkakas bidang telekomunikasi, sistem grounding, catu daya, dan instalasi listrik sederhana."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Sistem komputer, elektronika, dan mikrokontroler",
+          "halaman": [
+            882
+          ],
+          "deskripsi_utuh": "Menerapkan pemrograman dasar, elektronika analog dan digital, mikrokontroler, serta sistem IoT dalam berbagai aplikasi.",
+          "butir_kompetensi": [
+            "Menerapkan pemrograman dasar, elektronika analog dan digital, mikrokontroler, serta sistem IoT dalam berbagai aplikasi."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Transmisi kabel serat optic",
+          "halaman": [
+            882
+          ],
+          "deskripsi_utuh": "Menerapkan konsep sistem jaringan kabel serat optik, perencanaan, instalasi jaringan, pengoprasian dan pemeliharaan serta troubleshooting jaringan kabel serat optik.",
+          "butir_kompetensi": [
+            "Menerapkan konsep sistem jaringan kabel serat optik, perencanaan, instalasi jaringan, pengoprasian dan pemeliharaan serta troubleshooting jaringan kabel serat optik."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Transmisi satelit",
+          "halaman": [
+            882
+          ],
+          "deskripsi_utuh": "Menerapkan sistem transmisi satelit, perencanaan, instalasi, pengoperasian, dan pemeliharaan serta troubleshooting perangkat segmen bumi.",
+          "butir_kompetensi": [
+            "Menerapkan sistem transmisi satelit, perencanaan, instalasi, pengoperasian, dan pemeliharaan serta troubleshooting perangkat segmen bumi."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Transmisi radio terestrial dan seluler",
+          "halaman": [
+            882
+          ],
+          "deskripsi_utuh": "Menerapkan perencanaan, instalasi perangkat, pengoprasian, dan pemeliharaan serta troubleshooting perangkat transmisi radio terestrial dan seluler.",
+          "butir_kompetensi": [
+            "Menerapkan perencanaan, instalasi perangkat, pengoprasian, dan pemeliharaan serta troubleshooting perangkat transmisi radio terestrial dan seluler."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [],
+        "kutipan_sumber": [
+          "Pelaksanaan pembelajaran ini berpusat pada murid (student-centered learning) dengan menerapkan model-model pembelajaran yang dapat digunakan, seperti project-based learning, teaching factory, discovery-based learning, problem-based learning, inquiry-based learning, serta metode yang relevan dalam rangka mewujudkan 8 dimensi profil lulusan.",
+          "Penguasaan kemampuan berpikir ini secara tidak langsung dapat membiasakan murid untuk bernalar kritis dalam menghadapi permasalahan, bekerja mandiri, serta kreatif dalam menemukan solusi masalah kehidupan sesuai dengan dimensi 8 dimensi profil lulusan."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 7,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Teknik Transmisi Telekomunikasi dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Teknik Transmisi Telekomunikasi.",
+          "fokus_elemen": [
+            "Teknik Kerja Bengkel dan Kelistrikan",
+            "Sistem komputer, elektronika, dan mikrokontroler",
+            "Transmisi satelit",
+            "Transmisi radio terestrial dan seluler"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Teknik Kerja Bengkel dan Kelistrikan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perkakas bidang telekomunikasi, sistem grounding, catu daya, dan instalasi listrik sederhana."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Sistem komputer, elektronika, dan mikrokontroler",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pemrograman dasar, elektronika analog dan digital, mikrokontroler, serta sistem IoT dalam berbagai aplikasi."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Transmisi kabel serat optic",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan konsep sistem jaringan kabel serat optik, perencanaan, instalasi jaringan, pengoprasian dan pemeliharaan serta troubleshooting jaringan kabel serat optik."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Transmisi satelit",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan sistem transmisi satelit, perencanaan, instalasi, pengoperasian, dan pemeliharaan serta troubleshooting perangkat segmen bumi."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Transmisi radio terestrial dan seluler",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perencanaan, instalasi perangkat, pengoprasian, dan pemeliharaan serta troubleshooting perangkat transmisi radio terestrial dan seluler."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Teknik Kerja Bengkel dan Kelistrikan",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perkakas bidang telekomunikasi, sistem grounding, catu daya, dan instalasi listrik sederhana."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Sistem komputer, elektronika, dan mikrokontroler",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pemrograman dasar, elektronika analog dan digital, mikrokontroler, serta sistem IoT dalam berbagai aplikasi."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Transmisi kabel serat optic",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan konsep sistem jaringan kabel serat optik, perencanaan, instalasi jaringan, pengoprasian dan pemeliharaan serta troubleshooting jaringan kabel serat optik."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Transmisi satelit",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan sistem transmisi satelit, perencanaan, instalasi, pengoperasian, dan pemeliharaan serta troubleshooting perangkat segmen bumi."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Transmisi radio terestrial dan seluler",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perencanaan, instalasi perangkat, pengoprasian, dan pemeliharaan serta troubleshooting perangkat transmisi radio terestrial dan seluler."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

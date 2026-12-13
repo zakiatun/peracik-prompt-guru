@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "V.18",
+    "mata_pelajaran": "Dasar-dasar Teknik Geospasial",
+    "fase": "Fase E",
+    "target_jenjang": "Umumnya untuk Kelas X SMK/MAK/Program Paket C",
+    "halaman_mapel": [
+      441,
+      444
+    ],
+    "halaman_fase": [
+      443,
+      444
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase E"
+    ],
+    "generated_at": "2026-12-13T01:31:38.292151+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Mata pelajaran Dasar-dasar Teknik Geospasial memiliki peran penting dalam membekali murid dengan keterampilan praktis yang sangat dibutuhkan di dunia kerja saat ini. Di tengah perkembangan teknologi dan kebutuhan akan informasi berbasis peta, kompetensi geospasial sangat dibutuhkan di bidang pertanahan, konstruksi. Data spasial dapat digunakan juga untuk perencanaan bangunan dan jalan, di bidang agribisnis, pemetaan lahan pertanian dan perencanaan irigasi, bidang pertambangan, serta untuk survei wilayah eksplorasi. Murid yang menguasai mata pelajaran Dasar-dasar Teknik Geospasial akan mampu membaca dan membuat peta, mengenal alat ukur seperti total station, GNSS, drone, mengolah data spasial dengan perangkat lunak dengan Computer Aided Drawing (CAD), dan mengenali sumber data yang digunakan aplikasi perangkat lunak sistem informasi geografis seperti citra satelit dan foto udara, sehingga pengetahuan serta keterampilan yang dipelajari, dapat langsung diaplikasikan.\n\nPembelajaran Dasar-dasar Teknik Geospasial bertujuan menanamkan cara berpikir spasial dan keterampilan teknis yang mendalam, sambil membentuk sikap tanggung jawab terhadap ruang dan lingkungan. Murid diajak untuk tidak sekedar “menggambar peta” atau “mengambil data, ” tetapi juga memahami makna dari setiap data spasial yang dikumpulkan, apa dampaknya terhadap masyarakat, lingkungan, dan pembangunan. Dengan begitu, murid tidak hanya bekerja dengan alat dan data, tetapi juga diajarkan untuk ber-etika dalam penggunaannya serta peduli terhadap dampak sosial dari hasil pekerjaannya. Sehingga murid nantinya akan dapat mengembangkan dirinya sebagai pelajar yang beriman dan bertakwa kepada Tuhan Yang Maha Esa, bernalar kritis, peduli, kreatif, kolaboratif, komunikatif, mandiri, dan sehat. Mata pelajaran Dasar-dasar Teknik Geospasial sangat bermanfaat memberikan bekal pengetahuan dan keterampilan kepada murid. Keterampilan yang dipelajari, mempersiapkan murid agar mampu bekerja lebih akurat, efisien, dan berbasis data, yang tentu sangat dibutuhkan di dunia kerja.",
+      "paragraf": [
+        "Mata pelajaran Dasar-dasar Teknik Geospasial memiliki peran penting dalam membekali murid dengan keterampilan praktis yang sangat dibutuhkan di dunia kerja saat ini. Di tengah perkembangan teknologi dan kebutuhan akan informasi berbasis peta, kompetensi geospasial sangat dibutuhkan di bidang pertanahan, konstruksi. Data spasial dapat digunakan juga untuk perencanaan bangunan dan jalan, di bidang agribisnis, pemetaan lahan pertanian dan perencanaan irigasi, bidang pertambangan, serta untuk survei wilayah eksplorasi. Murid yang menguasai mata pelajaran Dasar-dasar Teknik Geospasial akan mampu membaca dan membuat peta, mengenal alat ukur seperti total station, GNSS, drone, mengolah data spasial dengan perangkat lunak dengan Computer Aided Drawing (CAD), dan mengenali sumber data yang digunakan aplikasi perangkat lunak sistem informasi geografis seperti citra satelit dan foto udara, sehingga pengetahuan serta keterampilan yang dipelajari, dapat langsung diaplikasikan.",
+        "Pembelajaran Dasar-dasar Teknik Geospasial bertujuan menanamkan cara berpikir spasial dan keterampilan teknis yang mendalam, sambil membentuk sikap tanggung jawab terhadap ruang dan lingkungan. Murid diajak untuk tidak sekedar “menggambar peta” atau “mengambil data, ” tetapi juga memahami makna dari setiap data spasial yang dikumpulkan, apa dampaknya terhadap masyarakat, lingkungan, dan pembangunan. Dengan begitu, murid tidak hanya bekerja dengan alat dan data, tetapi juga diajarkan untuk ber-etika dalam penggunaannya serta peduli terhadap dampak sosial dari hasil pekerjaannya. Sehingga murid nantinya akan dapat mengembangkan dirinya sebagai pelajar yang beriman dan bertakwa kepada Tuhan Yang Maha Esa, bernalar kritis, peduli, kreatif, kolaboratif, komunikatif, mandiri, dan sehat. Mata pelajaran Dasar-dasar Teknik Geospasial sangat bermanfaat memberikan bekal pengetahuan dan keterampilan kepada murid. Keterampilan yang dipelajari, mempersiapkan murid agar mampu bekerja lebih akurat, efisien, dan berbasis data, yang tentu sangat dibutuhkan di dunia kerja."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Dasar-Dasar Teknik Geospasial bertujuan untuk memampukan murid:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "memahami dunia kerja bidang teknik geospasial;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan kecakapan kerja dasar (basic job skills), K3LH, dan budaya kerja bidang teknik geospasial.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Dasar-dasar Teknik Geospasial berfokus pada kompetensi bersifat dasar yang harus dimiliki oleh teknisi pemetaan, operator penginderaan jauh, operator kartografi, surveyor dan jabatan lain sesuai dengan perkembangan dunia kerja. Selain itu murid diberikan pemahaman tentang proses bisnis, perkembangan penerapan teknologi dan isu-isu global, profile-entrepreneur, job-profile, peluang usaha, dan pekerjaan/profesi. Elemen dan deskripsi elemen mata pelajaran Dasar-dasar Teknik Geospasial adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Wawasan Dunia Kerja Bidang Teknik Geospasial",
+          "deskripsi": "Meliputi aktivitas pekerjaan bidang teknik geospasial serta perkembangan teknologi dan peralatan yang digunakan pada bidang teknik geospasial, isu-isu global terkait dengan pelestarian lingkungan, dan jenis-jenis profesi serta peluang usaha di bidang teknik geospasial termasuk kode etik surveyor dengan melaksanakan pembelajaran berbasis proyek nyata."
+        },
+        {
+          "elemen": "Kecakapan Kerja Dasar (Basic Job Skills), K3LH, dan Budaya Kerja Bidang Teknik Geospasial",
+          "deskripsi": "Meliputi keterampilan dalam menerapkan teknik geospasial dasar, K3LH dan budaya kerja, gambar teknik yang memiliki karakteristik geografis, dan analisa gambar peta yang menunjukkan posisi suatu tempat berdasarkan kenampakan sebenarnya di lapangan."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase E",
+      "target_jenjang": "Umumnya untuk Kelas X SMK/MAK/Program Paket C",
+      "pengantar": "Pada akhir fase E, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Wawasan Dunia Kerja Bidang Teknik Geospasial",
+          "halaman": [
+            443,
+            444
+          ],
+          "deskripsi_utuh": "Menganalisis aktivitas pekerjaan bidang teknik geospasial serta perkembangan teknologi dan peralatan yang digunakan pada bidang teknik geospasial, isu-isu global terkait dengan pelestarian lingkungan, dan jenis-jenis profesi serta peluang usaha di bidang teknik geospasial termasuk kode etik surveyor dengan melaksanakan pembelajaran berbasis proyek nyata.",
+          "butir_kompetensi": [
+            "Menganalisis aktivitas pekerjaan bidang teknik geospasial serta perkembangan teknologi dan peralatan yang digunakan pada bidang teknik geospasial, isu-isu global terkait dengan pelestarian lingkungan, dan jenis-jenis profesi serta peluang usaha di bidang teknik geospasial termasuk kode etik surveyor dengan melaksanakan pembelajaran berbasis proyek nyata."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Kecakapan Kerja Dasar (Basic Job Skills), K3LH, dan Budaya Kerja Bidang Teknik Geospasial",
+          "halaman": [
+            444
+          ],
+          "deskripsi_utuh": "Menerapkan teknik geospasial dasar, K3LH dan budaya kerja, gambar teknik yang memiliki karakteristik geografis, dan menganalisis gambar peta yang menunjukkan posisi suatu tempat berdasarkan kenampakan sebenarnya di lapangan.",
+          "butir_kompetensi": [
+            "Menerapkan teknik geospasial dasar, K3LH dan budaya kerja, gambar teknik yang memiliki karakteristik geografis, dan menganalisis gambar peta yang menunjukkan posisi suatu tempat berdasarkan kenampakan sebenarnya di lapangan."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [],
+        "kutipan_sumber": []
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": []
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Dasar-dasar Teknik Geospasial dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": []
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Dasar-dasar Teknik Geospasial.",
+          "fokus_elemen": [
+            "Wawasan Dunia Kerja Bidang Teknik Geospasial",
+            "Kecakapan Kerja Dasar (Basic Job Skills), K3LH, dan Budaya Kerja Bidang Teknik Geospasial"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Wawasan Dunia Kerja Bidang Teknik Geospasial",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [],
+            "merefleksi": [
+              "Menganalisis aktivitas pekerjaan bidang teknik geospasial serta perkembangan teknologi dan peralatan yang digunakan pada bidang teknik geospasial, isu-isu global terkait dengan pelestarian lingkungan, dan jenis-jenis profesi serta peluang usaha di bidang teknik geospasial termasuk kode etik surveyor dengan melaksanakan pembelajaran berbasis proyek nyata."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Kecakapan Kerja Dasar (Basic Job Skills), K3LH, dan Budaya Kerja Bidang Teknik Geospasial",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan teknik geospasial dasar, K3LH dan budaya kerja, gambar teknik yang memiliki karakteristik geografis, dan menganalisis gambar peta yang menunjukkan posisi suatu tempat berdasarkan kenampakan sebenarnya di lapangan."
+            ],
+            "merefleksi": [
+              "Menerapkan teknik geospasial dasar, K3LH dan budaya kerja, gambar teknik yang memiliki karakteristik geografis, dan menganalisis gambar peta yang menunjukkan posisi suatu tempat berdasarkan kenampakan sebenarnya di lapangan."
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Wawasan Dunia Kerja Bidang Teknik Geospasial",
+          "kata_kerja_operasional": [
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Menganalisis aktivitas pekerjaan bidang teknik geospasial serta perkembangan teknologi dan peralatan yang digunakan pada bidang teknik geospasial, isu-isu global terkait dengan pelestarian lingkungan, dan jenis-jenis profesi serta peluang usaha di bidang teknik geospasial termasuk kode etik surveyor dengan melaksanakan pembelajaran berbasis proyek nyata."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Kecakapan Kerja Dasar (Basic Job Skills), K3LH, dan Budaya Kerja Bidang Teknik Geospasial",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menganalisis",
+            "menunjukkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan teknik geospasial dasar, K3LH dan budaya kerja, gambar teknik yang memiliki karakteristik geografis, dan menganalisis gambar peta yang menunjukkan posisi suatu tempat berdasarkan kenampakan sebenarnya di lapangan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

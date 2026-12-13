@@ -1,0 +1,423 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.40",
+    "mata_pelajaran": "Interior Kapal",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      757,
+      763
+    ],
+    "halaman_fase": [
+      761,
+      763
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.636972+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Interior Kapal adalah mata pelajaran yang berisi kompetensi yang dapat membekali murid tentang keahlian di bidang interior kapal. murid dapat melaksanakan satu tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta memecahkan masalah sesuai dengan bidang dasar interior kapal.\n\nMata pelajaran Interior Kapal diharapkan agar murid mampu untuk: (1) melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik, sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan (3) bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain.\n\nMata pelajaran Interior Kapal menggunakan pendekatan pembelajaran mendalam. Proses pembelajaran diharapkan agar lebih menekankan pada metode student centered dengan harapan murid lebih terdorong untuk mengerjakan sesuatu agar mendapatkan pengalaman langsung sehingga selalu diingat. Pendekatan pembelajaran yang digunakan pada mata pelajaran Interior Kapal lebih menekankan pada pembelajaran kontekstual (contextual teaching and learning) mengaitkan pada materi pembelajaran sesuai dengan dunia nyata. Kegiatan berkomunikasi dan berinteraksi dengan para alumni, mendatangkan guru tamu dari industri, mencari secara aktif informasi melalui media digital, melakukan kunjungan ke galangan kapal secara langsung untuk melihat dari dekat pekerjaan interior kapal serta melaksanakan Praktek Kerja Lapangan (PKL) merupakan nilai tambah bagi murid untuk mendapat tambahan keterampilan sesuai kompetensinya, serta dapat menambah keterampilan untuk bekerja sama dengan pihak-pihak lain Mata pelajaran ini berkontribusi dalam membentuk murid yang memiliki keahlian (hard skills), soft skills, dan berkarakter pada bidang interior kapal diharapkan mampu membangun kemampuan dasar serta karakter murid yang difokuskan pada pencapaian delapan dimensi profil lulusan yaitu Keimanan dan Ketakwaan terhadap Tuhan Yang Maha Esa, Kewargaan, Penalaran Kritis, Kreativitas, Kolaborasi, Kemandirian, Kesehatan dan Komunikasi.",
+      "paragraf": [
+        "Interior Kapal adalah mata pelajaran yang berisi kompetensi yang dapat membekali murid tentang keahlian di bidang interior kapal. murid dapat melaksanakan satu tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta memecahkan masalah sesuai dengan bidang dasar interior kapal.",
+        "Mata pelajaran Interior Kapal diharapkan agar murid mampu untuk: (1) melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik, sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan (3) bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain.",
+        "Mata pelajaran Interior Kapal menggunakan pendekatan pembelajaran mendalam. Proses pembelajaran diharapkan agar lebih menekankan pada metode student centered dengan harapan murid lebih terdorong untuk mengerjakan sesuatu agar mendapatkan pengalaman langsung sehingga selalu diingat. Pendekatan pembelajaran yang digunakan pada mata pelajaran Interior Kapal lebih menekankan pada pembelajaran kontekstual (contextual teaching and learning) mengaitkan pada materi pembelajaran sesuai dengan dunia nyata. Kegiatan berkomunikasi dan berinteraksi dengan para alumni, mendatangkan guru tamu dari industri, mencari secara aktif informasi melalui media digital, melakukan kunjungan ke galangan kapal secara langsung untuk melihat dari dekat pekerjaan interior kapal serta melaksanakan Praktek Kerja Lapangan (PKL) merupakan nilai tambah bagi murid untuk mendapat tambahan keterampilan sesuai kompetensinya, serta dapat menambah keterampilan untuk bekerja sama dengan pihak-pihak lain Mata pelajaran ini berkontribusi dalam membentuk murid yang memiliki keahlian (hard skills), soft skills, dan berkarakter pada bidang interior kapal diharapkan mampu membangun kemampuan dasar serta karakter murid yang difokuskan pada pencapaian delapan dimensi profil lulusan yaitu Keimanan dan Ketakwaan terhadap Tuhan Yang Maha Esa, Kewargaan, Penalaran Kritis, Kreativitas, Kolaborasi, Kemandirian, Kesehatan dan Komunikasi."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Interior Kapal bertujuan untuk membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menerapkan konsep dasar perkapalan;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan desain interior kapal dengan perangkat lunak Computer-Aided Design (CAD);",
+          "fokus_kecakapan": "CAD"
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan penggunaan mesin kerja kayu;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan pembuatan perabot dan elemen bangunan kapal;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan pekerjaan interior kapal; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menerapkan pekerjaan pelapisan permukaan.",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 8,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Interior Kapal berfokus pada kompetensi tingkat menengah dan lanjut (advance) yang harus dimiliki oleh tenaga operator, teknisi dan jabatan lain sesuai dengan perkembangan dunia kerja di bidang interior kapal. Selain itu, murid diberikan pemahaman tentang proses bisnis, perkembangan penerapan teknologi, isu-isu global, job-profile, dan peluang usaha di bidang interior kapal serta kesempatan melanjutkan ke jenjang pendidikan yang lebih tinggi. Mata pelajaran ini membekali murid untuk bekerja, berwirausaha, dan melanjutkan studi tentang interior kapal. Elemen dan deskripsi elemen mata pelajaran Interior Kapal adalah sebagai berikut. Elemen Memahami dan Menerapkan Konsep Dasar Perkapalan Gambar Teknik Interior Kapal Pengoperasian Mesin Kerja Kayu Pembuatan Perabot dan Elemen Bangunan Kapal Deskripsi Meliputi teori bangunan kapal, teori bangunan baru, karakteristik bahan kapal, peralatan tangan, peralatan tangan listrik, cara pemotongan bahan logam, pengetahuan dasar pengelasan, pengetahuan dasar kelistrikan, pengetahuan dasar kayu, dan pengetahuan dasar fiberglass Meliputi ruang akomodasi kapal, perabot di kapal, konstruksi dinding kapal (lining), konstruksi plafon kapal (ceiling), konstruksi lantai semen, konstruksi sistem insulasi, desain modeling 3D perabot kapal, dan modeling ruangan interior kapal. Meliputi mesin kerja kayu jinjing (portable) untuk memotong, membelah, melubang, menyerut, menggosok, dan menembak, mesin kerja kayu tetap (stasioner) untuk memotong, membelah, melubang, menyerut, dan menggosok. Meliputi bermacam-macam perabot dan elemen bangunan kapal, karakteristik dan klasifikasi bermacam-macam bahan perabot, gambar kerja, mengestimasi bahan pembuatan perabot, rencana konstruksi sambungan perabot, prosedur pembuatan perabot, cacat kayu akibat salah pengerjaan, analisis hasil pembuatan perabot.",
+      "elemen": [
+        {
+          "elemen": "Pekerjaan interior kapal",
+          "deskripsi": "Meliputi layout bermacam-macam ruang akomodasi kapal, sistem pemasangan joist, bahan, gambar kerja pemasangan, dan konstruksi sistem insulasi, jenis konstruksi, gambar kerja konstruksi, dan pemasangan dinding (lining) interior kapal, pemasangan plafon (ceiling) interior kapal, gambar konstruksi, pemasangan lantai kapal; dan langkah langkah pemasangan perabot kapal."
+        },
+        {
+          "elemen": "Pelapisan Permukaan",
+          "deskripsi": "Meliputi pekerjaan pra finishing, karakteristik bahan pelapis kayu lembaran, teknik pemasangan pelapisan kayu jenis lembaran, karakteristik bahan pelapisan kayu dengan bahan cat, teknik pencampuran bahan pengecatan, prosedur pengecatan, dan fasilitas pengecatan dengan spray gun."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Konsep dasar perkapalan",
+          "halaman": [
+            761
+          ],
+          "deskripsi_utuh": "Menerapkan teori bangunan kapal, teori bangunan baru, karakteristik bahan kapal, penggunaan peralatan tangan, penggunaan peralatan tangan listrik, cara pemotongan bahan logam, pengetahuan dasar pengelasan, pengetahuan dasar kelistrikan, pengetahuan dasar kayu, dan pengetahuan dasar fiberglass.",
+          "butir_kompetensi": [
+            "Menerapkan teori bangunan kapal, teori bangunan baru, karakteristik bahan kapal, penggunaan peralatan tangan, penggunaan peralatan tangan listrik, cara pemotongan bahan logam, pengetahuan dasar pengelasan, pengetahuan dasar kelistrikan, pengetahuan dasar kayu, dan pengetahuan dasar fiberglass."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Gambar teknik interior kapal",
+          "halaman": [
+            761,
+            762
+          ],
+          "deskripsi_utuh": "Menerapkan cara menggambar penataan ruang akomodasi kapal dan penempatan perabot di kapal; dan menganalisis konstruksi dinding kapal (lining), konstruksi plafon kapal (ceiling), konstruksi lantai semen, konstruksi sistem insulasi, desain modeling 3D perabot kapal, dan modeling ruangan interior kapal",
+          "butir_kompetensi": [
+            "Menerapkan cara menggambar penataan ruang akomodasi kapal dan penempatan perabot di kapal.",
+            "menganalisis konstruksi dinding kapal (lining), konstruksi plafon kapal (ceiling), konstruksi lantai semen, konstruksi sistem insulasi, desain modeling 3D perabot kapal, dan modeling ruangan interior kapal."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Pengoperasian mesin kerja kayu",
+          "halaman": [
+            762
+          ],
+          "deskripsi_utuh": "Menerapkan pengoperasian mesin kerja kayu jinjing (portable) untuk memotong, membelah, melubang, menyerut, menggosok, dan menembak, serta pengoperasian mesin kerja kayu tetap (stasioner) untuk memotong, membelah, melubang, menyerut, menggosok; dan melakukan perawatan mesin kerja kayu.",
+          "butir_kompetensi": [
+            "Menerapkan pengoperasian mesin kerja kayu jinjing (portable) untuk memotong, membelah, melubang, menyerut, menggosok, dan menembak, serta pengoperasian mesin kerja kayu tetap (stasioner) untuk memotong, membelah, melubang, menyerut, menggosok.",
+            "melakukan perawatan mesin kerja kayu."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Pembuatan perabot dan elemen bangunan kapal",
+          "halaman": [
+            762
+          ],
+          "deskripsi_utuh": "Menerapkan bermacam-macam perabot dan elemen bangunan kapal, karakteristik dan klasifikasi bermacam-macam bahan perabot, cara membaca gambar kerja, cara mengestimasi bahan pembuatan perabot, cara menentukan konstruksi sambungan perabot dengan menelaah gambar kerja, dan cara melakukan pembuatan perabot sesuai prosedur, serta menganalisis cacat kayu akibat salah pengerjaan dan hasil pembuatan perabot.",
+          "butir_kompetensi": [
+            "Menerapkan bermacam-macam perabot dan elemen bangunan kapal, karakteristik dan klasifikasi bermacam-macam bahan perabot, cara membaca gambar kerja, cara mengestimasi bahan pembuatan perabot, cara menentukan konstruksi sambungan perabot dengan menelaah gambar kerja, dan cara melakukan pembuatan perabot sesuai prosedur, serta menganalisis cacat kayu akibat salah pengerjaan dan hasil pembuatan perabot."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Pekerjaan interior kapal",
+          "halaman": [
+            762
+          ],
+          "deskripsi_utuh": "Menerapkan layout bermacam-macam ruang akomodasi kapal, sistem pemasangan joist, bahan, gambar kerja pemasangan, serta konstruksi sistem insulasi; menerapkan jenis, konstruksi, gambar kerja konstruksi, dan pemasangan dinding (lining) interior kapal; menerapkan jenis, konstruksi, gambar kerja konstruksi, dan pemasangan plafon (ceiling) interior kapal; menerapkan jenis, konstruksi, gambar konstruksi; dan menerapkan pemasangan lantai kapal serta langkah-langkah pemasangan perabot kapal.",
+          "butir_kompetensi": [
+            "Menerapkan layout bermacam-macam ruang akomodasi kapal, sistem pemasangan joist, bahan, gambar kerja pemasangan, serta konstruksi sistem insulasi.",
+            "menerapkan jenis, konstruksi, gambar kerja konstruksi, dan pemasangan dinding (lining) interior kapal.",
+            "menerapkan jenis, konstruksi, gambar kerja konstruksi, dan pemasangan plafon (ceiling) interior kapal.",
+            "menerapkan jenis, konstruksi, gambar konstruksi.",
+            "menerapkan pemasangan lantai kapal serta langkah-langkah pemasangan perabot kapal."
+          ]
+        },
+        {
+          "kode": "6",
+          "elemen": "Pelapisan Permukaan",
+          "halaman": [
+            762,
+            763
+          ],
+          "deskripsi_utuh": "Menerapkan pekerjaan pra finishing, karakteristik bahan pelapis kayu lembaran dan teknik pemasangan pelapisan kayu jenis lembaran; memahami karakteristik bahan pelapisan kayu dengan bahan cat; dan menerapkan pekerjaan pra finishing, teknik pemasangan pelapisan kayu jenis lembaran, teknik pencampuran bahan pengecatan, prosedur pengecatan, dan fasilitas pengecatan dengan spray gun.",
+          "butir_kompetensi": [
+            "Menerapkan pekerjaan pra finishing, karakteristik bahan pelapis kayu lembaran dan teknik pemasangan pelapisan kayu jenis lembaran.",
+            "memahami karakteristik bahan pelapisan kayu dengan bahan cat.",
+            "menerapkan pekerjaan pra finishing, teknik pemasangan pelapisan kayu jenis lembaran, teknik pencampuran bahan pengecatan, prosedur pengecatan, dan fasilitas pengecatan dengan spray gun."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [
+        "Mata pelajaran Interior Kapal menggunakan pendekatan pembelajaran mendalam."
+      ],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' ditemukan pada teks mapel ini.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Kegiatan berkomunikasi dan berinteraksi dengan para alumni, mendatangkan guru tamu dari industri, mencari secara aktif informasi melalui media digital, melakukan kunjungan ke galangan kapal secara langsung untuk melihat dari dekat pekerjaan interior kapal serta melaksanakan Praktek Kerja Lapangan (PKL) merupakan nilai tambah bagi murid untuk mendapat tambahan keterampilan sesuai kompetensinya, serta dapat menambah keterampilan untuk bekerja sama dengan pihak-pihak lain Mata pelajaran ini berkontribusi dalam membentuk murid yang memiliki keahlian (hard skills), soft skills, dan berkarakter pada bidang interior kapal diharapkan mampu membangun kemampuan dasar serta karakter murid yang difokuskan pada pencapaian delapan dimensi profil lulusan yaitu Keimanan dan Ketakwaan terhadap Tuhan Yang Maha Esa, Kewargaan, Penalaran Kritis, Kreativitas, Kolaborasi, Kemandirian, Kesehatan dan Komunikasi."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 8,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Interior Kapal dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Interior Kapal.",
+          "fokus_elemen": [
+            "Pekerjaan interior kapal",
+            "Pelapisan Permukaan"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Konsep dasar perkapalan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan teori bangunan kapal, teori bangunan baru, karakteristik bahan kapal, penggunaan peralatan tangan, penggunaan peralatan tangan listrik, cara pemotongan bahan logam, pengetahuan dasar pengelasan, pengetahuan dasar kelistrikan, pengetahuan dasar kayu, dan pengetahuan dasar fiberglass."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Gambar teknik interior kapal",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan cara menggambar penataan ruang akomodasi kapal dan penempatan perabot di kapal."
+            ],
+            "merefleksi": [
+              "menganalisis konstruksi dinding kapal (lining), konstruksi plafon kapal (ceiling), konstruksi lantai semen, konstruksi sistem insulasi, desain modeling 3D perabot kapal, dan modeling ruangan interior kapal."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Pengoperasian mesin kerja kayu",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pengoperasian mesin kerja kayu jinjing (portable) untuk memotong, membelah, melubang, menyerut, menggosok, dan menembak, serta pengoperasian mesin kerja kayu tetap (stasioner) untuk memotong, membelah, melubang, menyerut, menggosok.",
+              "melakukan perawatan mesin kerja kayu."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Pembuatan perabot dan elemen bangunan kapal",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Menerapkan bermacam-macam perabot dan elemen bangunan kapal, karakteristik dan klasifikasi bermacam-macam bahan perabot, cara membaca gambar kerja, cara mengestimasi bahan pembuatan perabot, cara menentukan konstruksi sambungan perabot dengan menelaah gambar kerja, dan cara melakukan pembuatan perabot sesuai prosedur, serta menganalisis cacat kayu akibat salah pengerjaan dan hasil pembuatan perabot."
+            ],
+            "mengaplikasi": [
+              "Menerapkan bermacam-macam perabot dan elemen bangunan kapal, karakteristik dan klasifikasi bermacam-macam bahan perabot, cara membaca gambar kerja, cara mengestimasi bahan pembuatan perabot, cara menentukan konstruksi sambungan perabot dengan menelaah gambar kerja, dan cara melakukan pembuatan perabot sesuai prosedur, serta menganalisis cacat kayu akibat salah pengerjaan dan hasil pembuatan perabot."
+            ],
+            "merefleksi": [
+              "Menerapkan bermacam-macam perabot dan elemen bangunan kapal, karakteristik dan klasifikasi bermacam-macam bahan perabot, cara membaca gambar kerja, cara mengestimasi bahan pembuatan perabot, cara menentukan konstruksi sambungan perabot dengan menelaah gambar kerja, dan cara melakukan pembuatan perabot sesuai prosedur, serta menganalisis cacat kayu akibat salah pengerjaan dan hasil pembuatan perabot."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Pekerjaan interior kapal",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan layout bermacam-macam ruang akomodasi kapal, sistem pemasangan joist, bahan, gambar kerja pemasangan, serta konstruksi sistem insulasi.",
+              "menerapkan jenis, konstruksi, gambar kerja konstruksi, dan pemasangan dinding (lining) interior kapal.",
+              "menerapkan jenis, konstruksi, gambar kerja konstruksi, dan pemasangan plafon (ceiling) interior kapal.",
+              "menerapkan jenis, konstruksi, gambar konstruksi.",
+              "menerapkan pemasangan lantai kapal serta langkah-langkah pemasangan perabot kapal."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Pelapisan Permukaan",
+          "pengalaman_belajar": {
+            "memahami": [
+              "memahami karakteristik bahan pelapisan kayu dengan bahan cat."
+            ],
+            "mengaplikasi": [
+              "Menerapkan pekerjaan pra finishing, karakteristik bahan pelapis kayu lembaran dan teknik pemasangan pelapisan kayu jenis lembaran.",
+              "menerapkan pekerjaan pra finishing, teknik pemasangan pelapisan kayu jenis lembaran, teknik pencampuran bahan pengecatan, prosedur pengecatan, dan fasilitas pengecatan dengan spray gun."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Konsep dasar perkapalan",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan teori bangunan kapal, teori bangunan baru, karakteristik bahan kapal, penggunaan peralatan tangan, penggunaan peralatan tangan listrik, cara pemotongan bahan logam, pengetahuan dasar pengelasan, pengetahuan dasar kelistrikan, pengetahuan dasar kayu, dan pengetahuan dasar fiberglass."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Gambar teknik interior kapal",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "menggambar",
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan cara menggambar penataan ruang akomodasi kapal dan penempatan perabot di kapal.",
+            "menganalisis konstruksi dinding kapal (lining), konstruksi plafon kapal (ceiling), konstruksi lantai semen, konstruksi sistem insulasi, desain modeling 3D perabot kapal, dan modeling ruangan interior kapal."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Pengoperasian mesin kerja kayu",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "melakukan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pengoperasian mesin kerja kayu jinjing (portable) untuk memotong, membelah, melubang, menyerut, menggosok, dan menembak, serta pengoperasian mesin kerja kayu tetap (stasioner) untuk memotong, membelah, melubang, menyerut, menggosok.",
+            "melakukan perawatan mesin kerja kayu."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Pembuatan perabot dan elemen bangunan kapal",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "membaca",
+            "menentukan",
+            "menelaah",
+            "melakukan",
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan bermacam-macam perabot dan elemen bangunan kapal, karakteristik dan klasifikasi bermacam-macam bahan perabot, cara membaca gambar kerja, cara mengestimasi bahan pembuatan perabot, cara menentukan konstruksi sambungan perabot dengan menelaah gambar kerja, dan cara melakukan pembuatan perabot sesuai prosedur, serta menganalisis cacat kayu akibat salah pengerjaan dan hasil pembuatan perabot."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Pekerjaan interior kapal",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan layout bermacam-macam ruang akomodasi kapal, sistem pemasangan joist, bahan, gambar kerja pemasangan, serta konstruksi sistem insulasi.",
+            "menerapkan jenis, konstruksi, gambar kerja konstruksi, dan pemasangan dinding (lining) interior kapal.",
+            "menerapkan jenis, konstruksi, gambar kerja konstruksi, dan pemasangan plafon (ceiling) interior kapal.",
+            "menerapkan jenis, konstruksi, gambar konstruksi.",
+            "menerapkan pemasangan lantai kapal serta langkah-langkah pemasangan perabot kapal."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Pelapisan Permukaan",
+          "kata_kerja_operasional": [
+            "menerapkan",
+            "memahami"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pekerjaan pra finishing, karakteristik bahan pelapis kayu lembaran dan teknik pemasangan pelapisan kayu jenis lembaran.",
+            "memahami karakteristik bahan pelapisan kayu dengan bahan cat.",
+            "menerapkan pekerjaan pra finishing, teknik pemasangan pelapisan kayu jenis lembaran, teknik pencampuran bahan pengecatan, prosedur pengecatan, dan fasilitas pengecatan dengan spray gun."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,620 @@
+/* Modul 4 — Prota, Promes & KKTP (DESIGN.md 5.4 & Piagam Anti-AI-Slop) */
+
+.m4-root {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Toolbar utama dengan Segmented Switch 3 tab */
+.m4-toolbar {
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.m4-toolbar__right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Empty state bila Modul 3 belum memiliki TP */
+.m4-empty {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.m4-empty__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.m4-empty__desc {
+  margin: 0;
+  color: var(--text-secondary);
+  max-width: 660px;
+}
+
+/* Strip ringkasan horizontal berpemisah hairline (bukan card-heavy uniform grid) */
+.m4-summary-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 0;
+  overflow: hidden;
+}
+
+.m4-summary-strip--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.m4-summary-cell {
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-right: 1px solid var(--border-hairline);
+}
+
+.m4-summary-cell:last-child {
+  border-right: none;
+}
+
+.m4-summary-cell__label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.m4-summary-cell__value-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m4-summary-cell__kpi {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+.m4-summary-cell__meta {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* Panel bagian Prota */
+.m4-section {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.m4-section__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.m4-section__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.m4-section__subtitle {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.m4-prota-tfoot td {
+  background-color: var(--bg-table-header);
+  font-weight: 600;
+  color: var(--text-primary);
+  border-top: 1px solid var(--border-input);
+  border-bottom: none;
+}
+
+.m4-code-tag {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-primary);
+  background-color: var(--bg-surface-muted);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-badge);
+  padding: 2px 6px;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------------ */
+/* TAB 2: PROMES — MATRIKS BULAN × MINGGU (1–5)                       */
+/* ------------------------------------------------------------------ */
+
+.m4-promes-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.m4-promes-controls__left,
+.m4-promes-controls__right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m4-promes-legend {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 8px 12px;
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.m4-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.m4-legend-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  border: 1px solid var(--border-input);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.m4-legend-swatch--rose {
+  background-color: var(--semantic-rose-bg);
+  border-color: #EBC4C7;
+}
+
+.m4-legend-swatch--muted {
+  background-color: var(--bg-surface-muted);
+  border-color: var(--border-input);
+}
+
+.m4-legend-swatch--active {
+  background-color: var(--bg-surface-elevated);
+  border-color: var(--accent-violet-stroke);
+}
+
+.m4-promes-warning {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  background-color: var(--semantic-rose-bg);
+  border: 1px solid #EBC4C7;
+  border-radius: var(--radius-control);
+  color: var(--semantic-rose-text);
+  font-size: 12.5px;
+}
+
+.m4-promes-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-subpanel);
+  background-color: var(--bg-surface-elevated);
+}
+
+.m4-promes-table {
+  width: max-content;
+  min-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: center;
+}
+
+.m4-promes-table th,
+.m4-promes-table td {
+  border-right: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+  padding: 6px 4px;
+  font-size: 12.5px;
+}
+
+.m4-promes-table thead th {
+  background-color: var(--bg-table-header);
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.m4-promes-month-th {
+  padding: 8px 6px;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-input);
+}
+
+.m4-promes-sticky-tp {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  min-width: 220px;
+  max-width: 260px;
+  text-align: left;
+  padding: 8px 12px;
+  background-color: var(--bg-surface-elevated);
+}
+
+.m4-promes-sticky-jp {
+  position: sticky;
+  left: 220px;
+  z-index: 2;
+  min-width: 64px;
+  background-color: var(--bg-surface-elevated);
+}
+
+.m4-promes-sticky-dist {
+  position: sticky;
+  left: 284px;
+  z-index: 2;
+  min-width: 72px;
+  background-color: var(--bg-surface-elevated);
+  border-right: 1px solid var(--border-input);
+}
+
+.m4-promes-table thead .m4-promes-sticky-tp,
+.m4-promes-table thead .m4-promes-sticky-jp,
+.m4-promes-table thead .m4-promes-sticky-dist {
+  background-color: var(--bg-table-header);
+  z-index: 3;
+}
+
+.m4-promes-tp-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 3px;
+  line-height: 1.35;
+}
+
+.m4-promes-week-th {
+  min-width: 44px;
+  width: 44px;
+}
+
+.m4-promes-week-th--rose {
+  background-color: var(--semantic-rose-bg) !important;
+  color: var(--semantic-rose-text) !important;
+}
+
+.m4-promes-week-th--muted {
+  background-color: var(--bg-surface-muted) !important;
+  color: var(--text-subtle) !important;
+}
+
+/* Sel terkunci non-editable (DESIGN.md 5.4: #F2F2F2 & #FDECEC) */
+.m4-promes-cell--locked-rose {
+  background-color: #FDECEC;
+  color: #B93842;
+  cursor: not-allowed;
+  user-select: none;
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+.m4-promes-cell--locked-muted {
+  background-color: #F2F2F2;
+  color: #6C6C6C;
+  cursor: not-allowed;
+  user-select: none;
+  font-size: 10.5px;
+  font-weight: 500;
+}
+
+.m4-promes-cell--editable {
+  background-color: var(--bg-surface-elevated);
+  padding: 3px;
+}
+
+.m4-promes-cell--filled {
+  background-color: var(--accent-violet-surface);
+}
+
+.m4-promes-input {
+  width: 38px;
+  height: 28px;
+  text-align: center;
+  border: 1px solid var(--border-input);
+  border-radius: 6px;
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 0 2px;
+}
+
+.m4-promes-input:focus {
+  outline: none;
+  border-color: var(--accent-violet-cta);
+}
+
+.m4-promes-tfoot td {
+  background-color: var(--bg-table-header);
+  font-weight: 600;
+  font-size: 11.5px;
+  color: var(--text-primary);
+}
+
+.m4-promes-tfoot .m4-promes-sticky-tp,
+.m4-promes-tfoot .m4-promes-sticky-jp,
+.m4-promes-tfoot .m4-promes-sticky-dist {
+  background-color: var(--bg-table-header);
+}
+
+.m4-promes-cell--over-cap {
+  background-color: var(--semantic-rose-bg) !important;
+  color: var(--semantic-rose-text) !important;
+}
+
+.m4-dist-badge--balanced {
+  color: var(--semantic-emerald-text);
+  font-weight: 600;
+}
+
+.m4-dist-badge--under {
+  color: var(--semantic-apricot-text);
+  font-weight: 600;
+}
+
+.m4-dist-badge--over {
+  color: var(--semantic-rose-text);
+  font-weight: 600;
+}
+
+/* ------------------------------------------------------------------ */
+/* TAB 3: KKTP — SPLIT ASIMETRIS MASTER-DETAIL                        */
+/* ------------------------------------------------------------------ */
+
+.m4-kktp-layout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.m4-kktp-sidebar {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.m4-kktp-sidebar__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.m4-kktp-tp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.m4-kktp-tp-btn {
+  text-align: left;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-surface-elevated);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.m4-kktp-tp-btn:hover {
+  background-color: var(--bg-surface-muted);
+}
+
+.m4-kktp-tp-btn--active {
+  background-color: var(--accent-violet-surface);
+  border-color: var(--border-accent-soft);
+}
+
+.m4-kktp-tp-btn__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.m4-kktp-tp-btn__text {
+  font-size: 12px;
+  color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.35;
+}
+
+.m4-kktp-editor {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.m4-kktp-tp-header {
+  padding: 12px 14px;
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-subpanel);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.m4-kktp-tp-header__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m4-kktp-tp-header__kalimat {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--text-primary);
+}
+
+.m4-kktp-approach-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.m4-kktp-pills-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.m4-input,
+.m4-textarea {
+  width: 100%;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  padding: 7px 10px;
+}
+
+.m4-textarea {
+  resize: vertical;
+  min-height: 68px;
+  line-height: 1.45;
+}
+
+.m4-input:focus,
+.m4-textarea:focus {
+  outline: none;
+  border-color: var(--accent-violet-cta);
+}
+
+.m4-input--num {
+  width: 66px;
+  text-align: center;
+  padding: 6px 6px;
+}
+
+.m4-rubrik-table th {
+  vertical-align: middle;
+}
+
+.m4-rubrik-table td {
+  vertical-align: top;
+  padding: 10px;
+}
+
+.m4-interval-range {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.m4-rule-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-control);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.m4-icon-btn {
+  height: 30px;
+  padding: 0 10px;
+  border-radius: var(--radius-badge);
+  border: 1px solid var(--border-input);
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.m4-icon-btn:hover:not(:disabled) {
+  background-color: var(--semantic-rose-bg);
+  color: var(--semantic-rose-text);
+  border-color: #EBC4C7;
+}
+
+.m4-icon-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 960px) {
+  .m4-summary-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .m4-summary-cell {
+    border-right: none;
+    border-bottom: 1px solid var(--border-hairline);
+  }
+
+  .m4-summary-cell:last-child {
+    border-bottom: none;
+  }
+
+  .m4-kktp-layout {
+    grid-template-columns: 1fr;
+  }
+}

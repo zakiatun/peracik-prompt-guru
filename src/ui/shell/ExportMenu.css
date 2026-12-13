@@ -1,0 +1,213 @@
+.export-menu-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.export-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  width: 320px;
+  max-height: calc(100vh - 80px);
+  overflow-y: auto;
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-panel);
+  z-index: 1000;
+  padding: 6px;
+}
+
+.export-dropdown__group {
+  padding: 4px 0;
+}
+
+.export-dropdown__group + .export-dropdown__group {
+  border-top: 1px solid var(--border-hairline);
+  margin-top: 4px;
+  padding-top: 8px;
+}
+
+.export-dropdown__label {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 2px 8px 6px;
+}
+
+.export-dropdown__item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 7px 10px;
+  border: none;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.12s ease;
+}
+
+.export-dropdown__item:hover:not(:disabled) {
+  background-color: var(--accent-violet-soft);
+}
+
+.export-dropdown__item:disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+}
+
+.export-dropdown__item-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 8px;
+}
+
+.export-dropdown__item-sub {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+/* Toast notifikasi singkat (flat hairline, tanpa blur/shadow tebal) */
+.export-toast {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  max-width: 440px;
+  padding: 10px 14px;
+  border-radius: var(--radius-subpanel);
+  border: 1px solid var(--border-control);
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  font-size: 12.5px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 1100;
+}
+
+.export-toast--ok {
+  border-color: var(--semantic-emerald-text);
+  background-color: var(--semantic-emerald-bg);
+  color: var(--semantic-emerald-text);
+}
+
+.export-toast--warn {
+  border-color: var(--semantic-apricot-text);
+  background-color: var(--semantic-apricot-bg);
+  color: var(--semantic-apricot-text);
+}
+
+.export-toast--error {
+  border-color: var(--semantic-rose-text);
+  background-color: var(--semantic-rose-bg);
+  color: var(--semantic-rose-text);
+}
+
+/* Modal dialog konfirmasi lembut (JP warning & PID Validator) */
+.export-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(27, 27, 27, 0.36);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1200;
+}
+
+.export-modal {
+  width: 100%;
+  max-width: 540px;
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-panel);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.export-modal__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.export-modal__title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.export-modal__desc {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.export-modal__list {
+  margin: 0;
+  padding: 10px 14px 10px 26px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-subpanel);
+  font-size: 12.5px;
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.export-modal__check-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.export-modal__check-item {
+  padding: 8px 10px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-surface);
+  font-size: 12.5px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.export-modal__check-item--pass {
+  border-color: var(--semantic-emerald-bg);
+}
+
+.export-modal__check-item--fail {
+  border-color: var(--semantic-rose-bg);
+  background-color: var(--semantic-rose-bg);
+}
+
+.export-modal__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border-hairline);
+}

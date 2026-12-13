@@ -1,0 +1,439 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.17",
+    "mata_pelajaran": "Teknik Sepeda Motor",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      652,
+      656
+    ],
+    "halaman_fase": [
+      655,
+      656
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.513977+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Mata pelajaran Teknik Sepeda Motor merupakan ilmu pengetahuan dan keterampilan untuk membekali murid dengan kompetensi-kompetensi dalam penguasaan keahlian teknik sepeda motor. Teknologi otomotif terus berkembang layaknya teknologi lainnya seperti teknologi digital atau teknologi informasi dan komunikasi. Teknik sepeda motor berkembang seiring dengan peningkatan kebutuhan masyarakat terhadap kendaraan bermotor. Pada perkembangannya, teknik sepeda motor menjadi semakin canggih dengan teknologi yang berkaitan dengan otomotif. Mata pelajaran Teknik Sepeda Motor berada pada Fase F untuk SMK. Materi dan capaian kompetensi pada mata pelajaran ini merujuk pada Kepmenaker RI Nomor 147 Tahun 2019 tentang Penetapan SKKNI Kategori Perdagangan Besar dan Eceran; Reparasi dan Perawatan Mobil dan Sepeda Motor Golongan Pokok Perdagangan Reparasi dan Perawatan Mobil dan Sepeda Motor Bidang Teknik Sepeda motor, dengan mempertimbangkan deskriptor jenjang kualifikasi level 2 pada KKNI.\n\nMata pelajaran ini diharapkan akan memampukan murid untuk melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik, sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain. Pelaksanaan pembelajaran Teknik Sepeda Motor berpusat pada murid (student-centered learning) dengan dapat menerapkan pembelajaran berbasis inkuiri (inquiry-based learning), pembelajaran berbasis masalah (problem-based learning), pembelajaran berbasis projek (project-based learning), teaching factory, kunjungan serta praktik langsung di dunia atau metode lain yang relevan dalam rangka mewujudkan delapan dimensi profil lulusan yang terdiri atas keimanan dan ketakwaan terhadap Tuhan YME, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, serta komunikasi.",
+      "paragraf": [
+        "Mata pelajaran Teknik Sepeda Motor merupakan ilmu pengetahuan dan keterampilan untuk membekali murid dengan kompetensi-kompetensi dalam penguasaan keahlian teknik sepeda motor. Teknologi otomotif terus berkembang layaknya teknologi lainnya seperti teknologi digital atau teknologi informasi dan komunikasi. Teknik sepeda motor berkembang seiring dengan peningkatan kebutuhan masyarakat terhadap kendaraan bermotor. Pada perkembangannya, teknik sepeda motor menjadi semakin canggih dengan teknologi yang berkaitan dengan otomotif. Mata pelajaran Teknik Sepeda Motor berada pada Fase F untuk SMK. Materi dan capaian kompetensi pada mata pelajaran ini merujuk pada Kepmenaker RI Nomor 147 Tahun 2019 tentang Penetapan SKKNI Kategori Perdagangan Besar dan Eceran; Reparasi dan Perawatan Mobil dan Sepeda Motor Golongan Pokok Perdagangan Reparasi dan Perawatan Mobil dan Sepeda Motor Bidang Teknik Sepeda motor, dengan mempertimbangkan deskriptor jenjang kualifikasi level 2 pada KKNI.",
+        "Mata pelajaran ini diharapkan akan memampukan murid untuk melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik, sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan bertanggung jawab pada pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain. Pelaksanaan pembelajaran Teknik Sepeda Motor berpusat pada murid (student-centered learning) dengan dapat menerapkan pembelajaran berbasis inkuiri (inquiry-based learning), pembelajaran berbasis masalah (problem-based learning), pembelajaran berbasis projek (project-based learning), teaching factory, kunjungan serta praktik langsung di dunia atau metode lain yang relevan dalam rangka mewujudkan delapan dimensi profil lulusan yang terdiri atas keimanan dan ketakwaan terhadap Tuhan YME, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, serta komunikasi."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Teknik Sepeda Motor bertujuan membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menerapkan teknik perawatan dan perbaikan engine sepeda motor;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan teknik perawatan dan perbaikan sasis sepeda motor;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan teknik perawatan dan perbaikan sistem pemindah tenaga sepeda motor;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan teknik perawatan dan perbaikan kelistrikan sepeda motor;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan teknik perawatan dan perbaikan sepeda motor listrik dan hybrid;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menerapkan teknik perawatan dan perbaikan engine management system sepeda motor;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "menerapkan teknik pengelolaan bengkel dan berwirausaha di bidang sepeda motor;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 8,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 9,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Pada dasarnya mata pelajaran Teknik Sepeda Motor berfokus pada kompetensi tingkat menengah dan lanjutan yang wajib dimiliki oleh seorang teknisi sepeda motor sesuai dengan perkembangan teknologi dan dunia kerja. Lingkup Teknik Sepeda Motor adalah segala hal yang terkait dengan proses penggunaan, perawatan (termasuk pemeriksaan dan penyetelan), analisis kerusakan, dan perbaikan alat transportasi kendaraan roda dua sesuai dengan teknologi yang berkembang. Mata pelajaran ini membekali murid untuk bekerja, berwirausaha, dan melanjutkan studi tentang teknik sepeda motor. Elemen dan deskripsi elemen mata pelajaran teknik sepeda motor adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Perawatan dan perbaikan engine sepeda motor",
+          "deskripsi": "Meliputi perawatan dan perbaikan mekanisme katup dan blok silinder, sistem pelumasan, sistem pendinginan, sistem bahan bakar dan sistem gas buang pada engine sepeda motor."
+        },
+        {
+          "elemen": "Perawatan dan perbaikan sasis sepeda motor",
+          "deskripsi": "Meliputi perawatan dan perbaikan sistem rem, sistem suspensi, sistem kemudi dan rangka pada sasis sepeda motor."
+        },
+        {
+          "elemen": "Perawatan dan perbaikan sistem pemindah tenaga sepeda",
+          "deskripsi": "Motor Meliputi perawatan dan perbaikan sistem kopling manual dan otomatis, sistem transmisi manual dan otomatis, roda, ban, dan rantai pada sistem pemindah tenaga sepeda motor."
+        },
+        {
+          "elemen": "Perawatan dan perbaikan sistem kelistrikan sepeda motor",
+          "deskripsi": "Meliputi perawatan dan perbaikan sistem penerangan, sistem instrumen dan sinyal, sistem starter, sistem pengapian, dan sistem pengisian pada sistem kelistrikan sepeda motor."
+        },
+        {
+          "elemen": "Perawatan dan perbaikan sepeda motor listrik dan hybrid",
+          "deskripsi": "Meliputi perawatan dan perbaikan komponen sepeda motor listrik, sistem controller, Brushless Direct Current (BLDC) dan baterai pada sepeda motor listrik dan hybrid. Perawatan dan Perbaikan Engine Meliputi perawatan dan perbaikan sistem injeksi dan sistem pengamanan Management System Sepeda Motor pada engine management system (EMS) sepeda motor."
+        },
+        {
+          "elemen": "Pengelolaan bengkel sepeda motor",
+          "deskripsi": "Meliputi Keselamatan dan Kesehatan Kerja dan Lingkungan Hidup (K3LH) dan manajemen bengkel sepeda motor."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Perawatan dan perbaikan engine sepeda motor",
+          "halaman": [
+            655
+          ],
+          "deskripsi_utuh": "Menerapkan perawatan dan perbaikan mekanisme katup, sistem pelumasan, sistem pendinginan, sistem gas buang, dan sistem bahan bakar pada engine sepeda motor.",
+          "butir_kompetensi": [
+            "Menerapkan perawatan dan perbaikan mekanisme katup, sistem pelumasan, sistem pendinginan, sistem gas buang, dan sistem bahan bakar pada engine sepeda motor."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Perawatan dan perbaikan sasis sepeda motor",
+          "halaman": [
+            655
+          ],
+          "deskripsi_utuh": "Menerapkan perawatan dan perbaikan sistem rem, sistem suspensi, sistem kemudi, dan rangka pada sasis sepeda motor.",
+          "butir_kompetensi": [
+            "Menerapkan perawatan dan perbaikan sistem rem, sistem suspensi, sistem kemudi, dan rangka pada sasis sepeda motor."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Perawatan dan perbaikan sistem pemindah tenaga sepeda",
+          "halaman": [
+            655
+          ],
+          "deskripsi_utuh": "motor Menerapkan perawatan dan perbaikan sistem kopling, sistem transmisi, roda, ban, dan rantai pada sistem pemindah tenaga sepeda motor.",
+          "butir_kompetensi": [
+            "motor Menerapkan perawatan dan perbaikan sistem kopling, sistem transmisi, roda, ban, dan rantai pada sistem pemindah tenaga sepeda motor."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Perawatan dan perbaikan sistem kelistrikan sepeda motor",
+          "halaman": [
+            655
+          ],
+          "deskripsi_utuh": "Menerapkan perawatan dan perbaikan sistem penerangan, sistem instrumen dan sinyal, sistem starter, sistem pengapian, dan sistem pengisian pada sistem kelistrikan sepeda motor.",
+          "butir_kompetensi": [
+            "Menerapkan perawatan dan perbaikan sistem penerangan, sistem instrumen dan sinyal, sistem starter, sistem pengapian, dan sistem pengisian pada sistem kelistrikan sepeda motor."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Perawatan dan perbaikan sepeda motor listrik dan hybrid",
+          "halaman": [
+            655
+          ],
+          "deskripsi_utuh": "Menerapkan perawatan dan perbaikan komponen sepeda motor listrik, sistem controller, Brushless Direct Current (BLDC), dan baterai pada sepeda motor listrik dan hybrid.",
+          "butir_kompetensi": [
+            "Menerapkan perawatan dan perbaikan komponen sepeda motor listrik, sistem controller, Brushless Direct Current (BLDC), dan baterai pada sepeda motor listrik dan hybrid."
+          ]
+        },
+        {
+          "kode": "6",
+          "elemen": "Perawatan dan perbaikan engine management system",
+          "halaman": [
+            655
+          ],
+          "deskripsi_utuh": "sepeda motor Menerapkan perawatan dan perbaikan sistem injeksi dan sistem pengamanan pada engine management system (EMS) sepeda motor.",
+          "butir_kompetensi": [
+            "sepeda motor Menerapkan perawatan dan perbaikan sistem injeksi dan sistem pengamanan pada engine management system (EMS) sepeda motor."
+          ]
+        },
+        {
+          "kode": "7",
+          "elemen": "Pengelolaan bengkel sepeda motor",
+          "halaman": [
+            655,
+            656
+          ],
+          "deskripsi_utuh": "Menerapkan Keselamatan dan Kesehatan Kerja dan Lingkungan Hidup (K3LH) dan manajemen bengkel sepeda motor.",
+          "butir_kompetensi": [
+            "Menerapkan Keselamatan dan Kesehatan Kerja dan Lingkungan Hidup (K3LH) dan manajemen bengkel sepeda motor."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Pelaksanaan pembelajaran Teknik Sepeda Motor berpusat pada murid (student-centered learning) dengan dapat menerapkan pembelajaran berbasis inkuiri (inquiry-based learning), pembelajaran berbasis masalah (problem-based learning), pembelajaran berbasis projek (project-based learning), teaching factory, kunjungan serta praktik langsung di dunia atau metode lain yang relevan dalam rangka mewujudkan delapan dimensi profil lulusan yang terdiri atas keimanan dan ketakwaan terhadap Tuhan YME, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, serta komunikasi."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 9,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Teknik Sepeda Motor dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Teknik Sepeda Motor.",
+          "fokus_elemen": [
+            "Perawatan dan perbaikan engine sepeda motor",
+            "Perawatan dan perbaikan sasis sepeda motor",
+            "Perawatan dan perbaikan sistem pemindah tenaga sepeda",
+            "Perawatan dan perbaikan sistem kelistrikan sepeda motor",
+            "Perawatan dan perbaikan sepeda motor listrik dan hybrid",
+            "Pengelolaan bengkel sepeda motor"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Perawatan dan perbaikan engine sepeda motor",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perawatan dan perbaikan mekanisme katup, sistem pelumasan, sistem pendinginan, sistem gas buang, dan sistem bahan bakar pada engine sepeda motor."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Perawatan dan perbaikan sasis sepeda motor",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perawatan dan perbaikan sistem rem, sistem suspensi, sistem kemudi, dan rangka pada sasis sepeda motor."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Perawatan dan perbaikan sistem pemindah tenaga sepeda",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "motor Menerapkan perawatan dan perbaikan sistem kopling, sistem transmisi, roda, ban, dan rantai pada sistem pemindah tenaga sepeda motor."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Perawatan dan perbaikan sistem kelistrikan sepeda motor",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perawatan dan perbaikan sistem penerangan, sistem instrumen dan sinyal, sistem starter, sistem pengapian, dan sistem pengisian pada sistem kelistrikan sepeda motor."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Perawatan dan perbaikan sepeda motor listrik dan hybrid",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perawatan dan perbaikan komponen sepeda motor listrik, sistem controller, Brushless Direct Current (BLDC), dan baterai pada sepeda motor listrik dan hybrid."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Perawatan dan perbaikan engine management system",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "sepeda motor Menerapkan perawatan dan perbaikan sistem injeksi dan sistem pengamanan pada engine management system (EMS) sepeda motor."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "7",
+          "elemen": "Pengelolaan bengkel sepeda motor",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan Keselamatan dan Kesehatan Kerja dan Lingkungan Hidup (K3LH) dan manajemen bengkel sepeda motor."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Perawatan dan perbaikan engine sepeda motor",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perawatan dan perbaikan mekanisme katup, sistem pelumasan, sistem pendinginan, sistem gas buang, dan sistem bahan bakar pada engine sepeda motor."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Perawatan dan perbaikan sasis sepeda motor",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perawatan dan perbaikan sistem rem, sistem suspensi, sistem kemudi, dan rangka pada sasis sepeda motor."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Perawatan dan perbaikan sistem pemindah tenaga sepeda",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "motor Menerapkan perawatan dan perbaikan sistem kopling, sistem transmisi, roda, ban, dan rantai pada sistem pemindah tenaga sepeda motor."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Perawatan dan perbaikan sistem kelistrikan sepeda motor",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perawatan dan perbaikan sistem penerangan, sistem instrumen dan sinyal, sistem starter, sistem pengapian, dan sistem pengisian pada sistem kelistrikan sepeda motor."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Perawatan dan perbaikan sepeda motor listrik dan hybrid",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perawatan dan perbaikan komponen sepeda motor listrik, sistem controller, Brushless Direct Current (BLDC), dan baterai pada sepeda motor listrik dan hybrid."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Perawatan dan perbaikan engine management system",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "sepeda motor Menerapkan perawatan dan perbaikan sistem injeksi dan sistem pengamanan pada engine management system (EMS) sepeda motor."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "7",
+          "elemen": "Pengelolaan bengkel sepeda motor",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan Keselamatan dan Kesehatan Kerja dan Lingkungan Hidup (K3LH) dan manajemen bengkel sepeda motor."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

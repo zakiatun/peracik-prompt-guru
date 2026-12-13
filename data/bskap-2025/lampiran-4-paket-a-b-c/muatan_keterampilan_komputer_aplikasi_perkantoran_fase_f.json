@@ -1,0 +1,354 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran IV - Capaian Pembelajaran pada Program Paket A Program Paket B Program Paket C",
+    "kode_mapel": "IX",
+    "mata_pelajaran": "Muatan Keterampilan Komputer Aplikasi Perkantoran",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk kelas XI dan XII Program Paket C",
+    "halaman_mapel": [
+      1262,
+      1270
+    ],
+    "halaman_fase": [
+      1269,
+      1270
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase A",
+      "Fase B",
+      "Fase C",
+      "Fase D",
+      "Fase E",
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:39.203157+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Komputer Aplikasi Perkantoran adalah keterampilan dalam pendidikan kesetaraan untuk menjawab tuntutan dunia usaha, industri, dan dunia kerja terhadap kebutuhan sumber daya manusia yang mampu memanfaatkan teknologi informasi dan komunikasi sesuai dengan Standar Kompetensi Kerja Nasional Indonesia.\n\nMuatan Keterampilan Komputer Aplikasi Perkantoran dalam Kurikulum berada pada kelompok Pemberdayaan dan Keterampilan berbasis profil lulusan. Keterampilan Komputer Aplikasi Perkantoran dirancang untuk membekali murid agar memiliki penguasaan pengetahuan operasional yang lengkap dan kemampuan kerja. Murid mampu melakukan tugas yang berhubungan dengan administrasi perkantoran sebagai pendukung bekerja atau berwirausaha sehingga pembelajarannya dapat diintegrasikan dengan Muatan Pemberdayaan.\n\nPembelajaran Muatan Keterampilan Komputer Aplikasi Perkantoran bertujuan untuk membekali murid dengan keterampilan Komputer Aplikasi Perkantoran dan menginternalisasikan dimensi profil lulusan. Pembelajaran dalam Muatan Keterampilan Komputer Aplikasi Perkantoran dapat menggunakan model dan pendekatan pembelajaran sesuai dengan karakteristik dan kebutuhan murid.\n\nMuatan Keterampilan Komputer Aplikasi Perkantoran berkontribusi untuk membuat murid mampu mencapai delapan profil lulusan, yaitu keimanan dan ketakwaan terhadap Tuhan Yang Maha Esa, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi. Murid Pendidikan Kesetaraan termasuk anak berkebutuhan khusus(ABK) dapat menyelesaikan Capaian Pembelajaran Keterampilan Komputer Aplikasi Perkantoran melalui lintas elemen atau lintas fase sesuai dengan perkembangan individu dan kekhususannya.",
+      "paragraf": [
+        "Komputer Aplikasi Perkantoran adalah keterampilan dalam pendidikan kesetaraan untuk menjawab tuntutan dunia usaha, industri, dan dunia kerja terhadap kebutuhan sumber daya manusia yang mampu memanfaatkan teknologi informasi dan komunikasi sesuai dengan Standar Kompetensi Kerja Nasional Indonesia.",
+        "Muatan Keterampilan Komputer Aplikasi Perkantoran dalam Kurikulum berada pada kelompok Pemberdayaan dan Keterampilan berbasis profil lulusan. Keterampilan Komputer Aplikasi Perkantoran dirancang untuk membekali murid agar memiliki penguasaan pengetahuan operasional yang lengkap dan kemampuan kerja. Murid mampu melakukan tugas yang berhubungan dengan administrasi perkantoran sebagai pendukung bekerja atau berwirausaha sehingga pembelajarannya dapat diintegrasikan dengan Muatan Pemberdayaan.",
+        "Pembelajaran Muatan Keterampilan Komputer Aplikasi Perkantoran bertujuan untuk membekali murid dengan keterampilan Komputer Aplikasi Perkantoran dan menginternalisasikan dimensi profil lulusan. Pembelajaran dalam Muatan Keterampilan Komputer Aplikasi Perkantoran dapat menggunakan model dan pendekatan pembelajaran sesuai dengan karakteristik dan kebutuhan murid.",
+        "Muatan Keterampilan Komputer Aplikasi Perkantoran berkontribusi untuk membuat murid mampu mencapai delapan profil lulusan, yaitu keimanan dan ketakwaan terhadap Tuhan Yang Maha Esa, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi. Murid Pendidikan Kesetaraan termasuk anak berkebutuhan khusus(ABK) dapat menyelesaikan Capaian Pembelajaran Keterampilan Komputer Aplikasi Perkantoran melalui lintas elemen atau lintas fase sesuai dengan perkembangan individu dan kekhususannya."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Muatan Keterampilan Komputer Aplikasi Perkantoran bertujuan untuk mengantarkan murid menguasai konsep dan praktik komputer aplikasi perkantoran yaitu:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "Berpikir komputasional dalam menciptakan solusi untuk menyelesaikan persoalan secara sistematis, kritis, analitis, dan kreatif;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "Memahami ilmu pengetahuan yang mendasari komputer aplikasi perkantoran yaitu sistem komputer, aplikasi pengolah kata, aplikasi pengolah angka, aplikasi pengolah presentasi, dan aplikasi peramban internet;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "Terampil berkarya dalam pengoperasian komputer aplikasi perkantoran yaitu sistem komputer, aplikasi pengolah kata, aplikasi pengolah angka, aplikasi pengolah presentasi dan aplikasi peramban internet; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "Menunjukkan karakter baik sebagai anggota masyarakat digital sehingga mampu berkomunikasi, berkolaborasi, berkreasi, dan menggunakan komputer aplikasi perkantoran dalam kehidupan bermasyarakat baik untuk bekerja maupun berwirausaha.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Muatan Keterampilan Komputer Aplikasi Perkantoran merupakan Muatan keterampilan untuk menghasilkan seseorang yang menguasai pekerjaan di bidang komputer administrasi perkantoran. Keterampilan ini dirancang untuk membekali murid agar memiliki penguasaan pengetahuan operasional yang lengkap tentang sistem komputer, pengolah kata, pengolah angka, pengolah presentasi, dan peramban internet sehingga mampu menyelesaikan berbagai masalah dengan metode yang sesuai dalam rangka menyelesaikan pekerjaan di bidang administrasi perkantoran. Elemen Muatan Keterampilan Komputer Aplikasi Perkantoran saling terkait satu sama lain membentuk keseluruhan keterampilan komputer aplikasi perkantoran. Elemen dan deskripsi elemen mata pelajaran Muatan Keterampilan Komputer Aplikasi Perkantoran adalah sebagai berikut:",
+      "elemen": [
+        {
+          "elemen": "Sistem Komputer (SK)",
+          "deskripsi": "Pengetahuan tentang cara perangkat keras dan perangkat lunak berfungsi dan saling mendukung dalam mewujudkan suatu layanan bagi pengguna baik diluar maupun di dalam jaringan komputer/internet."
+        },
+        {
+          "elemen": "Pengolah Kata (PK)",
+          "deskripsi": "Kemampuan kerja dalam menerapkan pengoperasian perangkat lunak pengolah kata untuk membuat dokumen berupa teks dan menyisipkan berbagai bentuk huruf, simbol, dan gambar."
+        },
+        {
+          "elemen": "Pengolah Angka (PA)",
+          "deskripsi": "Kemampuan kerja dalam menerapkan pengoperasian perangkat lunak pengolah angka untuk mengolah data dengan menggunakan formula serta membuat tabel dan grafik."
+        },
+        {
+          "elemen": "Pengolah Presentasi (PP)",
+          "deskripsi": "Kemampuan kerja dalam menerapkan pengoperasian perangkat lunak pengolah presentasi untuk membuat dokumen presentasi dengan memasukkan objek-objek seperti gambar, video, dan audio agar memiliki tampilan yang menarik."
+        },
+        {
+          "elemen": "Peramban Internet (PI)",
+          "deskripsi": "Kemampuan kerja dalam menerapkan pengoperasian perangkat lunak peramban internet untuk mengelola informasi melalui internet, media sosial, serta mengirim dan menerima surat elektronik dengan lampirannya melalui internet. Capaian pembelajaran Muatan Keterampilan Komputer Aplikasi Perkantoran ini bersifat fleksibel sehingga memungkinkan murid belajar sesuai dengan tingkat usia dan kebutuhannya. Murid yang ingin meningkatkan kompetensi keterampilan dapat mengambil capaian pembelajaran pada fase yang lebih tinggi. Hal ini dapat dilakukan apabila murid telah menyelesaikan capaian pembelajaran pada fase di bawahnya. Pendidik atau satuan pendidikan dapat memfasilitasi hal tersebut. Murid yang berencana untuk mendapatkan pengakuan sertifikasi keahlian pada keterampilan yang dipilih dapat difasilitasi oleh pendidik atau satuan pendidikan setelah menyelesaikan capaian pembelajaran pada Fase F. Sertifikasi Muatan Keterampilan Komputer Aplikasi Perkantoran tidak menjadi syarat kelulusan murid di Pendidikan Kesetaraan."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk kelas XI dan XII Program Paket C",
+      "pengantar": "berikut. Pada akhir Fase F, murid memiliki kemampuan sebagai",
+      "elemen": [
+        {
+          "kode": "6.1",
+          "elemen": "Sistem Komputer (SK)",
+          "halaman": [
+            1269
+          ],
+          "deskripsi_utuh": "Mengevaluasi pemahaman substansi, referensi dan validitas data yang dimasukkan dan menampilkan pengoperasian pemutakhiran data, ancaman keamanan informasi pengguna, menyusun perangkat lunak bantu keamanan informasi. Menampilkan pengoperasian tindakan perlindungan terhadap ancaman, kejadian dan pemulihan keamanan informasi.",
+          "butir_kompetensi": [
+            "Mengevaluasi pemahaman substansi, referensi dan validitas data yang dimasukkan dan menampilkan pengoperasian pemutakhiran data, ancaman keamanan informasi pengguna, menyusun perangkat lunak bantu keamanan informasi.",
+            "Menampilkan pengoperasian tindakan perlindungan terhadap ancaman, kejadian dan pemulihan keamanan informasi."
+          ]
+        },
+        {
+          "kode": "6.2",
+          "elemen": "Pengolah Kata (PK)",
+          "halaman": [
+            1269
+          ],
+          "deskripsi_utuh": "Menampilkan pembuatan mail merge, daftar isi otomatis, referensi dokumen dan pengelolaan objek, serta pelacakan dokumen.",
+          "butir_kompetensi": [
+            "Menampilkan pembuatan mail merge, daftar isi otomatis, referensi dokumen dan pengelolaan objek, serta pelacakan dokumen."
+          ]
+        },
+        {
+          "kode": "6.3",
+          "elemen": "Pengolah Angka (PA)",
+          "halaman": [
+            1269
+          ],
+          "deskripsi_utuh": "Menampilkan penggunaan fungsi, filter, grafik/bagan, dan mengintegrasikan berkas spreadsheet (pengolah angka).",
+          "butir_kompetensi": [
+            "Menampilkan penggunaan fungsi, filter, grafik/bagan, dan mengintegrasikan berkas spreadsheet (pengolah angka)."
+          ]
+        },
+        {
+          "kode": "6.4",
+          "elemen": "Pengolah Presentasi (PP)",
+          "halaman": [
+            1269
+          ],
+          "deskripsi_utuh": "Membuat slide dengan animasi, melengkapi slide dengan fitur tambahan. Merancang template presentasi, mengelola objek dan menyesuaikan jenis berkas slide.",
+          "butir_kompetensi": [
+            "Membuat slide dengan animasi, melengkapi slide dengan fitur tambahan.",
+            "Merancang template presentasi, mengelola objek dan menyesuaikan jenis berkas slide."
+          ]
+        },
+        {
+          "kode": "6.5",
+          "elemen": "Peramban Internet (PI)",
+          "halaman": [
+            1269,
+            1270
+          ],
+          "deskripsi_utuh": "Menampilkan persiapan perangkat lunak peramban internet, pengoperasian surel dan pemilihan media sosial, pengelolaan akun di media sosial serta pengiriman informasi.",
+          "butir_kompetensi": [
+            "Menampilkan persiapan perangkat lunak peramban internet, pengoperasian surel dan pemilihan media sosial, pengelolaan akun di media sosial serta pengiriman informasi."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Muatan Keterampilan Komputer Aplikasi Perkantoran dalam Kurikulum berada pada kelompok Pemberdayaan dan Keterampilan berbasis profil lulusan.",
+          "Pembelajaran Muatan Keterampilan Komputer Aplikasi Perkantoran bertujuan untuk membekali murid dengan keterampilan Komputer Aplikasi Perkantoran dan menginternalisasikan dimensi profil lulusan.",
+          "Muatan Keterampilan Komputer Aplikasi Perkantoran berkontribusi untuk membuat murid mampu mencapai delapan profil lulusan, yaitu keimanan dan ketakwaan terhadap Tuhan Yang Maha Esa, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan, dan komunikasi."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 1,
+          "deskripsi": "Berpikir komputasional dalam menciptakan solusi untuk menyelesaikan persoalan secara sistematis, kritis, analitis, dan kreatif;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "Menunjukkan karakter baik sebagai anggota masyarakat digital sehingga mampu berkomunikasi, berkolaborasi, berkreasi, dan menggunakan komputer aplikasi perkantoran dalam kehidupan bermasyarakat baik untuk bekerja maupun berwirausaha.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Muatan Keterampilan Komputer Aplikasi Perkantoran dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "Menunjukkan karakter baik sebagai anggota masyarakat digital sehingga mampu berkomunikasi, berkolaborasi, berkreasi, dan menggunakan komputer aplikasi perkantoran dalam kehidupan bermasyarakat baik untuk bekerja maupun berwirausaha."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Muatan Keterampilan Komputer Aplikasi Perkantoran.",
+          "fokus_elemen": [
+            "Sistem Komputer (SK)",
+            "Pengolah Kata (PK)",
+            "Pengolah Angka (PA)",
+            "Pengolah Presentasi (PP)",
+            "Peramban Internet (PI)"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "6.1",
+          "elemen": "Sistem Komputer (SK)",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Menampilkan pengoperasian tindakan perlindungan terhadap ancaman, kejadian dan pemulihan keamanan informasi."
+            ],
+            "mengaplikasi": [
+              "Mengevaluasi pemahaman substansi, referensi dan validitas data yang dimasukkan dan menampilkan pengoperasian pemutakhiran data, ancaman keamanan informasi pengguna, menyusun perangkat lunak bantu keamanan informasi."
+            ],
+            "merefleksi": [
+              "Mengevaluasi pemahaman substansi, referensi dan validitas data yang dimasukkan dan menampilkan pengoperasian pemutakhiran data, ancaman keamanan informasi pengguna, menyusun perangkat lunak bantu keamanan informasi."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "6.2",
+          "elemen": "Pengolah Kata (PK)",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Menampilkan pembuatan mail merge, daftar isi otomatis, referensi dokumen dan pengelolaan objek, serta pelacakan dokumen."
+            ],
+            "mengaplikasi": [],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6.3",
+          "elemen": "Pengolah Angka (PA)",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Menampilkan penggunaan fungsi, filter, grafik/bagan, dan mengintegrasikan berkas spreadsheet (pengolah angka)."
+            ],
+            "mengaplikasi": [],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6.4",
+          "elemen": "Pengolah Presentasi (PP)",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Membuat slide dengan animasi, melengkapi slide dengan fitur tambahan.",
+              "Merancang template presentasi, mengelola objek dan menyesuaikan jenis berkas slide."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6.5",
+          "elemen": "Peramban Internet (PI)",
+          "pengalaman_belajar": {
+            "memahami": [
+              "Menampilkan persiapan perangkat lunak peramban internet, pengoperasian surel dan pemilihan media sosial, pengelolaan akun di media sosial serta pengiriman informasi."
+            ],
+            "mengaplikasi": [],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran IV hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "6.1",
+          "elemen": "Sistem Komputer (SK)",
+          "kata_kerja_operasional": [
+            "mengevaluasi",
+            "menyusun"
+          ],
+          "indikator_ketercapaian": [
+            "Mengevaluasi pemahaman substansi, referensi dan validitas data yang dimasukkan dan menampilkan pengoperasian pemutakhiran data, ancaman keamanan informasi pengguna, menyusun perangkat lunak bantu keamanan informasi.",
+            "Menampilkan pengoperasian tindakan perlindungan terhadap ancaman, kejadian dan pemulihan keamanan informasi."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6.2",
+          "elemen": "Pengolah Kata (PK)",
+          "kata_kerja_operasional": [],
+          "indikator_ketercapaian": [
+            "Menampilkan pembuatan mail merge, daftar isi otomatis, referensi dokumen dan pengelolaan objek, serta pelacakan dokumen."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6.3",
+          "elemen": "Pengolah Angka (PA)",
+          "kata_kerja_operasional": [],
+          "indikator_ketercapaian": [
+            "Menampilkan penggunaan fungsi, filter, grafik/bagan, dan mengintegrasikan berkas spreadsheet (pengolah angka)."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6.4",
+          "elemen": "Pengolah Presentasi (PP)",
+          "kata_kerja_operasional": [
+            "membuat",
+            "merancang",
+            "mengelola"
+          ],
+          "indikator_ketercapaian": [
+            "Membuat slide dengan animasi, melengkapi slide dengan fitur tambahan.",
+            "Merancang template presentasi, mengelola objek dan menyesuaikan jenis berkas slide."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Unjuk Kerja / Proyek (pembuatan representasi, diagram, produk, atau praktik)",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6.5",
+          "elemen": "Peramban Internet (PI)",
+          "kata_kerja_operasional": [],
+          "indikator_ketercapaian": [
+            "Menampilkan persiapan perangkat lunak peramban internet, pengoperasian surel dan pemilihan media sosial, pengelolaan akun di media sosial serta pengiriman informasi."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

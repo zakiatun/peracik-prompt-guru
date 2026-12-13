@@ -1,0 +1,400 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran II - Capaian Pembelajaran pada SD MI, SMP MTs, SMA MA",
+    "kode_mapel": "IV.1",
+    "mata_pelajaran": "Matematika",
+    "fase": "Fase E",
+    "target_jenjang": "Umumnya untuk Kelas X dan XI SMA/MA/SMK/MAK/Program Paket C",
+    "halaman_mapel": [
+      106,
+      120
+    ],
+    "halaman_fase": [
+      118,
+      119
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase A",
+      "Fase B",
+      "Fase C",
+      "Fase D",
+      "Fase E",
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:37.880755+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Matematika merupakan ilmu atau pengetahuan tentang belajar atau berpikir logis yang mendasari perkembangan teknologi modern dan sangat dibutuhkan dalam kehidupan manusia. Matematika berkontribusi terhadap pengembangan dan pemahaman dalam berbagai disiplin ilmu dan menjadi landasan bagi banyak inovasi saat ini maupun memberikan solusi masa depan. Matematika dipelajari bukan hanya untuk dipahami, tetapi juga berperan sebagai alat untuk membangun pemahaman, melatih cara berpikir, dan menyelesaikan masalah dalam kehidupan. Belajar matematika dapat meningkatkan kemampuan murid dalam berpikir logis, analitis, sistematis, kritis, dan kreatif. Kompetensi tersebut diperlukan agar murid memiliki kemampuan memperoleh, mengelola, dan memanfaatkan informasi untuk bertahan hidup pada keadaan yang selalu berubah, penuh dengan ketidakpastian, dan bersifat kompetitif.\n\nMata pelajaran Matematika membekali murid dengan pengetahuan dan keterampilan yang diperlukan serta kapasitas untuk berpikir logis, kritis, dan analitis sehingga mereka belajar bernalar secara bertahap untuk memahami konsep, prinsip, dan solusi dalam matematika. Proses ini juga membentuk sikap positif terhadap matematika dan menumbuhkan nilai-nilai seperti kemandirian, ketekunan, ketelitian, rasionalitas, serta kreativitas.\n\nDengan demikian, mata pelajaran matematika relevan dan berkontribusi dalam mewujudkan delapan dimensi profil lulusan, di antaranya untuk mengembangkan kompetensi penalaran kritis, kreativitas, kolaborasi, kemandirian, dan komunikasi murid. Materi pembelajaran pada mata pelajaran Matematika di setiap jenjang pendidikan dikemas melalui elemen, domain atau bidang kajian Bilangan, Aljabar, Pengukuran, Geometri, serta Analisis Data dan Peluang.",
+      "paragraf": [
+        "Matematika merupakan ilmu atau pengetahuan tentang belajar atau berpikir logis yang mendasari perkembangan teknologi modern dan sangat dibutuhkan dalam kehidupan manusia. Matematika berkontribusi terhadap pengembangan dan pemahaman dalam berbagai disiplin ilmu dan menjadi landasan bagi banyak inovasi saat ini maupun memberikan solusi masa depan. Matematika dipelajari bukan hanya untuk dipahami, tetapi juga berperan sebagai alat untuk membangun pemahaman, melatih cara berpikir, dan menyelesaikan masalah dalam kehidupan. Belajar matematika dapat meningkatkan kemampuan murid dalam berpikir logis, analitis, sistematis, kritis, dan kreatif. Kompetensi tersebut diperlukan agar murid memiliki kemampuan memperoleh, mengelola, dan memanfaatkan informasi untuk bertahan hidup pada keadaan yang selalu berubah, penuh dengan ketidakpastian, dan bersifat kompetitif.",
+        "Mata pelajaran Matematika membekali murid dengan pengetahuan dan keterampilan yang diperlukan serta kapasitas untuk berpikir logis, kritis, dan analitis sehingga mereka belajar bernalar secara bertahap untuk memahami konsep, prinsip, dan solusi dalam matematika. Proses ini juga membentuk sikap positif terhadap matematika dan menumbuhkan nilai-nilai seperti kemandirian, ketekunan, ketelitian, rasionalitas, serta kreativitas.",
+        "Dengan demikian, mata pelajaran matematika relevan dan berkontribusi dalam mewujudkan delapan dimensi profil lulusan, di antaranya untuk mengembangkan kompetensi penalaran kritis, kreativitas, kolaborasi, kemandirian, dan komunikasi murid. Materi pembelajaran pada mata pelajaran Matematika di setiap jenjang pendidikan dikemas melalui elemen, domain atau bidang kajian Bilangan, Aljabar, Pengukuran, Geometri, serta Analisis Data dan Peluang."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Matematika bertujuan untuk membekali murid agar dapat:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "memahami materi pembelajaran matematika berupa fakta, konsep, prinsip, operasi, dan relasi matematis dan mengaplikasikannya secara luwes, akurat, efisien, dan tepat dalam pemecahan masalah matematis (pemahaman matematis dan kecakapan prosedural);",
+          "fokus_kecakapan": "pemahaman matematis dan kecakapan prosedural"
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menggunakan penalaran pada pola dan sifat, melakukan manipulasi matematis dalam membuat generalisasi, menyusun bukti, atau menjelaskan gagasan dan pernyataan matematika (penalaran dan pembuktian matematis);",
+          "fokus_kecakapan": "penalaran dan pembuktian matematis"
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "memecahkan masalah yang meliputi kemampuan memahami masalah, merancang model matematis, menyelesaikan model atau menafsirkan solusi yang diperoleh (pemecahan masalah matematis);",
+          "fokus_kecakapan": "pemecahan masalah matematis"
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "mengomunikasikan gagasan dengan simbol, tabel, diagram, atau media lain untuk memperjelas keadaan atau masalah, serta menyajikan suatu situasi ke dalam simbol atau model matematis (komunikasi dan representasi matematis);",
+          "fokus_kecakapan": "komunikasi dan representasi matematis"
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "mengaitkan materi pembelajaran matematika berupa fakta, konsep, prinsip, operasi, dan relasi matematis pada suatu bidang kajian, lintas bidang kajian, lintas bidang ilmu, dan dengan kehidupan (koneksi matematis); dan",
+          "fokus_kecakapan": "koneksi matematis"
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "memiliki sikap menghargai kegunaan matematika dalam kehidupan, yaitu memiliki rasa ingin tahu, perhatian, dan minat dalam mempelajari matematika, serta sikap kreatif, sabar, mandiri, tekun, terbuka, tangguh, ulet, dan percaya diri dalam pemecahan masalah (disposisi matematis).",
+          "fokus_kecakapan": "disposisi matematis"
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Matematika diorganisasikan dalam lingkup lima elemen konten dan lima elemen proses.",
+      "pengantar_elemen_konten": "1. Elemen konten dalam mata pelajaran Matematika terkait dengan pandangan bahwa matematika sebagai materi pembelajaran (subject matter) yang harus dipahami murid. Pemahaman matematis terkait erat dengan pembentukan alur pemahaman terhadap materi pembelajaran matematika berupa fakta, konsep, prinsip, operasi, dan relasi yang bersifat formal-universal. Elemen dan deskripsi elemen konten mata pelajaran Matematika adalah sebagai berikut.",
+      "elemen_konten": [
+        {
+          "elemen": "Bilangan",
+          "deskripsi": "Bidang kajian Bilangan membahas tentang angka sebagai simbol bilangan, konsep bilangan, operasi hitung bilangan, dan relasi antara berbagai operasi hitung bilangan dalam sub-elemen representasi visual, sifat urutan, dan operasi."
+        },
+        {
+          "elemen": "Aljabar",
+          "deskripsi": "Bidang kajian Aljabar membahas tentang aljabar non-formal dalam bentuk simbol gambar sampai dengan aljabar formal dalam bentuk simbol huruf yang mewakili bilangan tertentu dalam sub-elemen persamaan dan pertidaksamaan, relasi dan pola bilangan, serta rasio dan proporsi."
+        },
+        {
+          "elemen": "Pengukuran",
+          "deskripsi": "Bidang kajian Pengukuran membahas tentang besaran-besaran pengukuran, cara mengukur besaran tertentu, dan membuktikan prinsip atau teorema terkait besaran tertentu dalam sub-elemen pengukuran besaran geometris dan non-geometris."
+        },
+        {
+          "elemen": "Geometri",
+          "deskripsi": "Bidang kajian Geometri membahas tentang berbagai bentuk bangun datar dan bangun ruang serta ciri-cirinya dalam sub-elemen geometri datar dan geometri ruang."
+        },
+        {
+          "elemen": "Analisis Data dan Peluang",
+          "deskripsi": "Bidang kajian Analisis Data dan Peluang membahas tentang pengertian data, jenis-jenis data, pengolahan data dalam berbagai bentuk representasi, dan analisis data kuantitatif terkait pemusatan dan penyebaran data serta peluang munculnya suatu data atau kejadian tertentu dalam sub-elemen data dan representasinya, serta ketidakpastian dan peluang."
+        }
+      ],
+      "pengantar_elemen_proses": "2. Elemen proses dalam mata pelajaran Matematika, terkait dengan pandangan bahwa matematika sebagai alat konseptual untuk mengkonstruksi dan merekonstruksi materi pembelajaran matematika berupa aktivitas mental yang membentuk alur berpikir dan alur pemahaman yang dapat mengembangkan kecakapan matematika berikut.",
+      "elemen_proses": [
+        {
+          "elemen": "Penalaran dan Pembuktian Matematis",
+          "deskripsi": "Penalaran terkait dengan proses penggunaan pola hubungan dalam menganalisis situasi untuk menyusun serta menyelidiki praduga. Pembuktian matematis terkait proses membuktikan kebenaran suatu prinsip, rumus, atau teorema tertentu."
+        },
+        {
+          "elemen": "Pemecahan Masalah Matematis",
+          "deskripsi": "Pemecahan masalah matematis terkait dengan proses penyelesaian masalah matematis atau masalah sehari-hari dengan cara menerapkan dan mengadaptasi berbagai strategi yang efektif. Proses ini juga mencakup konstruksi dan rekonstruksi pemahaman matematika melalui pemecahan masalah."
+        },
+        {
+          "elemen": "Komunikasi",
+          "deskripsi": "Komunikasi matematis terkait dengan pembentukan alur pemahaman materi pembelajaran matematika melalui cara mengomunikasikan pemikiran matematis menggunakan bahasa matematis yang tepat. Komunikasi matematis juga mencakup proses menganalisis dan mengevaluasi pemikiran matematis orang lain."
+        },
+        {
+          "elemen": "Representasi Matematis",
+          "deskripsi": "Representasi matematis terkait dengan proses membuat dan menggunakan simbol, tabel, diagram, atau bentuk lain untuk mengomunikasikan gagasan dan pemodelan matematika. Proses ini juga mencakup fleksibilitas dalam mengubah dari satu bentuk representasi ke bentuk representasi lainnya, dan memilih representasi yang paling sesuai untuk memecahkan masalah."
+        },
+        {
+          "elemen": "Koneksi Matematis",
+          "deskripsi": "Koneksi matematis terkait dengan proses mengaitkan antara materi pembelajaran matematika pada suatu bidang kajian, lintas bidang kajian, lintas bidang ilmu, dan dengan kehidupan."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase E",
+      "target_jenjang": "Umumnya untuk Kelas X dan XI SMA/MA/SMK/MAK/Program Paket C",
+      "pengantar": "Pada akhir Fase E, murid memiliki kemampuan sebagai berikut",
+      "elemen": [
+        {
+          "kode": "5.1",
+          "elemen": "Bilangan",
+          "halaman": [
+            118
+          ],
+          "deskripsi_utuh": "Menggeneralisasi sifat-sifat bilangan berpangkat (termasuk bilangan pangkat pecahan), dan menggunakannya untuk menyelesaikan masalah.",
+          "butir_kompetensi": [
+            "Menggeneralisasi sifat-sifat bilangan berpangkat (termasuk bilangan pangkat pecahan), dan menggunakannya untuk menyelesaikan masalah."
+          ]
+        },
+        {
+          "kode": "5.2",
+          "elemen": "Aljabar dan Fungsi",
+          "halaman": [
+            118,
+            119
+          ],
+          "deskripsi_utuh": "Menyelesaikan masalah yang berkaitan dengan sistem pertidaksamaan linear dua variabel; menyelesaikan masalah yang berkaitan dengan persamaan dan fungsi kuadrat (termasuk akar imajiner), serta persamaan eksponensial (berbasis/ bilangan pokok sama) dan fungsi eksponensial.",
+          "butir_kompetensi": [
+            "Menyelesaikan masalah yang berkaitan dengan sistem pertidaksamaan linear dua variabel.",
+            "menyelesaikan masalah yang berkaitan dengan persamaan dan fungsi kuadrat (termasuk akar imajiner), serta persamaan eksponensial (berbasis/ bilangan pokok sama) dan fungsi eksponensial."
+          ]
+        },
+        {
+          "kode": "5.3",
+          "elemen": "Geometri",
+          "halaman": [
+            119
+          ],
+          "deskripsi_utuh": "Mengaplikasikan perbandingan trigonometri (sinus, cosinus, tangen) dari sudut lancip.",
+          "butir_kompetensi": [
+            "Mengaplikasikan perbandingan trigonometri (sinus, cosinus, tangen) dari sudut lancip."
+          ]
+        },
+        {
+          "kode": "5.4",
+          "elemen": "Analisis Data dan Peluang",
+          "halaman": [
+            119
+          ],
+          "deskripsi_utuh": "Merepresentasikan dan menginterpretasi data dengan cara menentukan jangkauan kuartil dan interkuartil; membuat dan menginterpretasi diagram box plot dan menggunakannya untuk membandingkan himpunan data; menentukan dan menggunakan dari box plot, histogram dan dot plot sesuai dengan natur (karakteristik) data dan kebutuhan; menggunakan diagram pencar untuk menyelidiki dan menjelaskan hubungan antara dua variabel numerik/kuantitatif (termasuk salah satunya variabel bebas berupa waktu); serta mengevaluasi laporan statistika di media berdasarkan tampilan, statistika dan representasi data, termasuk yang disajikan dalam bentuk matriks.",
+          "butir_kompetensi": [
+            "Merepresentasikan dan menginterpretasi data dengan cara menentukan jangkauan kuartil dan interkuartil.",
+            "membuat dan menginterpretasi diagram box plot dan menggunakannya untuk membandingkan himpunan data.",
+            "menentukan dan menggunakan dari box plot, histogram dan dot plot sesuai dengan natur (karakteristik) data dan kebutuhan.",
+            "menggunakan diagram pencar untuk menyelidiki dan menjelaskan hubungan antara dua variabel numerik/kuantitatif (termasuk salah satunya variabel bebas berupa waktu).",
+            "mengevaluasi laporan statistika di media berdasarkan tampilan, statistika dan representasi data, termasuk yang disajikan dalam bentuk matriks."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Dengan demikian, mata pelajaran matematika relevan dan berkontribusi dalam mewujudkan delapan dimensi profil lulusan, di antaranya untuk mengembangkan kompetensi penalaran kritis, kreativitas, kolaborasi, kemandirian, dan komunikasi murid."
+        ]
+      },
+      "elemen_proses_pendukung": [
+        {
+          "elemen": "Penalaran dan Pembuktian Matematis",
+          "deskripsi": "Penalaran terkait dengan proses penggunaan pola hubungan dalam menganalisis situasi untuk menyusun serta menyelidiki praduga. Pembuktian matematis terkait proses membuktikan kebenaran suatu prinsip, rumus, atau teorema tertentu."
+        },
+        {
+          "elemen": "Pemecahan Masalah Matematis",
+          "deskripsi": "Pemecahan masalah matematis terkait dengan proses penyelesaian masalah matematis atau masalah sehari-hari dengan cara menerapkan dan mengadaptasi berbagai strategi yang efektif. Proses ini juga mencakup konstruksi dan rekonstruksi pemahaman matematika melalui pemecahan masalah."
+        },
+        {
+          "elemen": "Komunikasi",
+          "deskripsi": "Komunikasi matematis terkait dengan pembentukan alur pemahaman materi pembelajaran matematika melalui cara mengomunikasikan pemikiran matematis menggunakan bahasa matematis yang tepat. Komunikasi matematis juga mencakup proses menganalisis dan mengevaluasi pemikiran matematis orang lain."
+        },
+        {
+          "elemen": "Representasi Matematis",
+          "deskripsi": "Representasi matematis terkait dengan proses membuat dan menggunakan simbol, tabel, diagram, atau bentuk lain untuk mengomunikasikan gagasan dan pemodelan matematika. Proses ini juga mencakup fleksibilitas dalam mengubah dari satu bentuk representasi ke bentuk representasi lainnya, dan memilih representasi yang paling sesuai untuk memecahkan masalah."
+        },
+        {
+          "elemen": "Koneksi Matematis",
+          "deskripsi": "Koneksi matematis terkait dengan proses mengaitkan antara materi pembelajaran matematika pada suatu bidang kajian, lintas bidang kajian, lintas bidang ilmu, dan dengan kehidupan."
+        }
+      ],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 5,
+          "deskripsi": "mengaitkan materi pembelajaran matematika berupa fakta, konsep, prinsip, operasi, dan relasi matematis pada suatu bidang kajian, lintas bidang kajian, lintas bidang ilmu, dan dengan kehidupan (koneksi matematis); dan",
+          "fokus_kecakapan": "koneksi matematis"
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "memiliki sikap menghargai kegunaan matematika dalam kehidupan, yaitu memiliki rasa ingin tahu, perhatian, dan minat dalam mempelajari matematika, serta sikap kreatif, sabar, mandiri, tekun, terbuka, tangguh, ulet, dan percaya diri dalam pemecahan masalah (disposisi matematis).",
+          "fokus_kecakapan": "disposisi matematis"
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Disposisi matematis (rasa ingin tahu, sabar, mandiri, tekun, terbuka, tangguh, ulet, percaya diri) & refleksi proses berpikir.",
+          "fokus_mapel": [
+            "memiliki sikap menghargai kegunaan matematika dalam kehidupan, yaitu memiliki rasa ingin tahu, perhatian, dan minat dalam mempelajari matematika, serta sikap kreatif, sabar, mandiri, tekun, terbuka, tangguh, ulet, dan percaya diri dalam pemecahan masalah (disposisi matematis)."
+          ]
+        },
+        "bermakna": {
+          "jangkar_pdf": "Koneksi matematis lintas bidang kajian, lintas bidang ilmu, dan konteks kehidupan nyata (termasuk literasi finansial & interpretasi data).",
+          "fokus_mapel": [
+            "mengaitkan materi pembelajaran matematika berupa fakta, konsep, prinsip, operasi, dan relasi matematis pada suatu bidang kajian, lintas bidang kajian, lintas bidang ilmu, dan dengan kehidupan (koneksi matematis); dan"
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Eksplorasi pola, visualisasi benda konkret/jaring-jaring/transformasi, serta pemecahan masalah menantang yang membangun sikap positif terhadap matematika.",
+          "fokus_elemen_proses": [
+            "Penalaran dan Pembuktian Matematis",
+            "Pemecahan Masalah Matematis",
+            "Komunikasi",
+            "Representasi Matematis",
+            "Koneksi Matematis"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "5.1",
+          "elemen": "Bilangan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menggeneralisasi sifat-sifat bilangan berpangkat (termasuk bilangan pangkat pecahan), dan menggunakannya untuk menyelesaikan masalah."
+            ],
+            "merefleksi": [
+              "Menggeneralisasi sifat-sifat bilangan berpangkat (termasuk bilangan pangkat pecahan), dan menggunakannya untuk menyelesaikan masalah."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "5.2",
+          "elemen": "Aljabar dan Fungsi",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menyelesaikan masalah yang berkaitan dengan sistem pertidaksamaan linear dua variabel.",
+              "menyelesaikan masalah yang berkaitan dengan persamaan dan fungsi kuadrat (termasuk akar imajiner), serta persamaan eksponensial (berbasis/ bilangan pokok sama) dan fungsi eksponensial."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "5.3",
+          "elemen": "Geometri",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Mengaplikasikan perbandingan trigonometri (sinus, cosinus, tangen) dari sudut lancip."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "5.4",
+          "elemen": "Analisis Data dan Peluang",
+          "pengalaman_belajar": {
+            "memahami": [
+              "membuat dan menginterpretasi diagram box plot dan menggunakannya untuk membandingkan himpunan data.",
+              "menggunakan diagram pencar untuk menyelidiki dan menjelaskan hubungan antara dua variabel numerik/kuantitatif (termasuk salah satunya variabel bebas berupa waktu)."
+            ],
+            "mengaplikasi": [
+              "Merepresentasikan dan menginterpretasi data dengan cara menentukan jangkauan kuartil dan interkuartil.",
+              "membuat dan menginterpretasi diagram box plot dan menggunakannya untuk membandingkan himpunan data.",
+              "menentukan dan menggunakan dari box plot, histogram dan dot plot sesuai dengan natur (karakteristik) data dan kebutuhan.",
+              "menggunakan diagram pencar untuk menyelidiki dan menjelaskan hubungan antara dua variabel numerik/kuantitatif (termasuk salah satunya variabel bebas berupa waktu)."
+            ],
+            "merefleksi": [
+              "Merepresentasikan dan menginterpretasi data dengan cara menentukan jangkauan kuartil dan interkuartil.",
+              "membuat dan menginterpretasi diagram box plot dan menggunakannya untuk membandingkan himpunan data.",
+              "menggunakan diagram pencar untuk menyelidiki dan menjelaskan hubungan antara dua variabel numerik/kuantitatif (termasuk salah satunya variabel bebas berupa waktu).",
+              "mengevaluasi laporan statistika di media berdasarkan tampilan, statistika dan representasi data, termasuk yang disajikan dalam bentuk matriks."
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran II hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "5.1",
+          "elemen": "Bilangan",
+          "kata_kerja_operasional": [
+            "menggeneralisasi",
+            "menyelesaikan"
+          ],
+          "indikator_ketercapaian": [
+            "Menggeneralisasi sifat-sifat bilangan berpangkat (termasuk bilangan pangkat pecahan), dan menggunakannya untuk menyelesaikan masalah."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5.2",
+          "elemen": "Aljabar dan Fungsi",
+          "kata_kerja_operasional": [
+            "menyelesaikan"
+          ],
+          "indikator_ketercapaian": [
+            "Menyelesaikan masalah yang berkaitan dengan sistem pertidaksamaan linear dua variabel.",
+            "menyelesaikan masalah yang berkaitan dengan persamaan dan fungsi kuadrat (termasuk akar imajiner), serta persamaan eksponensial (berbasis/ bilangan pokok sama) dan fungsi eksponensial."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5.3",
+          "elemen": "Geometri",
+          "kata_kerja_operasional": [
+            "mengaplikasikan"
+          ],
+          "indikator_ketercapaian": [
+            "Mengaplikasikan perbandingan trigonometri (sinus, cosinus, tangen) dari sudut lancip."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5.4",
+          "elemen": "Analisis Data dan Peluang",
+          "kata_kerja_operasional": [
+            "menginterpretasi",
+            "menentukan",
+            "membuat",
+            "membandingkan",
+            "menggunakan",
+            "menyelidiki",
+            "menjelaskan",
+            "mengevaluasi"
+          ],
+          "indikator_ketercapaian": [
+            "Merepresentasikan dan menginterpretasi data dengan cara menentukan jangkauan kuartil dan interkuartil.",
+            "membuat dan menginterpretasi diagram box plot dan menggunakannya untuk membandingkan himpunan data.",
+            "menentukan dan menggunakan dari box plot, histogram dan dot plot sesuai dengan natur (karakteristik) data dan kebutuhan.",
+            "menggunakan diagram pencar untuk menyelidiki dan menjelaskan hubungan antara dua variabel numerik/kuantitatif (termasuk salah satunya variabel bebas berupa waktu).",
+            "mengevaluasi laporan statistika di media berdasarkan tampilan, statistika dan representasi data, termasuk yang disajikan dalam bentuk matriks."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Unjuk Kerja / Proyek (pembuatan representasi, diagram, produk, atau praktik)",
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.87",
+    "mata_pelajaran": "Mekanisasi Pertanian",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      974,
+      978
+    ],
+    "halaman_fase": [
+      977,
+      978
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.853877+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Mata pelajaran Mekanisasi Pertanian merupakan mata pelajaran kejuruan yang dipelajari di Fase F. Mata pelajaran ini berkontribusi dalam membentuk murid memiliki keahlian pada bidang agribisnis dan agroteknologi, meningkatkan keimanan dan ketakwaan kepada Tuhan Yang Maha Esa, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan dan komunikasi untuk memberikan solusi permasalahan terkait mekanisasi pertanian secara khusus, serta permasalahan kehidupan sesuai dengan delapan dimensi profil lulusan. Pelaksanaan pembelajaran mata pelajaran ini dapat menggunakan model pembelajaran berbasis projek (project-based learning), pembelajaran berbasis penemuan (discovery learning), pembelajaran berbasis masalah (problem-based learning), atau pembelajaran berbasis inkuiri (inquiry based learning), serta metode pembelajaran lain, seperti ceramah, tanya jawab, diskusi, observasi, dan peragaan atau demonstrasi yang dipilih berdasarkan karakteristik materi dan tujuan pembelajaran.\n\nMateri dan capaian kompetensi pada mata pelajaran ini merujuk pada Kepmenaker RI Nomor 217 Tahun 2016 tentang Penetapan SKKNI Kategori Pertanian, Perhutanan dan Perikanan Golongan Pokok Pertanian Tanaman, Peternakan, Perburuan dan Kegiatan YBDI Bidang Alat dan Mesin Pertanian serta Standar Kompetensi Nasional Bidang Keahlian Mekanisasi Pertanian Tahun 2003 dengan mempertimbangkan deskriptor jenjang kualifikasi 2 pada KKNI. Mata pelajaran ini diharapkan akan memampukan murid untuk: (1) melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan (3) mempertanggungjawabkan pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain.",
+      "paragraf": [
+        "Mata pelajaran Mekanisasi Pertanian merupakan mata pelajaran kejuruan yang dipelajari di Fase F. Mata pelajaran ini berkontribusi dalam membentuk murid memiliki keahlian pada bidang agribisnis dan agroteknologi, meningkatkan keimanan dan ketakwaan kepada Tuhan Yang Maha Esa, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan dan komunikasi untuk memberikan solusi permasalahan terkait mekanisasi pertanian secara khusus, serta permasalahan kehidupan sesuai dengan delapan dimensi profil lulusan. Pelaksanaan pembelajaran mata pelajaran ini dapat menggunakan model pembelajaran berbasis projek (project-based learning), pembelajaran berbasis penemuan (discovery learning), pembelajaran berbasis masalah (problem-based learning), atau pembelajaran berbasis inkuiri (inquiry based learning), serta metode pembelajaran lain, seperti ceramah, tanya jawab, diskusi, observasi, dan peragaan atau demonstrasi yang dipilih berdasarkan karakteristik materi dan tujuan pembelajaran.",
+        "Materi dan capaian kompetensi pada mata pelajaran ini merujuk pada Kepmenaker RI Nomor 217 Tahun 2016 tentang Penetapan SKKNI Kategori Pertanian, Perhutanan dan Perikanan Golongan Pokok Pertanian Tanaman, Peternakan, Perburuan dan Kegiatan YBDI Bidang Alat dan Mesin Pertanian serta Standar Kompetensi Nasional Bidang Keahlian Mekanisasi Pertanian Tahun 2003 dengan mempertimbangkan deskriptor jenjang kualifikasi 2 pada KKNI. Mata pelajaran ini diharapkan akan memampukan murid untuk: (1) melaksanakan tugas spesifik dengan menggunakan alat, informasi, dan prosedur kerja yang lazim dilakukan, serta menunjukkan kinerja dengan mutu yang terukur di bawah pengawasan; (2) menguasai pengetahuan operasional dasar dan pengetahuan faktual bidang kerja yang spesifik sehingga mampu memilih penyelesaian yang tersedia terhadap masalah yang lazim timbul; dan (3) mempertanggungjawabkan pekerjaan sendiri dan dapat diberi tanggung jawab membimbing orang lain."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Mekanisasi Pertanian bertujuan membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menerapkan pengoperasian, perawatan dan perbaikan alat mesin budidaya pertanian;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menerapkan pengoperasian, perawatan dan perbaikan alat mesin pasca panen;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan penggunaan, perawatan alat pengukuran dan pemetaan lahan pertanian;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan teknik irigasi dan drainase;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan pekerjaan workshop alat mesin pertanian;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menerapkan konstruksi bangunan pertanian dan elektrikal;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 8,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Mata pelajaran Mekanisasi Pertanian berisi materi pembelajaran tentang kompetensi lanjut dari dasar mekanisasi pertanian. Mata pelajaran ini membekali murid untuk bekerja, berwirausaha, dan melanjutkan studi yang relevan dengan Mekanisasi Pertanian. Elemen dan deskripsi elemen mata pelajaran Mekanisasi Pertanian adalah sebagai berikut. Alat Mesin Budidaya Pertanian Meliputi penerapan pengoperasian, perawatan, dan perbaikan alat mesin budidaya pertanian secara konvensional dan/atau modern.",
+      "elemen": [
+        {
+          "elemen": "Alat mesin pasca panen hasil pertanian",
+          "deskripsi": "Meliputi penerapan pengoperasian, perawatan, dan perbaikan alat mesin pasca panen hasil pertanian secara konvensional dan/atau modern."
+        },
+        {
+          "elemen": "Pengukuran dan pemetaan lahan pertanian",
+          "deskripsi": "Meliputi penerapan komunikasi efektif, penggunaan peralatan pengukuran lahan dan pemetaan lahan pertanian, perawatan peralatan pengukuran dan pemetaan lahan pertanian secara non digital dan/atau digital."
+        },
+        {
+          "elemen": "Irigasi dan drainase",
+          "deskripsi": "Meliputi menjelaskan hubungan air, tanah dan tanaman, kebutuhan air, serta penerapan sistem irigasi, pompa, dan sistem drainase secara konvensional dan/atau modern."
+        },
+        {
+          "elemen": "Workshop alat mesin pertanian",
+          "deskripsi": "Meliputi penerapan pengoperasian, perawatan, dan perbaikan alat perkakas tangan dan alat bertenaga serta rancang bangun teknologi tepat guna."
+        },
+        {
+          "elemen": "Konstruksi bangunan pertanian dan elektrikal",
+          "deskripsi": "Meliputi penerapan rancang bangun konstruksi, teknik instalasi cahaya/ penerangan, dan instalasi tenaga motor penggerak serta sensor elektronik."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Alat mesin budi daya pertanian",
+          "halaman": [
+            977
+          ],
+          "deskripsi_utuh": "Menerapkan pengoperasian, perawatan, dan perbaikan alat mesin budidaya secara konvensional dan/atau modern.",
+          "butir_kompetensi": [
+            "Menerapkan pengoperasian, perawatan, dan perbaikan alat mesin budidaya secara konvensional dan/atau modern."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Alat mesin pasca panen hasil pertanian",
+          "halaman": [
+            977
+          ],
+          "deskripsi_utuh": "Menerapkan pengoperasian, perawatan, dan perbaikan alat mesin pasca panen hasil pertanian secara konvensional dan/atau modern.",
+          "butir_kompetensi": [
+            "Menerapkan pengoperasian, perawatan, dan perbaikan alat mesin pasca panen hasil pertanian secara konvensional dan/atau modern."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Pengukuran dan pemetaan lahan pertanian",
+          "halaman": [
+            977
+          ],
+          "deskripsi_utuh": "Menerapkan komunikasi efektif, penggunaan alat pengukuran dan pemetaan lahan pertanian, perawatan alat pengukuran dan pemetaan lahan pertanian secara non digital dan/atau digital; mendokumentasikan serta mengomunikasikan kegiatan pengukuran dan pemetaan lahan di lahan pertanian yang sebenarnya baik secara mandiri dan/atau kolaboratif.",
+          "butir_kompetensi": [
+            "Menerapkan komunikasi efektif, penggunaan alat pengukuran dan pemetaan lahan pertanian, perawatan alat pengukuran dan pemetaan lahan pertanian secara non digital dan/atau digital.",
+            "mendokumentasikan serta mengomunikasikan kegiatan pengukuran dan pemetaan lahan di lahan pertanian yang sebenarnya baik secara mandiri dan/atau kolaboratif."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Irigasi dan drainase",
+          "halaman": [
+            977
+          ],
+          "deskripsi_utuh": "Menganalisis hubungan air, tanah dan tanaman serta menerapkan perhitungan kebutuhan air, sistem irigasi, pompa, serta sistem drainase secara konvensional dan/atau modern.",
+          "butir_kompetensi": [
+            "Menganalisis hubungan air, tanah dan tanaman serta menerapkan perhitungan kebutuhan air, sistem irigasi, pompa, serta sistem drainase secara konvensional dan/atau modern."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Workshop alat mesin pertanian",
+          "halaman": [
+            977,
+            978
+          ],
+          "deskripsi_utuh": "Menerapkan pengoperasian, perawatan, dan perbaikan alat perkakas tangan dan alat bertenaga serta menerapkan rancang bangun teknologi tepat guna.",
+          "butir_kompetensi": [
+            "Menerapkan pengoperasian, perawatan, dan perbaikan alat perkakas tangan dan alat bertenaga serta menerapkan rancang bangun teknologi tepat guna."
+          ]
+        },
+        {
+          "kode": "6",
+          "elemen": "Konstruksi bangunan pertanian dan elektrikal",
+          "halaman": [
+            978
+          ],
+          "deskripsi_utuh": "Menerapkan rancang bangun konstruksi bangunan pertanian, instalasi penerangan, instalasi tenaga motor dan/atau sensor elektronik dalam kegiatan pertanian.",
+          "butir_kompetensi": [
+            "Menerapkan rancang bangun konstruksi bangunan pertanian, instalasi penerangan, instalasi tenaga motor dan/atau sensor elektronik dalam kegiatan pertanian."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Mata pelajaran ini berkontribusi dalam membentuk murid memiliki keahlian pada bidang agribisnis dan agroteknologi, meningkatkan keimanan dan ketakwaan kepada Tuhan Yang Maha Esa, kewargaan, penalaran kritis, kreativitas, kolaborasi, kemandirian, kesehatan dan komunikasi untuk memberikan solusi permasalahan terkait mekanisasi pertanian secara khusus, serta permasalahan kehidupan sesuai dengan delapan dimensi profil lulusan."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 8,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Mekanisasi Pertanian dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Mekanisasi Pertanian.",
+          "fokus_elemen": [
+            "Alat mesin pasca panen hasil pertanian",
+            "Pengukuran dan pemetaan lahan pertanian",
+            "Irigasi dan drainase",
+            "Workshop alat mesin pertanian",
+            "Konstruksi bangunan pertanian dan elektrikal"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Alat mesin budi daya pertanian",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pengoperasian, perawatan, dan perbaikan alat mesin budidaya secara konvensional dan/atau modern."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Alat mesin pasca panen hasil pertanian",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pengoperasian, perawatan, dan perbaikan alat mesin pasca panen hasil pertanian secara konvensional dan/atau modern."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Pengukuran dan pemetaan lahan pertanian",
+          "pengalaman_belajar": {
+            "memahami": [
+              "mendokumentasikan serta mengomunikasikan kegiatan pengukuran dan pemetaan lahan di lahan pertanian yang sebenarnya baik secara mandiri dan/atau kolaboratif."
+            ],
+            "mengaplikasi": [
+              "Menerapkan komunikasi efektif, penggunaan alat pengukuran dan pemetaan lahan pertanian, perawatan alat pengukuran dan pemetaan lahan pertanian secara non digital dan/atau digital."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Irigasi dan drainase",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menganalisis hubungan air, tanah dan tanaman serta menerapkan perhitungan kebutuhan air, sistem irigasi, pompa, serta sistem drainase secara konvensional dan/atau modern."
+            ],
+            "merefleksi": [
+              "Menganalisis hubungan air, tanah dan tanaman serta menerapkan perhitungan kebutuhan air, sistem irigasi, pompa, serta sistem drainase secara konvensional dan/atau modern."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Workshop alat mesin pertanian",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan pengoperasian, perawatan, dan perbaikan alat perkakas tangan dan alat bertenaga serta menerapkan rancang bangun teknologi tepat guna."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Konstruksi bangunan pertanian dan elektrikal",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan rancang bangun konstruksi bangunan pertanian, instalasi penerangan, instalasi tenaga motor dan/atau sensor elektronik dalam kegiatan pertanian."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Alat mesin budi daya pertanian",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pengoperasian, perawatan, dan perbaikan alat mesin budidaya secara konvensional dan/atau modern."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Alat mesin pasca panen hasil pertanian",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pengoperasian, perawatan, dan perbaikan alat mesin pasca panen hasil pertanian secara konvensional dan/atau modern."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Pengukuran dan pemetaan lahan pertanian",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan komunikasi efektif, penggunaan alat pengukuran dan pemetaan lahan pertanian, perawatan alat pengukuran dan pemetaan lahan pertanian secara non digital dan/atau digital.",
+            "mendokumentasikan serta mengomunikasikan kegiatan pengukuran dan pemetaan lahan di lahan pertanian yang sebenarnya baik secara mandiri dan/atau kolaboratif."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Irigasi dan drainase",
+          "kata_kerja_operasional": [
+            "menganalisis",
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menganalisis hubungan air, tanah dan tanaman serta menerapkan perhitungan kebutuhan air, sistem irigasi, pompa, serta sistem drainase secara konvensional dan/atau modern."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Workshop alat mesin pertanian",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan pengoperasian, perawatan, dan perbaikan alat perkakas tangan dan alat bertenaga serta menerapkan rancang bangun teknologi tepat guna."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Konstruksi bangunan pertanian dan elektrikal",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan rancang bangun konstruksi bangunan pertanian, instalasi penerangan, instalasi tenaga motor dan/atau sensor elektronik dalam kegiatan pertanian."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}

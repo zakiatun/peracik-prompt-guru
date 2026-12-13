@@ -1,0 +1,461 @@
+{
+  "metadata": {
+    "dokumen": "Keputusan Kepala BSKAP Kemendikdasmen Nomor 046/H/KR/2025",
+    "tanggal_penetapan": "2025-07-16",
+    "mencabut": "Keputusan Kepala BSKAP Nomor 32/H/KR/2024",
+    "file_sumber": "KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "lampiran": "Lampiran III - Capaian Pembelajaran pada SMK MAK",
+    "kode_mapel": "VI.16",
+    "mata_pelajaran": "Teknik Kendaraan Ringan",
+    "fase": "Fase F",
+    "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+    "halaman_mapel": [
+      647,
+      652
+    ],
+    "halaman_fase": [
+      651,
+      652
+    ],
+    "fase_tersedia_di_mapel": [
+      "Fase F"
+    ],
+    "generated_at": "2026-12-13T01:31:38.509079+00:00"
+  },
+  "cp": {
+    "rasional": {
+      "teks_utuh": "Mata pelajaran Teknik Kendaraan Ringan berada pada fase F dan merupakan pelajaran lanjutan dari mata pelajaran dasar sebelumnya. Mata pelajaran Teknik Kendaraan Ringan membekali murid dengan sikap, pengetahuan, dan keterampilan yang diperlukan serta kapasitas untuk berpikir logis, kritis, dan analitis sehingga murid meningkatkan kompetensi secara bertahap untuk memahami konsep, prinsip, dan solusi baik pengetahuan dan praktek pada Mata pelajaran Teknik Kendaraan Ringan. Mata pelajaran ini membekali murid untuk bekerja, berwirausaha, dan melanjutkan studi tentang teknik kendaraan ringan.\n\nMata pelajaran Teknik Kendaraan Ringan diharapkan akan memampukan murid untuk menerapkan dan menggeneralisasi peta konsep: (1) Keselamatan, Kesehatan kerja dan lingkungan Hidup (K3LH), budaya kerja, dan etos kerja yang diwujudkan dalam sikap/karakter yang selaras dengan kebutuhan dunia kerja di bidang otomotif.; (2) wawasan seputar isu-isu terkini, perkembangan teknologi produksi, industri, alur operasional, profesi, peluang kerja dan peluang usaha di bidang teknik kendaraan ringan; (3) Pembacaan gambar, teknik pengukuran, penggunaan peralatan di industri atau bengkel teknik kendaraan ringan, serta teknik dasar pemeliharaan dan perbaikan Teknik Kendaraan Ringan.\n\nSesuai dengan karakteristiknya Pelaksanaan pembelajaran Teknik Kendaraan Ringan tetap relevan dan berkontribusi dalam mewujudkan delapan dimensi profil lulusan (1) keimanan dan ketakwaan kepada Tuhan Yang Maha Esa, (2) kewargaan, (3) penalaran kritis, (4) kreativitas, (5) kolaborasi, (6) kemandirian, (7) kesehatan, dan (8) komunikasi serta memiliki kompetensi yang sesuai dengan kebutuhan dunia industri.",
+      "paragraf": [
+        "Mata pelajaran Teknik Kendaraan Ringan berada pada fase F dan merupakan pelajaran lanjutan dari mata pelajaran dasar sebelumnya. Mata pelajaran Teknik Kendaraan Ringan membekali murid dengan sikap, pengetahuan, dan keterampilan yang diperlukan serta kapasitas untuk berpikir logis, kritis, dan analitis sehingga murid meningkatkan kompetensi secara bertahap untuk memahami konsep, prinsip, dan solusi baik pengetahuan dan praktek pada Mata pelajaran Teknik Kendaraan Ringan. Mata pelajaran ini membekali murid untuk bekerja, berwirausaha, dan melanjutkan studi tentang teknik kendaraan ringan.",
+        "Mata pelajaran Teknik Kendaraan Ringan diharapkan akan memampukan murid untuk menerapkan dan menggeneralisasi peta konsep: (1) Keselamatan, Kesehatan kerja dan lingkungan Hidup (K3LH), budaya kerja, dan etos kerja yang diwujudkan dalam sikap/karakter yang selaras dengan kebutuhan dunia kerja di bidang otomotif.; (2) wawasan seputar isu-isu terkini, perkembangan teknologi produksi, industri, alur operasional, profesi, peluang kerja dan peluang usaha di bidang teknik kendaraan ringan; (3) Pembacaan gambar, teknik pengukuran, penggunaan peralatan di industri atau bengkel teknik kendaraan ringan, serta teknik dasar pemeliharaan dan perbaikan Teknik Kendaraan Ringan.",
+        "Sesuai dengan karakteristiknya Pelaksanaan pembelajaran Teknik Kendaraan Ringan tetap relevan dan berkontribusi dalam mewujudkan delapan dimensi profil lulusan (1) keimanan dan ketakwaan kepada Tuhan Yang Maha Esa, (2) kewargaan, (3) penalaran kritis, (4) kreativitas, (5) kolaborasi, (6) kemandirian, (7) kesehatan, dan (8) komunikasi serta memiliki kompetensi yang sesuai dengan kebutuhan dunia industri."
+      ]
+    },
+    "tujuan": {
+      "pengantar": "Mata pelajaran Teknik Kendaraan Ringan bertujuan membekali murid dengan hard skills dan soft skills untuk:",
+      "daftar": [
+        {
+          "nomor": 1,
+          "deskripsi": "menganalisis peta konsep kompetensi konversi energi pada kendaraan ringan;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 2,
+          "deskripsi": "menganalisis peta konsep kompetensi pelayanan dan manajemen bengkel sesuai prosedur yang berlaku;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 3,
+          "deskripsi": "menerapkan perawatan berkala kendaraan ringan sesuai dengan buku manual servis dan menggeneralisasi peta konsepnya;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 4,
+          "deskripsi": "menerapkan perawatan perbaikan sistem engine kendaraan ringan sesuai dengan buku manual servis dan menggeneralisasi peta konsepnya;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 5,
+          "deskripsi": "menerapkan perawatan dan perbaikan sistem pemindah tenaga kendaraan ringan sesuai dengan buku manual servis serta menggeneralisasi peta konsepnya;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 6,
+          "deskripsi": "menerapkan perawatan dan perbaikan sistem sasis kendaraan ringan sesuai dengan buku manual servis serta menggeneralisasi peta konsepnya;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 7,
+          "deskripsi": "menerapkan perawatan dan perbaikan sistem elektrikal kendaraan ringan sesuai dengan buku manual servis serta menggeneralisasi peta konsepnya;",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 8,
+          "deskripsi": "menerapkan perawatan sistem pengaman (safety system) dan sistem kontrol elektronik (electronic control system) kendaraan ringan sesuai dengan buku manual servis serta menggeneralisasi peta konsepnya.",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 9,
+          "deskripsi": "menerapkan manajemen pekerjaan (perencanaan, pengorganisasian, pelaksanaan, evaluasi, presentasi) dan kerja sama tim; dan",
+          "fokus_kecakapan": null
+        },
+        {
+          "nomor": 10,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "karakteristik": {
+      "pengantar": "Teknik Kendaraan Ringan mempelajari segala sesuatu yang terkait dengan proses penggunaan, perawatan, dan perbaikan alat transportasi kendaraan roda empat atau lebih sesuai dengan perkembangan teknologi. Elemen dan deskripsi elemen mata pelajaran Teknik Kendaraan Ringan adalah sebagai berikut.",
+      "elemen": [
+        {
+          "elemen": "Konversi energi kendaraan ringan",
+          "deskripsi": "Meliputi konversi energi kendaraan ringan, identifikasi sumber energi kendaraan ringan, jenis-jenis sumber energi kendaraan ringan (gasoline, diesel, listrik, dan hybrid), serta menentukan daya motor pada teknik kendaraan ringan."
+        },
+        {
+          "elemen": "Proses pelayanan dan manajemen bengkel kendaraan",
+          "deskripsi": "Ringan Meliputi penerimaan service, pelaksanaan service, pengelolaan alat dan bahan (sparepart), proses quality check, tugas kerja pada security, customer relation, officer, sales advisor, mechanic, toolman, dan cleaning service. Elemen Prosedur Penggunaan Kendaraan Ringan Perawatan Berkala Kendaraan Ringan Sistem Engine Kendaraan Ringan Sistem Pemindah Tenaga Kendaraan Ringan Sistem Sasis Kendaraan Ringan Sistem Elektrikal Kendaraan Ringan Deskripsi Meliputi prosedur pengecekan sebelum dan sesudah berkendara, dan mengoperasikan kendaraan transmisi manual dan automatik. Meliputi menerapkan perawatan berkala kendaraan 1.000 km, 10.000 km, 20.000 km, dan kelipatannya. Meliputi komponen utama engine, sistem pelumasan, sistem pendinginan, sistem bahan bakar gasoline/diesel (konvensional dan elektronik), eEngine Management System (EMS), sistem pemasukan udara, dan sistem pembuangan dan kontrol emisi. Meliputi perawatan sistem clutch, sistem transmisi (manual dan otomatis), poros propeller, differential, dan poros penggerak roda. Meliputi perawatan sistem rem (anti lock brake system dan non anti lock brake system), sistem kemudi (manual steering, hidrolik power steering, dan electronic power steering), sistem suspensi roda dan ban, serta spooring dan balancing roda. Meliputi perawatan baterai, jaringan kelistrikan, sistem penerangan dan lampu tanda, sistem wiper dan washer, sistem power window dan central lock, electric mirror, sistem starter, sistem pengisian, sistem pengapian, sistem Air Conditioning (AC), sistem audio video."
+        }
+      ]
+    },
+    "capaian_pembelajaran_fase": {
+      "fase": "Fase F",
+      "target_jenjang": "Umumnya untuk Kelas XI–XII (atau Kelas XIII Program 4 Tahun) SMK/MAK/SMA/MA",
+      "pengantar": "Pada akhir Fase F, murid memiliki kemampuan sebagai berikut.",
+      "elemen": [
+        {
+          "kode": "1",
+          "elemen": "Konversi energi kendaraan ringan",
+          "halaman": [
+            651
+          ],
+          "deskripsi_utuh": "Menganalisis konsep konversi energi kendaraan, perhitungan daya motor bakar, dan motor listrik.",
+          "butir_kompetensi": [
+            "Menganalisis konsep konversi energi kendaraan, perhitungan daya motor bakar, dan motor listrik."
+          ]
+        },
+        {
+          "kode": "2",
+          "elemen": "Proses pelayanan dan manajemen bengkel kendaraan",
+          "halaman": [
+            651
+          ],
+          "deskripsi_utuh": "ringan Menganalisis kerja dan tugas kerja pada bengkel kendaraan ringan.",
+          "butir_kompetensi": [
+            "ringan Menganalisis kerja dan tugas kerja pada bengkel kendaraan ringan."
+          ]
+        },
+        {
+          "kode": "3",
+          "elemen": "Prosedur penggunaan kendaraan ringan",
+          "halaman": [
+            651
+          ],
+          "deskripsi_utuh": "Menerapkan prosedur pengecekan sebelum dan sesudah berkendara dan pengoperasian kendaraan transmisi manual, dan automatic.",
+          "butir_kompetensi": [
+            "Menerapkan prosedur pengecekan sebelum dan sesudah berkendara dan pengoperasian kendaraan transmisi manual, dan automatic."
+          ]
+        },
+        {
+          "kode": "4",
+          "elemen": "Perawatan berkala kendaraan ringan",
+          "halaman": [
+            651
+          ],
+          "deskripsi_utuh": "Menerapkan perawatan berkala kendaraan 1.000 km, 10.000 km, 20.000 km, dan kelipatannya.",
+          "butir_kompetensi": [
+            "Menerapkan perawatan berkala kendaraan 1.000 km, 10.000 km, 20.000 km, dan kelipatannya."
+          ]
+        },
+        {
+          "kode": "5",
+          "elemen": "Sistem engine kendaraan ringan",
+          "halaman": [
+            651
+          ],
+          "deskripsi_utuh": "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan dan pemasangan) pada komponen utama engine, sistem pelumasan, sistem pendinginan, sistem bahan bakar, sistem pemasukan udara, dan sistem pembuangan dan kontrol emisi sesuai prosedur.",
+          "butir_kompetensi": [
+            "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan dan pemasangan) pada komponen utama engine, sistem pelumasan, sistem pendinginan, sistem bahan bakar, sistem pemasukan udara, dan sistem pembuangan dan kontrol emisi sesuai prosedur."
+          ]
+        },
+        {
+          "kode": "6",
+          "elemen": "Sistem pemindah tenaga kendaraan ringan",
+          "halaman": [
+            651
+          ],
+          "deskripsi_utuh": "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan, dan pemasangan) pada sistem clutch, sistem transmisi, poros propeller, differential, poros penggerak roda sesuai prosedur.",
+          "butir_kompetensi": [
+            "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan, dan pemasangan) pada sistem clutch, sistem transmisi, poros propeller, differential, poros penggerak roda sesuai prosedur."
+          ]
+        },
+        {
+          "kode": "7",
+          "elemen": "Sistem sasis kendaraan ringan",
+          "halaman": [
+            651
+          ],
+          "deskripsi_utuh": "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan dan pemasangan) pada sistem rem, sistem kemudi, sistem suspensi, roda dan ban, serta spooring dan balancing roda sesuai prosedur.",
+          "butir_kompetensi": [
+            "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan dan pemasangan) pada sistem rem, sistem kemudi, sistem suspensi, roda dan ban, serta spooring dan balancing roda sesuai prosedur."
+          ]
+        },
+        {
+          "kode": "8",
+          "elemen": "Sistem elektrikal kendaraan ringan",
+          "halaman": [
+            651,
+            652
+          ],
+          "deskripsi_utuh": "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan dan pemasangan) pada baterai, jaringan kelistrikan, sistem penerangan dan sistem lampu tanda, sistem wiper dan washer, sistem power window dan central lock, electric mirror, sistem starter, sistem pengisian, sistem pengapian, sistem Air Conditioner, dan sistem audio-video sesuai prosedur.",
+          "butir_kompetensi": [
+            "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan dan pemasangan) pada baterai, jaringan kelistrikan, sistem penerangan dan sistem lampu tanda, sistem wiper dan washer, sistem power window dan central lock, electric mirror, sistem starter, sistem pengisian, sistem pengapian, sistem Air Conditioner, dan sistem audio-video sesuai prosedur."
+          ]
+        }
+      ]
+    }
+  },
+  "pembelajaran_mendalam": {
+    "sumber_eksplisit_pdf": {
+      "penyebutan_harfiah_pembelajaran_mendalam": [],
+      "catatan_eksplisit": "Frasa harfiah 'pembelajaran mendalam' tidak muncul pada bab mapel ini, namun landasannya termuat eksplisit melalui Delapan Dimensi Profil Lulusan (Rasional), Elemen/Karakteristik, serta Tujuan pembelajaran.",
+      "dimensi_profil_lulusan": {
+        "tersebut_eksplisit": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kewargaan",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Kolaborasi",
+          "Kemandirian",
+          "Kesehatan",
+          "Komunikasi"
+        ],
+        "kutipan_sumber": [
+          "Sesuai dengan karakteristiknya Pelaksanaan pembelajaran Teknik Kendaraan Ringan tetap relevan dan berkontribusi dalam mewujudkan delapan dimensi profil lulusan (1) keimanan dan ketakwaan kepada Tuhan Yang Maha Esa, (2) kewargaan, (3) penalaran kritis, (4) kreativitas, (5) kolaborasi, (6) kemandirian, (7) kesehatan, dan (8) komunikasi serta memiliki kompetensi yang sesuai dengan kebutuhan dunia industri."
+        ]
+      },
+      "elemen_proses_pendukung": [],
+      "disposisi_dan_koneksi_kontekstual": [
+        {
+          "nomor": 10,
+          "deskripsi": "beradaptasi pada konteks atau situasi kerja yang berbeda.",
+          "fokus_kecakapan": null
+        }
+      ]
+    },
+    "kerangka_prompt_pembelajaran_mendalam": {
+      "sifat": "turunan_deterministik_dari_cp_untuk_peracik_prompt",
+      "prinsip_pm": {
+        "berkesadaran": {
+          "jangkar_pdf": "Kesiapan diri, kesadaran belajar, refleksi sikap, dan penguatan karakter pada dimensi profil lulusan.",
+          "fokus_mapel": []
+        },
+        "bermakna": {
+          "jangkar_pdf": "Keterkaitan konsep Teknik Kendaraan Ringan dengan konteks kehidupan nyata, lingkungan sosial, dan lintas disiplin ilmu.",
+          "fokus_mapel": [
+            "beradaptasi pada konteks atau situasi kerja yang berbeda."
+          ]
+        },
+        "menggembirakan": {
+          "jangkar_pdf": "Pengalaman belajar aktif, eksploratif, dan kolaboratif sesuai karakteristik elemen Teknik Kendaraan Ringan.",
+          "fokus_elemen": [
+            "Konversi energi kendaraan ringan",
+            "Proses pelayanan dan manajemen bengkel kendaraan"
+          ]
+        }
+      },
+      "pemetaan_pengalaman_belajar_per_elemen": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Konversi energi kendaraan ringan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [],
+            "merefleksi": [
+              "Menganalisis konsep konversi energi kendaraan, perhitungan daya motor bakar, dan motor listrik."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Proses pelayanan dan manajemen bengkel kendaraan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [],
+            "merefleksi": [
+              "ringan Menganalisis kerja dan tugas kerja pada bengkel kendaraan ringan."
+            ]
+          }
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Prosedur penggunaan kendaraan ringan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan prosedur pengecekan sebelum dan sesudah berkendara dan pengoperasian kendaraan transmisi manual, dan automatic."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Perawatan berkala kendaraan ringan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perawatan berkala kendaraan 1.000 km, 10.000 km, 20.000 km, dan kelipatannya."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Sistem engine kendaraan ringan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan dan pemasangan) pada komponen utama engine, sistem pelumasan, sistem pendinginan, sistem bahan bakar, sistem pemasukan udara, dan sistem pembuangan dan kontrol emisi sesuai prosedur."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Sistem pemindah tenaga kendaraan ringan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan, dan pemasangan) pada sistem clutch, sistem transmisi, poros propeller, differential, poros penggerak roda sesuai prosedur."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "7",
+          "elemen": "Sistem sasis kendaraan ringan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan dan pemasangan) pada sistem rem, sistem kemudi, sistem suspensi, roda dan ban, serta spooring dan balancing roda sesuai prosedur."
+            ],
+            "merefleksi": []
+          }
+        },
+        {
+          "kode_elemen": "8",
+          "elemen": "Sistem elektrikal kendaraan ringan",
+          "pengalaman_belajar": {
+            "memahami": [],
+            "mengaplikasi": [
+              "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan dan pemasangan) pada baterai, jaringan kelistrikan, sistem penerangan dan sistem lampu tanda, sistem wiper dan washer, sistem power window dan central lock, electric mirror, sistem starter, sistem pengisian, sistem pengapian, sistem Air Conditioner, dan sistem audio-video sesuai prosedur."
+            ],
+            "merefleksi": []
+          }
+        }
+      ]
+    }
+  },
+  "asesmen": {
+    "catatan_sumber": "KepKa BSKAP Nomor 046/H/KR/2025 Lampiran III hanya menetapkan Capaian Pembelajaran (Rasional, Tujuan, Karakteristik, dan CP per Fase) dan tidak memuat bab Asesmen tersendiri. Oleh karena itu, indikator dan bentuk asesmen di bawah diturunkan secara deterministik dari Kata Kerja Operasional (KKO) dan butir kompetensi resmi pada dokumen CP.",
+    "sumber_eksplisit_pdf": [],
+    "pemetaan_asesmen_per_elemen": {
+      "sifat": "turunan_deterministik_dari_cp",
+      "daftar": [
+        {
+          "kode_elemen": "1",
+          "elemen": "Konversi energi kendaraan ringan",
+          "kata_kerja_operasional": [
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "Menganalisis konsep konversi energi kendaraan, perhitungan daya motor bakar, dan motor listrik."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "2",
+          "elemen": "Proses pelayanan dan manajemen bengkel kendaraan",
+          "kata_kerja_operasional": [
+            "menganalisis"
+          ],
+          "indikator_ketercapaian": [
+            "ringan Menganalisis kerja dan tugas kerja pada bengkel kendaraan ringan."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Uraian Penalaran & Pembuktian / Tugas Investigasi",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "3",
+          "elemen": "Prosedur penggunaan kendaraan ringan",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan prosedur pengecekan sebelum dan sesudah berkendara dan pengoperasian kendaraan transmisi manual, dan automatic."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "4",
+          "elemen": "Perawatan berkala kendaraan ringan",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perawatan berkala kendaraan 1.000 km, 10.000 km, 20.000 km, dan kelipatannya."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "5",
+          "elemen": "Sistem engine kendaraan ringan",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan dan pemasangan) pada komponen utama engine, sistem pelumasan, sistem pendinginan, sistem bahan bakar, sistem pemasukan udara, dan sistem pembuangan dan kontrol emisi sesuai prosedur."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "6",
+          "elemen": "Sistem pemindah tenaga kendaraan ringan",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan, dan pemasangan) pada sistem clutch, sistem transmisi, poros propeller, differential, poros penggerak roda sesuai prosedur."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "7",
+          "elemen": "Sistem sasis kendaraan ringan",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan dan pemasangan) pada sistem rem, sistem kemudi, sistem suspensi, roda dan ban, serta spooring dan balancing roda sesuai prosedur."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        },
+        {
+          "kode_elemen": "8",
+          "elemen": "Sistem elektrikal kendaraan ringan",
+          "kata_kerja_operasional": [
+            "menerapkan"
+          ],
+          "indikator_ketercapaian": [
+            "Menerapkan perawatan dan overhaul (pembongkaran, pemeriksaan, perbaikan dan pemasangan) pada baterai, jaringan kelistrikan, sistem penerangan dan sistem lampu tanda, sistem wiper dan washer, sistem power window dan central lock, electric mirror, sistem starter, sistem pengisian, sistem pengapian, sistem Air Conditioner, dan sistem audio-video sesuai prosedur."
+          ],
+          "rekomendasi_bentuk_asesmen": [
+            "Tes Tertulis Pemecahan Masalah Kontekstual",
+            "Asesmen Formatif (observasi proses berpikir & umpan balik berkala)"
+          ]
+        }
+      ]
+    }
+  }
+}
