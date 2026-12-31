@@ -115,7 +115,6 @@ const PRINT_CSS = `
   .ttd { width: 100%; margin-top: 22px; page-break-inside: avoid; break-inside: avoid; }
   .ttd td { width: 50%; text-align: center; vertical-align: top; padding: 0 8px; }
   .ttd .space { height: 60px; }
-  .foot { font-size: 8pt; color: #545357; text-align: center; margin-top: 10px; }
 `;
 
 /** Menyusun HTML cetak mandiri (tanpa sidebar/navigasi, tanpa sumber eksternal). */
@@ -159,7 +158,6 @@ ${idx === doc.sections.length - 1 ? ttd : ""}
 </head>
 <body>
 ${sheets}
-<div class="foot">Dihasilkan oleh Peracik Prompt untuk Guru • Turunan deterministik dari data guru dan KepKa BSKAP 046/H/KR/2025</div>
 </body>
 </html>`;
 }

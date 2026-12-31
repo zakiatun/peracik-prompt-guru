@@ -1,6 +1,9 @@
+import fs from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   createTpFromElemen,
+  decomposeSingleButirDeterministically,
   deriveInitialTpFromSnapshot,
   distributeJpEvenly,
   evaluateAllSemestersBudget,
@@ -9,6 +12,7 @@ import {
   generateTpCode,
   moveTpItem,
   reorderTpList,
+  splitTpItem,
 } from "./jpBudgetEngine";
 import type { BskapModuleJson, TujuanPembelajaranItem } from "./types";
 
@@ -219,5 +223,43 @@ describe("jpBudgetEngine", () => {
     expect(created.semester).toBe(2);
     expect(created.alokasi_jp).toBe(6);
     expect(created.kalimat_tp).toContain("operasi aritmatika");
+  });
+
+  it("mendekomposisi otomatis elemen dengan 1 butir_kompetensi (Lampiran III RPL Pemrograman web) secara deterministik", () => {
+    const rplPath = path.resolve(
+      __dirname,
+      "../../data/bskap-2025/lampiran-3-smk-mak/rekayasa_perangkat_lunak_fase_f.json"
+    );
+    const rplSnapshot = JSON.parse(fs.readFileSync(rplPath, "utf-8")) as BskapModuleJson;
+
+    const derived = deriveInitialTpFromSnapshot(rplSnapshot, ["3"], 0, 72);
+    expect(derived).toHaveLength(3);
+    expect(derived.every((t) => t.semester === 2)).toBe(true);
+    expect(derived.every((t) => t.kode_elemen === "3")).toBe(true);
+    expect(evaluateJpBudget(derived, 72, 2).status).toBe("balanced");
+    expect(derived[0].kalimat_tp).toContain("bahasa pemrograman server-side");
+    expect(derived[1].kalimat_tp).toContain("framework");
+    expect(derived[2].kalimat_tp).toContain("pendokumentasian");
+
+    // Klausa ganda dengan dua KKO (mis. Akuntansi) juga terpecah tanpa mengabaikan kurung
+    const multiVerb = decomposeSingleButirDeterministically(
+      "Menganalisis dokumen sumber (PKP dan non-PKP), serta menerapkan proses pencatatan."
+    );
+    expect(multiVerb).toHaveLength(2);
+    expect(multiVerb[0]).toContain("Menganalisis dokumen sumber (PKP dan non-PKP)");
+    expect(multiVerb[1]).toContain("menerapkan proses pencatatan");
+  });
+
+  it("memecah satu TP menjadi 2 sub-TP sambil menjaga total JP tetap seimbang", () => {
+    const list = [
+      makeTp({ kode_tp: "RPL.F.3.1", alokasi_jp: 15, urutan_atp: 1 }),
+      makeTp({ kode_tp: "RPL.F.3.2", alokasi_jp: 10, urutan_atp: 2 }),
+    ];
+    const split = splitTpItem(list, "RPL.F.3.1", 2);
+    expect(split).toHaveLength(3);
+    expect(split[0].alokasi_jp).toBe(8);
+    expect(split[1].alokasi_jp).toBe(7);
+    expect(split[0].alokasi_jp + split[1].alokasi_jp).toBe(15);
+    expect(split.map((t) => t.urutan_atp)).toEqual([1, 2, 3]);
   });
 });

@@ -363,24 +363,6 @@ export async function buildDocxDocument(
           margin: { top: MARGIN, bottom: MARGIN, left: MARGIN, right: MARGIN },
         },
       },
-      footers: {
-        default: new d.Footer({
-          children: [
-            new d.Paragraph({
-              alignment: d.AlignmentType.CENTER,
-              children: [
-                new d.TextRun({
-                  text: `${doc.kop.mapel} • ${doc.kop.fase} • ${sec.title} — Halaman `,
-                  font: FONT,
-                  size: 16,
-                  color: "545357",
-                }),
-                new d.TextRun({ children: [d.PageNumber.CURRENT], font: FONT, size: 16, color: "545357" }),
-              ],
-            }),
-          ],
-        }),
-      },
       children,
     };
   });

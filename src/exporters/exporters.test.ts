@@ -240,4 +240,32 @@ describe("Milestone M7 — Ekspor Multi-Format", () => {
     expect(blocked.downloaded).toBe(false);
     expect(blocked.validation.valid).toBe(false);
   });
+
+  it("5. Ekspor bundel PDF/DOCX menurunkan RPM deterministik untuk seluruh TP periode aktif meski rpm_list baru menyimpan 1 TP", () => {
+    const base = createPopulatedWorkspace();
+    const sem1Tps = base.tp_atp.filter((t) => t.semester === 1);
+    expect(sem1Tps.length).toBeGreaterThan(1);
+
+    const wsSem1: TeacherWorkspaceState = {
+      ...base,
+      profil_dan_kalender: {
+        ...base.profil_dan_kalender,
+        lingkup_periode: "semester_1",
+      },
+      // Simulasi kondisi nyata: baru TP pertama yang tersimpan di rpm_list
+      rpm_list: [base.rpm_list[0]],
+    };
+
+    const doc = buildExportDocument(wsSem1, "bundle");
+    const rpmSections = doc.sections.filter((s) => s.id.startsWith("m5-"));
+    expect(rpmSections).toHaveLength(sem1Tps.length);
+    for (const tp of sem1Tps) {
+      expect(rpmSections.some((s) => s.title === `RPM ${tp.kode_tp}`)).toBe(true);
+    }
+
+    const pdf = buildPdfPrintDocument(wsSem1, "bundle");
+    for (const tp of sem1Tps) {
+      expect(pdf.html).toContain(`Rencana Pembelajaran Mendalam — ${tp.kode_tp}`);
+    }
+  });
 });

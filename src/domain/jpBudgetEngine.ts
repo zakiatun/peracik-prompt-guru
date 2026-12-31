@@ -151,6 +151,135 @@ export function formatButirToKalimatTp(butirKompetensi: string): string {
 }
 
 /**
+ * Memecah string berdasarkan pemisah (koma / "dan" / "serta") di luar tanda kurung `(...)`.
+ */
+function splitTopLevelItems(text: string): string[] {
+  const items: string[] = [];
+  let depth = 0;
+  let current = "";
+
+  const pushCurrent = () => {
+    const cleaned = current
+      .trim()
+      .replace(/^(dan|serta|atau)\s+/i, "")
+      .replace(/[,;]+$/, "")
+      .trim();
+    if (cleaned) items.push(cleaned);
+    current = "";
+  };
+
+  for (let i = 0; i < text.length; i += 1) {
+    const ch = text[i];
+    if (ch === "(") {
+      depth += 1;
+      current += ch;
+      continue;
+    }
+    if (ch === ")") {
+      depth = Math.max(0, depth - 1);
+      current += ch;
+      continue;
+    }
+    if (depth === 0 && (ch === "," || ch === ";")) {
+      pushCurrent();
+      continue;
+    }
+    if (depth === 0) {
+      const rest = text.slice(i);
+      const conjMatch = rest.match(/^\s+(dan|serta)\s+/i);
+      if (conjMatch) {
+        pushCurrent();
+        i += conjMatch[0].length - 1;
+        continue;
+      }
+    }
+    current += ch;
+  }
+  pushCurrent();
+  return items;
+}
+
+/**
+ * Mendekomposisi satu `butir_kompetensi` tunggal (umumnya pada Lampiran III SMK/MAK
+ * & Pendidikan Khusus yang hanya memiliki 1 kalimat per elemen) menjadi beberapa
+ * sub-kompetensi secara 100% deterministik tanpa menambah istilah di luar teks CP resmi.
+ */
+export function decomposeSingleButirDeterministically(butir: string): string[] {
+  const cleaned = butir.trim().replace(/\.+$/, "");
+  if (!cleaned) return [];
+
+  // 1. Pisahkan klausa ganda dengan pola ", serta <KKO>" atau "; serta <KKO>" di luar tanda kurung
+  const rawClauses: string[] = [];
+  let depth = 0;
+  let start = 0;
+  for (let i = 0; i < cleaned.length; i += 1) {
+    const ch = cleaned[i];
+    if (ch === "(") depth += 1;
+    else if (ch === ")") depth = Math.max(0, depth - 1);
+    else if (depth === 0 && (ch === "," || ch === ";")) {
+      const rest = cleaned.slice(i + 1);
+      const multiVerb = rest.match(
+        /^\s*(?:serta|dan)\s+(me[a-z]+|ber[a-z]+|men[a-z]+|mem[a-z]+|meng[a-z]+|meny[a-z]+)\b/i
+      );
+      if (multiVerb) {
+        const part = cleaned.slice(start, i).trim();
+        if (part) rawClauses.push(part);
+        start = i + 1 + (rest.match(/^\s*(?:serta|dan)\s+/i)?.[0].length ?? 0);
+      }
+    }
+  }
+  const tailClause = cleaned.slice(start).trim();
+  if (tailClause) rawClauses.push(tailClause);
+
+  const results: string[] = [];
+
+  for (const clause of rawClauses) {
+    const verbMatch = clause.match(
+      /^((?:mampu\s+)?(?:me[a-z]+|meng[a-z]+|meny[a-z]+|mem[a-z]+|men[a-z]+|ber[a-z]+))\s+(.+)$/i
+    );
+    if (!verbMatch) {
+      results.push(clause);
+      continue;
+    }
+
+    const kko = verbMatch[1].trim();
+    const body = verbMatch[2].trim();
+
+    // Cari frasa konteks di akhir kalimat di luar tanda kurung: "pada ...", "untuk ...", "dalam ...", "sesuai ...", "dengan ..."
+    let contextSuffix = "";
+    let bodyWithoutContext = body;
+    let cDepth = 0;
+    for (let i = 0; i < body.length; i += 1) {
+      const ch = body[i];
+      if (ch === "(") cDepth += 1;
+      else if (ch === ")") cDepth = Math.max(0, cDepth - 1);
+      else if (cDepth === 0) {
+        const sub = body.slice(i);
+        const ctxMatch = sub.match(
+          /^\s+((?:pada|untuk|dalam|sesuai|berdasarkan)\s+.+)$/i
+        );
+        if (ctxMatch && i >= 12) {
+          bodyWithoutContext = body.slice(0, i).trim();
+          contextSuffix = ` ${ctxMatch[1].trim()}`;
+          break;
+        }
+      }
+    }
+
+    const topItems = splitTopLevelItems(bodyWithoutContext);
+    if (topItems.length >= 2 && topItems.every((item) => item.length >= 4)) {
+      for (const item of topItems) {
+        results.push(`${kko} ${item}${contextSuffix}`);
+      }
+    } else {
+      results.push(clause);
+    }
+  }
+
+  return results.length > 0 ? results : [cleaned];
+}
+
+/**
  * Mencocokkan dimensi profil lulusan dari snapshot BSKAP ke 8 dimensi resmi.
  * Fallback ke ["Penalaran Kritis", "Kemandirian"] bila tidak ada kecocokan eksplisit.
  */
@@ -196,8 +325,14 @@ export function deriveInitialTpFromSnapshot(
 
   const rawEntries: Array<{ elemen: BskapCpElemenDetail; butir: string; seqInElem: number }> = [];
   for (const el of activeElemen) {
-    const butirList =
+    const rawButirList =
       el.butir_kompetensi.length > 0 ? el.butir_kompetensi : [el.deskripsi_utuh];
+    // Untuk elemen dengan <= 1 butir_kompetensi (mis. Lampiran III SMK/MAK),
+    // dekomposisi frasa CP secara deterministik agar langsung menghasilkan beberapa TP terstruktur.
+    const butirList =
+      rawButirList.length === 1
+        ? decomposeSingleButirDeterministically(rawButirList[0])
+        : rawButirList;
     butirList.forEach((butir, idx) => {
       rawEntries.push({ elemen: el, butir, seqInElem: idx + 1 });
     });
@@ -344,4 +479,47 @@ export function moveTpItem(
   if (idx === -1) return reindexAtpOrder(tpList);
   const targetIdx = direction === "up" ? idx - 1 : idx + 1;
   return reorderTpList(tpList, idx, targetIdx);
+}
+
+/**
+ * Memecah satu item TP menjadi `parts` (default 2) sub-TP secara deterministik
+ * dengan pembagian JP seimbang sehingga total JP tetap 100% sama.
+ */
+export function splitTpItem(
+  tpList: readonly TujuanPembelajaranItem[],
+  kodeTp: string,
+  parts = 2
+): TujuanPembelajaranItem[] {
+  const idx = tpList.findIndex((t) => t.kode_tp === kodeTp);
+  if (idx === -1 || parts < 2) return reindexAtpOrder(tpList);
+
+  const source = tpList[idx];
+  const jps = distributeJpEvenly(parts, source.alokasi_jp);
+  const cleanText = source.kalimat_tp.trim().replace(/\.+$/, "");
+
+  const generated: TujuanPembelajaranItem[] = [];
+  const existingPool = [...tpList];
+  for (let i = 0; i < parts; i += 1) {
+    const newCode =
+      i === 0
+        ? source.kode_tp
+        : ensureUniqueTpCode(`${source.kode_tp}.${i + 1}`, existingPool);
+    const subItem: TujuanPembelajaranItem = {
+      ...source,
+      kode_tp: newCode,
+      alokasi_jp: jps[i] ?? 0,
+      kalimat_tp: `${cleanText} (Bagian ${i + 1}/${parts}).`,
+      dimensi_profil_lulusan: [...source.dimensi_profil_lulusan],
+      kktp: {
+        ...source.kktp,
+        kriteria: [...source.kktp.kriteria],
+      },
+    };
+    generated.push(subItem);
+    if (i > 0) existingPool.push(subItem);
+  }
+
+  const next = [...tpList];
+  next.splice(idx, 1, ...generated);
+  return reindexAtpOrder(next);
 }

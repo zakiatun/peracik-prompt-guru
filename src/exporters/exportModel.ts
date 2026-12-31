@@ -25,7 +25,7 @@ import {
   normalizeKktpConfig,
   promesSlotKey,
 } from "../domain/protaPromesEngine";
-import { getRubrik4LevelConversionTable } from "../domain/rpmEngine";
+import { createDeterministicRpmForTp, getRubrik4LevelConversionTable } from "../domain/rpmEngine";
 import type { RpmItem, TeacherWorkspaceState } from "../domain/types";
 
 export type ExportScope = "m1" | "m3" | "m4" | "m5" | "bundle";
@@ -763,12 +763,29 @@ function sectionRpm(ws: TeacherWorkspaceState, rpm: RpmItem): ExportSection {
 
 function sectionsRpmAll(ws: TeacherWorkspaceState): ExportSection[] {
   const lingkup = resolveLingkupPeriode(ws.profil_dan_kalender.lingkup_periode);
-  const scopedTpCodes = new Set(filterTpByPeriode(ws.tp_atp, lingkup).map((t) => t.kode_tp));
-  const scopedRpms =
-    lingkup === "tahunan" || ws.tp_atp.length === 0
-      ? ws.rpm_list
-      : ws.rpm_list.filter((r) => scopedTpCodes.has(r.kode_tp));
-  if (scopedRpms.length === 0) {
+  const scopedTps = [...filterTpByPeriode(ws.tp_atp, lingkup)].sort(
+    (a, b) => a.urutan_atp - b.urutan_atp
+  );
+  const savedByKode = new Map(ws.rpm_list.map((r) => [r.kode_tp, r]));
+
+  let resolvedRpms: RpmItem[];
+  if (scopedTps.length > 0) {
+    const scopedCodes = new Set(scopedTps.map((t) => t.kode_tp));
+    resolvedRpms = scopedTps.map(
+      (tp) => savedByKode.get(tp.kode_tp) ?? createDeterministicRpmForTp(tp, ws)
+    );
+    if (lingkup === "tahunan") {
+      for (const r of ws.rpm_list) {
+        if (!scopedCodes.has(r.kode_tp)) {
+          resolvedRpms.push(r);
+        }
+      }
+    }
+  } else {
+    resolvedRpms = [...ws.rpm_list];
+  }
+
+  if (resolvedRpms.length === 0) {
     return [
       {
         id: "m5-empty",
@@ -785,13 +802,8 @@ function sectionsRpmAll(ws: TeacherWorkspaceState): ExportSection[] {
       },
     ];
   }
-  return [...scopedRpms]
-    .sort((a, b) => {
-      const ua = ws.tp_atp.find((t) => t.kode_tp === a.kode_tp)?.urutan_atp ?? 9999;
-      const ub = ws.tp_atp.find((t) => t.kode_tp === b.kode_tp)?.urutan_atp ?? 9999;
-      return ua - ub;
-    })
-    .map((r) => sectionRpm(ws, r));
+
+  return resolvedRpms.map((r) => sectionRpm(ws, r));
 }
 
 /* ------------------------------------------------------------------ */

@@ -14,6 +14,7 @@ import {
   moveTpItem,
   reindexAtpOrder,
   reorderTpList,
+  splitTpItem,
   type JpBudgetSummary,
 } from "../../../domain/jpBudgetEngine";
 import type { TeacherWorkspaceState, TujuanPembelajaranItem } from "../../../domain/types";
@@ -195,6 +196,10 @@ export function TpAtpModule({
     if (editingKode === targetKode) {
       setEditingKode(null);
     }
+  }
+
+  function handleSplitTp(targetKode: string) {
+    onChangeTpAtp(splitTpItem(tpList, targetKode, 2));
   }
 
   function handleMove(kodeTp: string, direction: "up" | "down") {
@@ -620,6 +625,14 @@ export function TpAtpModule({
                             onClick={() => setEditingKode(tp.kode_tp)}
                           >
                             Edit
+                          </button>
+                          <button
+                            type="button"
+                            className="btn-secondary m3-act-btn"
+                            title="Pecah TP ini menjadi 2 bagian dengan pembagian JP otomatis"
+                            onClick={() => handleSplitTp(tp.kode_tp)}
+                          >
+                            Pecah
                           </button>
                           <button
                             type="button"
